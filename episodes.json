@@ -1686,13 +1686,21 @@
   "shape": "B timeline",
   "ending": "punchline",
   "duration_s": 100.2,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep42.mp4",
   "rendered_at": "2026-11-27T22:54:53Z",
   "critic": "REVISE 6.7 (draft 1), revised once",
   "posted": {
-   "youtube": null,
-   "facebook": null
+   "youtube": {
+    "at": "2026-11-28T18:03:54+00:00",
+    "zernio_post": "6b0b176ef7759f75fe4ec931",
+    "first_comment": "Ugy12RtE16PGLtiQ04Z4AaABAg"
+   },
+   "facebook": {
+    "at": "2026-11-28T18:03:54+00:00",
+    "zernio_post": "6b0b1774f7759f75fe4ec942",
+    "first_comment": null
+   }
   },
   "length_bucket": "100 s+"
  },
