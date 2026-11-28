@@ -1,0 +1,11 @@
+{
+ "ep": 43,
+ "script": "What if you stopped aging... and lived a thousand years? Starting today, your body freezes at exactly this age. Year one, nobody notices. Year thirty, your best friend Mia has grey hair and grandkids, while you still look like you're heading to class. You can still get hurt, of course, by crashes, falls and germs. But for a healthy young person, the chance of dying in any one year is tiny, about one in a thousand, and without aging it never climbs. So on average, you'd make it about a thousand years. Your bones rebuild themselves about every ten years, so you'd wear out a hundred skeletons. Year sixty, you push Mia's wheelchair through the park, and strangers think you're her grandkid. Year four hundred, you open your favorite book, and the words look strange, because languages drift. English from a thousand years ago already sounds like a foreign language to us. By year nine hundred, you're the only person alive who remembers Mia's laugh. And if you kept going, in about twelve thousand years even the sky would change. Earth wobbles like a spinning top, so the North Star slowly hands its job to a brighter star called Vega. Then a girl with Mia's smile, thirty generations later, finds you and asks what Mia was like... what's the first story you'd tell her?",
+ "voiceover": "voiceover.wav",
+ "scenes": [
+  {
+   "bg": "void"
+  }
+ ],
+ "hud": []
+}
