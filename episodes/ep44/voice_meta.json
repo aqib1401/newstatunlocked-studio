@@ -1,0 +1,21 @@
+{
+ "engine": "qwen3_clone",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+ "ref": "voice/ref_liam.wav",
+ "mode": "full (passages were worse)",
+ "gen_s": 379.7,
+ "full_take_check": {
+  "recall": 0.962,
+  "last_ok": true,
+  "missing": [
+   "rock itself",
+   "and a"
+  ],
+  "heard": "What if the moon was 10 times closer? You step outside and it fills the sky 10 times wider than the moon tonight and 100 times brighter. Bright enough to read a book at midnight. Beautiful until you check the beach. The pole that makes tides gross fast as the moon gets closer. So 10 times closer means a thousand times stronger. The oceans pile up into bulges hundreds of meters tall and roll right over the coast and half the city. And it's not just water. Even today, the ground under your feet rises and falls about 30 centimeters every day because of the moon. 10 times closer, the rocket's self would stretch, waking up volcanoes everywhere. It's the same reason Jupiter's moon, Io, is the most volcanic place we know. Now the strangest part, 4.5 billion years ago, our moon really was over 10 times closer, and a whole day lasted only a few hours. It's been drifting away ever since, about 4 centimeters a year, as fast as your fingernails grow, and in about 600 million years it'll look too small to ever cover the sun. So total eclipses will end forever.",
+  "ok": false
+ },
+ "passages_gen_s": 384.1,
+ "audio_s": 58.9,
+ "total_s": 763.8,
+ "ok": false
+}
