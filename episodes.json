@@ -1732,13 +1732,21 @@
   "shape": "C spiral",
   "ending": "question",
   "duration_s": 62.9,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep43.mp4",
   "rendered_at": "2026-11-28T18:03:09Z",
   "critic": "REVISE 6.4 (revised once)",
   "posted": {
-   "youtube": null,
-   "facebook": null
+   "youtube": {
+    "at": "2026-11-28T22:52:57+00:00",
+    "zernio_post": "6b0b5afad1b5408834e496d1",
+    "first_comment": "UgxcecrssoSKgXLJZpd4AaABAg"
+   },
+   "facebook": {
+    "at": "2026-11-28T22:52:57+00:00",
+    "zernio_post": "6b0b5b009482885ef6e64d8c",
+    "first_comment": "122115436557534040_1158480473391178"
+   }
   },
   "length_bucket": "60-99 s"
  },
