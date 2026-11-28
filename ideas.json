@@ -1504,5 +1504,16 @@
   "premise": "Earth stops spinning all at once.",
   "science": "Equator spins at about 1,670 km/h; the air and oceans keep moving; without spin, oceans drain to the poles.",
   "twist": "The North Pole is the safest place, and the world map gets redrawn."
+ },
+ {
+  "id": 96,
+  "v": 2,
+  "status": "used",
+  "ep": 44,
+  "title": "What If the Moon Was 10x Closer?",
+  "lane": "WORLD",
+  "premise": "The Moon is suddenly ten times closer: it fills the sky and lights up midnight.",
+  "science": "Tidal pull scales with the cube of distance (1,000x); the ground already rises ~30 cm a day; Io's volcanoes come from tides.",
+  "twist": "It really was that close 4.5 billion years ago, it's still leaving at fingernail speed, and total eclipses will end."
  }
 ]
