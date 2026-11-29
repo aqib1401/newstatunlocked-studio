@@ -1795,5 +1795,22 @@
    }
   },
   "length_bucket": "under 60 s"
+ },
+ {
+  "ep": 45,
+  "v": 2,
+  "title": "What If You Could See 10 Seconds Ahead?",
+  "lane": "MIND",
+  "shape": "A epic",
+  "ending": "punchline",
+  "duration_s": 77.5,
+  "status": "rendered",
+  "video": "videos/ep45.mp4",
+  "rendered_at": "2026-11-29T18:06:52Z",
+  "critic": "REVISE 6.6 (premise 7, hook 8, momentum 7, surprise 6, clarity 8, visual 8, ending 6, freshness 5, accuracy 6, length 5); revised once (B timeline -> A epic, 334 -> 283 words)",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  }
  }
 ]
