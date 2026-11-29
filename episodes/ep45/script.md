@@ -31,4 +31,4 @@ FACTS USED:
 
 LOOP: The last shot (eyes closing, the clock-eye going dark) loops back into the opening clock-eye opening.
 
-CRITIC: REVISE 6.4 (premise 7, hook 8, momentum 7, surprise 6, clarity 8, visual 8, ending 6, freshness 5, accuracy 6, length 5; 334 words). Revised once: switched from B timeline ladder to A epic (room > street > stadium > city > world), cut quiz/coin/Mia, planted "through your own eyes" so the black-future punchline is logical, softened keeper and earthquake claims, cut to 283 words.
+CRITIC: REVISE 6.6 (premise 7, hook 8, momentum 7, surprise 6, clarity 8, visual 8, ending 6, freshness 5, accuracy 6, length 5; 334 words). Revised once: switched from B timeline ladder to A epic (room > street > stadium > city > world), cut quiz/coin/Mia, planted "through your own eyes" so the black-future punchline is logical, softened keeper and earthquake claims, cut to 283 words.

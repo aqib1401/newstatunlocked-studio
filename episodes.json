@@ -1778,13 +1778,21 @@
   "shape": "D twist",
   "ending": "twist",
   "duration_s": 59.3,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep44.mp4",
   "rendered_at": "2026-11-28T22:51:21+00:00",
   "critic": "REVISE 6.6 (first draft 'Moon Disappeared'; rewritten as '10x Closer')",
   "posted": {
-   "youtube": null,
-   "facebook": null
+   "youtube": {
+    "at": "2026-11-29T17:55:00Z",
+    "zernio_post": "6b0c661b0ac314b54bb91df1",
+    "first_comment": "UgzJg-syAV6JwpzsKpV4AaABAg"
+   },
+   "facebook": {
+    "at": "2026-11-29T17:55:00Z",
+    "zernio_post": "6b0c661f0ac314b54bb91dfc",
+    "first_comment": null
+   }
   },
   "length_bucket": "under 60 s"
  }
