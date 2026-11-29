@@ -1830,16 +1830,33 @@
   "critic": "REVISE 6.6 (premise 7, hook 8, momentum 7, surprise 6, clarity 8, visual 8, ending 6, freshness 5, accuracy 6, length 5); revised once (B timeline -> A epic, 334 -> 283 words)",
   "posted": {
    "youtube": {
-    "at": "2026-11-29T22:32:00Z",
+    "at": "2026-11-29T22:27:00Z",
     "zernio_post": "6b0ca6ecf88760fa1a457336",
     "first_comment": "Ugx4zlzSyw86DipOKTZ4AaABAg"
    },
    "facebook": {
-    "at": "2026-11-29T22:32:00Z",
+    "at": "2026-11-29T22:27:00Z",
     "zernio_post": "6b0ca6f15663779f9ad9a30e",
     "first_comment": null
    }
   },
   "length_bucket": "60-99 s"
+ },
+ {
+  "ep": 46,
+  "v": 2,
+  "title": "What If You Relived the Same Day Forever?",
+  "lane": "TIME",
+  "shape": "B timeline",
+  "ending": "twist",
+  "duration_s": 106.0,
+  "status": "rendered",
+  "video": "videos/ep46.mp4",
+  "rendered_at": "2026-11-29T22:50:00Z",
+  "critic": "REVISE 5.9 (premise 6, hook 7, momentum 6, surprise 6, clarity 7, visual 5, ending 5, freshness 5, accuracy 7, length 5); revised once",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  }
  }
 ]
