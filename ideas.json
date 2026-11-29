@@ -1157,12 +1157,13 @@
  {
   "id": 62,
   "v": 2,
-  "status": "planned",
-  "title": "What If You Could See 10 Seconds Into the Future?",
+  "status": "used",
+  "title": "What If You Could See 10 Seconds Ahead?",
   "lane": "MIND",
   "premise": "You see everything ten seconds before it happens: every catch, every exam answer read off the teacher's face, every accident dodged.",
   "science": "Your brain already predicts the world: what you see is a guess, built about a tenth of a second late.",
-  "twist": "You see something in ten seconds you can't stop, unless you change what you were about to do."
+  "twist": "You see something in ten seconds you can't stop, unless you change what you were about to do.",
+  "ep": 45
  },
  {
   "id": 63,
