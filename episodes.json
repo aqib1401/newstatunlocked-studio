@@ -1916,13 +1916,21 @@
   "shape": "D twist",
   "ending": "punchline",
   "duration_s": 47.2,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep47.mp4",
   "rendered_at": "2026-11-30T18:02:15Z",
   "critic": "REVISE (avg 5.9) on draft 1; rewritten once per TOP FIXES",
   "posted": {
-   "youtube": null,
-   "facebook": null
+   "youtube": {
+    "at": "2026-11-30T22:45:04+00:00",
+    "zernio_post": "6b0dfc227058002cd9603970",
+    "first_comment": "UgwR-zqGrDsTo2Al6a14AaABAg"
+   },
+   "facebook": {
+    "at": "2026-11-30T22:45:04+00:00",
+    "zernio_post": "6b0dfc26f988ae1bfc1fe007",
+    "first_comment": "122116129587534040_1770507014043579"
+   }
   },
   "length_bucket": "under 60 s"
  },
