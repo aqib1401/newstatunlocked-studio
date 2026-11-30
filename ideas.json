@@ -1222,12 +1222,13 @@
  {
   "id": 68,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Could Turn Invisible?",
   "lane": "BODY",
   "premise": "Total invisibility: walk into any concert, any vault, any locker room.",
   "science": "To see, your retina has to absorb light; a perfectly invisible eye lets light pass straight through, so you'd be blind.",
-  "twist": "The moment you vanish, the world goes dark."
+  "twist": "The moment you vanish, the world goes dark.",
+  "ep": 48
  },
  {
   "id": 69,
