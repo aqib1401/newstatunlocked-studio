@@ -1168,12 +1168,14 @@
  {
   "id": 63,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Could Learn Anything in 10 Seconds?",
   "lane": "MIND",
   "premise": "Piano, Japanese, surgery, flying a plane: ten seconds each.",
   "science": "Real learning physically rewires connections between brain cells; practice makes signals faster.",
-  "twist": "Knowing everything is easy; the hard part is that nobody needs to teach you anything anymore."
+  "twist": "Knowing everything is easy; the hard part is that nobody needs to teach you anything anymore.",
+  "ep": 47,
+  "note": "Reworked as \"What If You Knew Everything?\" (D twist)"
  },
  {
   "id": 64,
