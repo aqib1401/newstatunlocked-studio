@@ -3,7 +3,7 @@ ALT TITLES: What If Every Animal Could Talk to You? | What If You Spoke Every An
 LANE: MIND
 SHAPE: B (timeline)
 ENDING: punchline
-LENGTH: 220 words, est. 79 s
+LENGTH: 220 words, voiced at 60 s
 CAST: hero + his dog; crows, elephants, a bowhead whale
 
 SCRIPT:
