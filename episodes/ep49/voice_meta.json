@@ -1,0 +1,10 @@
+{
+ "engine": "qwen3_clone",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+ "ref": "voice/ref_liam.wav",
+ "mode": "full",
+ "gen_s": 317.3,
+ "audio_s": 59.8,
+ "total_s": 317.3,
+ "ok": true
+}
