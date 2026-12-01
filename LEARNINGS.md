@@ -45,96 +45,97 @@ Every v2 episode records `v`, `lane`, `shape`, `ending` and `duration_s` in epis
 ## Data (auto-generated, don't edit by hand)
 
 <!-- AUTO:START -->
-_Updated 2026-11-30 22:24 UTC_
+_Updated 2026-12-01 17:49 UTC_
 
 **By version** (YouTube views, posts at least 48 h old)
 
 | version | videos | median views | best |
 |---|---|---|---|
-| 2 | 11 | 1267 | 1726 |
 | 1 | 26 | 1261 | 1445 |
+| 2 | 13 | 1254 | 1729 |
 
 **By lane** (YouTube views, posts at least 48 h old)
 
 | lane | videos | median views | best |
 |---|---|---|---|
-| MIND | 2 | 1470 | 1726 |
-| TIME | 2 | 1345 | 1365 |
-| BODY | 3 | 1244 | 1496 |
-| WORLD | 4 | 1177 | 1540 |
+| MIND | 2 | 1471 | 1729 |
+| TIME | 3 | 1326 | 1365 |
+| WORLD | 5 | 1254 | 1540 |
+| BODY | 3 | 1244 | 1498 |
 
 **By shape** (YouTube views, posts at least 48 h old)
 
 | shape | videos | median views | best |
 |---|---|---|---|
-| B timeline | 3 | 1496 | 1726 |
-| D twist | 2 | 1452 | 1540 |
+| B timeline | 3 | 1498 | 1729 |
+| D twist | 3 | 1365 | 1540 |
 | A epic | 2 | 1285 | 1326 |
 | F dilemma | 1 | 1214 | 1214 |
-| C spiral | 2 | 1177 | 1267 |
+| C spiral | 3 | 1207 | 1267 |
 | E survival | 1 | 1078 | 1078 |
 
 **By ending** (YouTube views, posts at least 48 h old)
 
 | ending | videos | median views | best |
 |---|---|---|---|
-| punchline | 3 | 1496 | 1726 |
-| twist | 3 | 1365 | 1540 |
-| question | 2 | 1255 | 1267 |
+| punchline | 3 | 1498 | 1729 |
+| twist | 4 | 1345 | 1540 |
+| question | 3 | 1244 | 1267 |
 | dilemma | 1 | 1214 | 1214 |
-| fact | 2 | 1083 | 1088 |
+| fact | 2 | 1084 | 1091 |
 
 **By length** (YouTube views, posts at least 48 h old)
 
 | length | videos | median views | best |
 |---|---|---|---|
-| under 60 s | 2 | 1452 | 1540 |
-| 100 s+ | 3 | 1244 | 1496 |
-| 60-99 s | 6 | 1240 | 1726 |
+| under 60 s | 3 | 1365 | 1540 |
+| 100 s+ | 3 | 1244 | 1498 |
+| 60-99 s | 7 | 1214 | 1729 |
 
 **Every episode with YouTube stats** (newest first)
 
 | EP | title | v | lane | shape | length | YT views | likes | comments | FB views | FB avg watch | age h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 46 | What If You Relived the Same Day Forever? | 2 | TIME | B timeline | 106 s | 890 | 42 | 2 | 202 | 9.4 s | 4.6 |
-| 45 | What If You Could See 10 Seconds Ahead? | 2 | MIND | A epic | 78 s | 1294 | 38 | 3 | 1953 | 30.7 s | 23.9 |
-| 44 | What If the Moon Was 10x Closer? | 2 | WORLD | D twist | 59 s | 1222 | 33 | 1 | 265 | 11.5 s | 28.5 |
-| 43 | What If You Stopped Aging? | 2 | TIME | C spiral | 63 s | 1192 | 35 | 1 | 334 | 16.2 s | 47.5 |
-| 42 | What If You Grew 1 Meter Every Day? | 2 | BODY | B timeline | 100 s | 1496 | 29 | 1 | 0 | 0.0 s | 52.3 |
-| 41 | What If You Jumped Through Earth? | 2 | WORLD | C spiral | 63 s | 1088 | 19 | 1 | 313 | 15.3 s | 72.0 |
-| 40 | What If You Could Hear Every Thought? | 2 | MIND | B timeline | 65 s | 1726 | 32 | 4 | 273 | 6.4 s | 76.5 |
-| 39 | What If You Could Rewind 10 Seconds? | 2 | TIME | D twist | 53 s | 1365 | 18 | 3 | 294 | 10.3 s | 100.3 |
-| 38 | What If You Could Teleport Anywhere? | 2 | BODY | A epic | 101 s | 1244 | 18 | 1 | 294 | 21.7 s | 119.7 |
-| 37 | What If You Fell Into a Black Hole? | 2 | WORLD | E survival | 65 s | 1078 | 22 | 1 | 230 | 7.4 s | 124.5 |
-| 36 | What If Your Brain Ran 1,000x Faster? | 2 | MIND | F dilemma | 77 s | 1214 | 24 | 5 | 582 | 24.5 s | 144.0 |
-| 35 | What If the Sun Vanished? | 2 | WORLD | D twist | 49 s | 1540 | 24 | 3 | 442 | 16.0 s | 148.3 |
-| 34 | What If You Were 1,000x Stronger? | 2 | BODY | B timeline | 105 s | 1009 | 16 | 3 | 3069 | 14.5 s | 168.0 |
-| 33 | What If You Could Freeze Time? | 2 | TIME | A epic | 89 s | 1326 | 26 | 5 | 5349 | 14.7 s | 172.5 |
-| 32 | What If Earth Stopped Spinning? | 2 | WORLD | C spiral | 64 s | 1267 | 18 | 1 | 6048 | 17.6 s | 192.0 |
-| 26 | What If Your Voice Was 100x Louder? | 1 |  |  | 91 s | 1153 | 16 | 1 | 215 | 11.3 s | 196.0 |
-| 25 | What If You Had No Fingerprints? | 1 |  |  | 52 s | 1069 | 22 | 3 | 456 | 6.7 s | 263.9 |
-| 24 | What If Your Memory Reset Every Day? | 1 |  |  | 86 s | 1020 | 27 | 1 | 211 | 10.9 s | 268.5 |
-| 23 | What If Your Skin Couldn't Be Cut? | 1 |  |  | 48 s | 1166 | 17 | 1 | 220 | 6.2 s | 288.0 |
-| 22 | What If You Could See in the Dark? | 1 |  |  | 88 s | 1265 | 29 | 3 | 252 | 4.1 s | 292.5 |
-| 21 | What If Your Body Glowed in the Dark? | 1 |  |  | 49 s | 1018 | 8 | 1 | 494 | 8.3 s | 311.8 |
-| 20 | What If You Never Felt Fear? | 1 |  |  | 86 s | 1211 | 21 | 1 | 1969 | 9.9 s | 316.5 |
-| 19 | What If You Never Felt Hungry Again? | 1 |  |  | 49 s | 1141 | 23 | 5 | 38 | 5.1 s | 335.8 |
-| 18 | What If You Healed 1,000,000x Faster? | 1 |  |  | 89 s | 1227 | 15 | 5 | 54 | 18.2 s | 340.4 |
-| 17 | What If You Weighed 10x Less? | 1 |  |  | 48 s | 1113 | 20 | 1 | 188 | 11.7 s | 359.8 |
-| 16 | What If You Could Hear 100x Better? | 1 |  |  | 94 s | 1346 | 25 | 1 | 0 | 0.0 s | 364.5 |
-| 15 | What If You Could Control Every Dream? | 1 |  |  | 50 s | 1354 | 24 | 5 | 360 | 9.1 s | 383.8 |
-| 14 | What If You Aged 10x Slower? | 1 |  |  | 86 s | 1307 | 25 | 4 | 4 | 43.6 s | 388.2 |
-| 13 | What If You Remembered Being a Baby? | 1 |  |  | 51 s | 1400 | 25 | 3 | 213 | 10.3 s | 388.4 |
-| 12 | What If You Shrank to the Size of an Ant? | 1 |  |  | 88 s | 1349 | 21 | 5 | 220 | 10.9 s | 389.3 |
-| 11 | What If You Could See Heat? | 1 |  |  | 49 s | 1293 | 23 | 1 | 212 | 5.3 s | 389.5 |
-| 10 | What If You Never Needed Sleep Again? | 1 |  |  | 90 s | 1211 | 12 | 3 | 93 | 1.9 s | 407.9 |
-| 9 | What If You Could See Sounds as Colors? | 1 |  |  | 51 s | 1257 | 26 | 3 | 56 | 10.3 s | 412.5 |
-| 8 | What If You Could Never Forget Anything? | 1 |  |  | 89 s | 1406 | 29 | 3 | 214 | 14.2 s | 431.9 |
-| 7 | What If You Felt Everyone Else's Pain? | 1 |  |  | 49 s | 1364 | 30 | 3 | 221 | 11.6 s | 436.4 |
-| 6 | What If You Grew 10x Taller? | 1 |  |  | 90 s | 1045 | 27 | 7 | 202 | 9.2 s | 455.9 |
-| 5 | What If Your Heart Beat Only Six Times a Minute? | 1 |  |  | 50 s | 1273 | 25 | 5 | 105 | 13.9 s | 460.3 |
-| 4 | What If You Could Smell 10,000x Better? | 1 |  |  | 0 s | 926 | 20 | 3 | 793 | 14.2 s | 480.0 |
-| 3 | What If You Never Blinked Again? | 1 |  |  | 0 s | 1337 | 32 | 1 | 162 | 5.0 s | 484.5 |
+| 47 | What If You Knew Everything? | 2 | MIND | D twist | 47 s | 1038 | 25 | 1 | 335 | 12.3 s | 19.1 |
+| 46 | What If You Relived the Same Day Forever? | 2 | TIME | B timeline | 106 s | 1412 | 44 | 3 | 211 | 10.4 s | 24.0 |
+| 45 | What If You Could See 10 Seconds Ahead? | 2 | MIND | A epic | 78 s | 1300 | 38 | 3 | 1977 | 30.4 s | 43.3 |
+| 44 | What If the Moon Was 10x Closer? | 2 | WORLD | D twist | 59 s | 1254 | 33 | 1 | 265 | 11.5 s | 48.0 |
+| 43 | What If You Stopped Aging? | 2 | TIME | C spiral | 63 s | 1207 | 36 | 1 | 334 | 16.2 s | 66.9 |
+| 42 | What If You Grew 1 Meter Every Day? | 2 | BODY | B timeline | 100 s | 1498 | 29 | 1 | 0 | 0.0 s | 71.7 |
+| 41 | What If You Jumped Through Earth? | 2 | WORLD | C spiral | 63 s | 1091 | 19 | 1 | 313 | 15.3 s | 91.4 |
+| 40 | What If You Could Hear Every Thought? | 2 | MIND | B timeline | 65 s | 1729 | 32 | 4 | 273 | 6.4 s | 96.0 |
+| 39 | What If You Could Rewind 10 Seconds? | 2 | TIME | D twist | 53 s | 1365 | 18 | 3 | 294 | 10.3 s | 119.7 |
+| 38 | What If You Could Teleport Anywhere? | 2 | BODY | A epic | 101 s | 1244 | 18 | 1 | 295 | 21.6 s | 139.1 |
+| 37 | What If You Fell Into a Black Hole? | 2 | WORLD | E survival | 65 s | 1078 | 22 | 1 | 230 | 7.4 s | 143.9 |
+| 36 | What If Your Brain Ran 1,000x Faster? | 2 | MIND | F dilemma | 77 s | 1214 | 24 | 5 | 585 | 24.4 s | 163.4 |
+| 35 | What If the Sun Vanished? | 2 | WORLD | D twist | 49 s | 1540 | 24 | 3 | 442 | 16.0 s | 167.7 |
+| 34 | What If You Were 1,000x Stronger? | 2 | BODY | B timeline | 105 s | 1009 | 16 | 3 | 3069 | 14.5 s | 187.4 |
+| 33 | What If You Could Freeze Time? | 2 | TIME | A epic | 89 s | 1326 | 26 | 5 | 5349 | 14.7 s | 191.9 |
+| 32 | What If Earth Stopped Spinning? | 2 | WORLD | C spiral | 64 s | 1267 | 18 | 1 | 6048 | 17.6 s | 211.4 |
+| 26 | What If Your Voice Was 100x Louder? | 1 |  |  | 91 s | 1153 | 16 | 1 | 215 | 11.3 s | 215.4 |
+| 25 | What If You Had No Fingerprints? | 1 |  |  | 52 s | 1069 | 22 | 3 | 456 | 6.7 s | 283.3 |
+| 24 | What If Your Memory Reset Every Day? | 1 |  |  | 86 s | 1020 | 27 | 1 | 211 | 10.9 s | 287.9 |
+| 23 | What If Your Skin Couldn't Be Cut? | 1 |  |  | 48 s | 1166 | 17 | 1 | 220 | 6.2 s | 307.4 |
+| 22 | What If You Could See in the Dark? | 1 |  |  | 88 s | 1265 | 29 | 3 | 252 | 4.1 s | 311.9 |
+| 21 | What If Your Body Glowed in the Dark? | 1 |  |  | 49 s | 1019 | 8 | 1 | 494 | 8.3 s | 331.2 |
+| 20 | What If You Never Felt Fear? | 1 |  |  | 86 s | 1211 | 21 | 1 | 1969 | 9.9 s | 335.9 |
+| 19 | What If You Never Felt Hungry Again? | 1 |  |  | 49 s | 1141 | 23 | 5 | 38 | 5.1 s | 355.3 |
+| 18 | What If You Healed 1,000,000x Faster? | 1 |  |  | 89 s | 1227 | 15 | 5 | 54 | 18.2 s | 359.8 |
+| 17 | What If You Weighed 10x Less? | 1 |  |  | 48 s | 1113 | 20 | 1 | 188 | 11.7 s | 379.2 |
+| 16 | What If You Could Hear 100x Better? | 1 |  |  | 94 s | 1346 | 25 | 1 | 0 | 0.0 s | 383.9 |
+| 15 | What If You Could Control Every Dream? | 1 |  |  | 50 s | 1354 | 24 | 5 | 360 | 9.1 s | 403.3 |
+| 14 | What If You Aged 10x Slower? | 1 |  |  | 86 s | 1307 | 25 | 4 | 4 | 43.6 s | 407.6 |
+| 13 | What If You Remembered Being a Baby? | 1 |  |  | 51 s | 1400 | 25 | 3 | 213 | 10.3 s | 407.8 |
+| 12 | What If You Shrank to the Size of an Ant? | 1 |  |  | 88 s | 1349 | 21 | 5 | 220 | 10.9 s | 408.7 |
+| 11 | What If You Could See Heat? | 1 |  |  | 49 s | 1293 | 23 | 1 | 212 | 5.3 s | 408.9 |
+| 10 | What If You Never Needed Sleep Again? | 1 |  |  | 90 s | 1211 | 12 | 3 | 93 | 1.9 s | 427.3 |
+| 9 | What If You Could See Sounds as Colors? | 1 |  |  | 51 s | 1257 | 26 | 3 | 56 | 10.3 s | 431.9 |
+| 8 | What If You Could Never Forget Anything? | 1 |  |  | 89 s | 1406 | 29 | 3 | 214 | 14.2 s | 451.3 |
+| 7 | What If You Felt Everyone Else's Pain? | 1 |  |  | 49 s | 1364 | 30 | 3 | 221 | 11.6 s | 455.8 |
+| 6 | What If You Grew 10x Taller? | 1 |  |  | 90 s | 1045 | 27 | 7 | 202 | 9.2 s | 475.3 |
+| 5 | What If Your Heart Beat Only Six Times a Minute? | 1 |  |  | 50 s | 1273 | 25 | 5 | 105 | 13.9 s | 479.7 |
+| 4 | What If You Could Smell 10,000x Better? | 1 |  |  | 0 s | 926 | 20 | 3 | 793 | 14.2 s | 499.4 |
+| 3 | What If You Never Blinked Again? | 1 |  |  | 0 s | 1337 | 32 | 1 | 162 | 5.0 s | 503.9 |
 | 2 | What If You Were 10x Stronger? | 1 |  |  | 0 s | 1445 | 46 | 3 | 1185 | 13.5 s | 503.9 |
 | 1 | What If Your Reaction Time Was 10x Faster? | 1 |  |  | 0 s | 1318 | 38 | 1 | 325 | 17.8 s | 503.8 |
 <!-- AUTO:END -->

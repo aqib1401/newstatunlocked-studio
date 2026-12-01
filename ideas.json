@@ -1472,12 +1472,13 @@
  {
   "id": 92,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Could Talk to Animals?",
   "lane": "MIND",
   "premise": "Every animal speaks to you: your dog, the pigeons, the spiders in your room.",
   "science": "Many animals communicate in sounds we can't hear (elephants with infrasound, mice in ultrasound).",
-  "twist": "The animals have been waiting a very long time to tell humans something."
+  "twist": "The animals have been waiting a very long time to tell humans something.",
+  "ep": 49
  },
  {
   "id": 93,
