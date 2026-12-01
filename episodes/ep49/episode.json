@@ -1,0 +1,11 @@
+{
+ "ep": 49,
+ "script": "What if you could talk to animals? Every animal on Earth, and they all understand you too. Second one: your dog looks at his bowl, then at you, and says... is this seriously all the food? Minute ten: you open the window, and every crow on the street goes silent, because they know your face. That part is real. Crows remember human faces for years, and they warn other crows about people they don't like. And you once threw a shoe at one. Day one: the zoo calls, because the elephants are asking for you by name. They've been talking all along, in sounds too low for our ears, that travel through the ground for kilometers. And they all say just one thing... tell the humans. Tell them what? Nobody will say. Only the oldest animal alive knows. Month one: you sail into the freezing Arctic, to find a whale that can live for two hundred years. This one was born before cars, before planes, before phones. It rises beside your boat, and in a voice like thunder, it says... tell the humans we can hear them. Ship engines have made the ocean so loud that whales can't hear each other as far as they used to. So please... turn it down. And back home, your dog says... still hungry.",
+ "voiceover": "voiceover.wav",
+ "scenes": [
+  {
+   "bg": "void"
+  }
+ ],
+ "hud": []
+}
