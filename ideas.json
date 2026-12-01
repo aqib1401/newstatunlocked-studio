@@ -1412,12 +1412,13 @@
  {
   "id": 86,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Visited Every Planet in One Day?",
   "lane": "WORLD",
   "premise": "A tour of the solar system: you step onto every planet for one minute.",
   "science": "Venus' surface is hot enough to melt lead; on Jupiter there's no surface to stand on.",
-  "twist": "The best planet turns out to be the one you came from."
+  "twist": "The best planet turns out to be the one you came from.",
+  "ep": 50
  },
  {
   "id": 87,
