@@ -2025,5 +2025,22 @@
    }
   },
   "length_bucket": "60-99 s"
+ },
+ {
+  "ep": 50,
+  "v": 2,
+  "title": "What If You Visited Every Planet in One Day?",
+  "lane": "WORLD",
+  "shape": "A epic",
+  "ending": "twist",
+  "duration_s": 99.8,
+  "status": "rendered",
+  "video": "videos/ep50.mp4",
+  "rendered_at": "2026-12-01T22:46:54Z",
+  "critic": "REVISE 6.8 -> revised once",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  }
  }
 ]
