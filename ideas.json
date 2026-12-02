@@ -1191,12 +1191,13 @@
  {
   "id": 65,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Could Delete Any Memory?",
   "lane": "MIND",
   "premise": "Erase embarrassment, heartbreak, a scary movie, with a tap.",
   "science": "Memories are rebuilt every time you recall them; that's why they change.",
-  "twist": "You find a note in your own handwriting telling you not to delete one specific memory."
+  "twist": "You find a note in your own handwriting telling you not to delete one specific memory.",
+  "ep": 52
  },
  {
   "id": 66,
