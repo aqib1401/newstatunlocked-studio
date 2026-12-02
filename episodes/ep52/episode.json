@@ -4,8 +4,2511 @@
  "voiceover": "voiceover.wav",
  "scenes": [
   {
-   "bg": "void"
+   "bg": "void",
+   "transition": "none",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 70,
+     "speed": 0.6
+    },
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 580,
+     "r": 150,
+     "period": 1.6,
+     "color": "#FF9ECF"
+    }
+   ],
+   "cam_start": {
+    "zoom": 1.35,
+    "cx": 270,
+    "cy": 620
+   },
+   "cam": [
+    {
+     "at": 0,
+     "zoom": 1.0,
+     "cx": 270,
+     "cy": 580,
+     "dur": 3.0,
+     "ease": "out"
+    }
+   ],
+   "objects": [
+    {
+     "id": "abr",
+     "x": 270,
+     "y": 580,
+     "svg": "<circle r='190' fill='#FF9ECF' opacity='0.1'/><circle r='142' fill='#FF9ECF' opacity='0.1'/><circle r='95' fill='#FF9ECF' opacity='0.1'/><path d='M-120 10 C-150 -60 -110 -130 -40 -135 C0 -165 70 -150 95 -110 C150 -100 165 -30 140 15 C160 70 110 120 50 110 C20 140 -50 140 -70 105 C-130 110 -150 55 -120 10 Z' fill='#FF9ECF' stroke='#141218' stroke-width='7'/><path d='M-90 -40 Q-60 -80 -20 -60 Q10 -40 -10 -10' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M10 -110 Q30 -70 70 -80 Q110 -85 105 -40' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M-100 40 Q-60 20 -40 60 Q-20 95 20 70' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M30 10 Q70 -10 90 30 Q110 70 70 85' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M-30 -110 Q-60 -100 -70 -70' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M2 -150 L2 128' stroke='#D9649F' stroke-width='5' opacity='.6'/>",
+     "anim": {
+      "pulse": 0.04,
+      "period": 1.6,
+      "sway": 2
+     }
+    },
+    {
+     "id": "ab0",
+     "x": 80,
+     "y": 500,
+     "svg": "<circle r='40' fill='#FFD27A' opacity='.22'/><circle r='40' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><path d='M0 -28 L8 -9 L28 -8 L12 5 L18 26 L0 14 L-18 26 L-12 5 L-28 -8 L-8 -9 Z' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 12,
+      "sway": 5,
+      "period": 1.6,
+      "drift": [
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ab1",
+     "x": 460,
+     "y": 500,
+     "svg": "<circle r='40' fill='#B9A6FF' opacity='.22'/><circle r='40' fill='none' stroke='#B9A6FF' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><path d='M-22 26 L-22 -6 Q-22 -30 0 -30 Q22 -30 22 -6 L22 26 L12 18 L4 26 L-4 18 L-12 26 Z' fill='#F4F1FF' stroke='#141218' stroke-width='3'/><circle cx='-8' cy='-8' r='4' fill='#141218'/><circle cx='8' cy='-8' r='4' fill='#141218'/><ellipse cy='6' rx='5' ry='7' fill='#141218'/></g>",
+     "anim": {
+      "bob": 12,
+      "sway": 5,
+      "period": 1.85,
+      "drift": [
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ab2",
+     "x": 60,
+     "y": 660,
+     "svg": "<circle r='40' fill='#7FE0FF' opacity='.22'/><circle r='40' fill='none' stroke='#7FE0FF' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><path d='M-20 -24 Q0 -32 20 -24 Q28 -6 18 8 L12 28 Q6 30 4 18 L0 8 L-4 18 Q-6 30 -12 28 L-18 8 Q-28 -6 -20 -24 Z' fill='#F4F1FF' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 12,
+      "sway": 5,
+      "period": 2.1,
+      "drift": [
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ab3",
+     "x": 475,
+     "y": 680,
+     "svg": "<circle r='40' fill='#FF6B9A' opacity='.22'/><circle r='40' fill='none' stroke='#FF6B9A' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><path d='M0 24 L-22 0 Q-30 -22 -12 -24 Q-2 -24 0 -12 Q2 -24 12 -24 Q30 -22 22 0 Z' fill='#FF6B9A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 12,
+      "sway": 5,
+      "period": 2.35,
+      "drift": [
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ab4",
+     "x": 130,
+     "y": 800,
+     "svg": "<circle r='40' fill='#6BCB77' opacity='.22'/><circle r='40' fill='none' stroke='#6BCB77' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><circle r='24' fill='#F4F1FF' stroke='#141218' stroke-width='3'/><path d='M0 -10 L10 -3 L6 9 L-6 9 L-10 -3 Z' fill='#141218'/></g>",
+     "anim": {
+      "bob": 12,
+      "sway": 5,
+      "period": 2.6,
+      "drift": [
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ab5",
+     "x": 410,
+     "y": 810,
+     "svg": "<circle r='40' fill='#FFD27A' opacity='.22'/><circle r='40' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(0)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(45)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(90)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(135)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(180)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(225)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(270)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(315)'/><circle r='16' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 12,
+      "sway": 5,
+      "period": 2.85,
+      "drift": [
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ab6",
+     "x": 270,
+     "y": 840,
+     "svg": "<circle r='40' fill='#FFD27A' opacity='.22'/><circle r='40' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><path d='M6 -30 L-16 4 L-2 4 L-8 30 L16 -6 L2 -6 Z' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 12,
+      "sway": 5,
+      "period": 3.1,
+      "drift": [
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "start": "One tap on your temple",
+   "bg": "night_city",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 2.1,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 300,
+     "y": 545,
+     "r": 40,
+     "period": 0.9,
+     "color": "#FF9ECF"
+    },
+    {
+     "type": "stars",
+     "n": 40
+    }
+   ],
+   "objects": [
+    {
+     "id": "b2",
+     "x": 345,
+     "y": 500,
+     "svg": "<circle r='34' fill='#FFD27A' opacity='.22'/><circle r='34' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-20 -12 A24 24 0 0 1 -7 -24' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.74)'><path d='M0 -28 L8 -9 L28 -8 L12 5 L18 26 L0 14 L-18 26 L-12 5 L-28 -8 L-8 -9 Z' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 2.0
+     },
+     "keys": [
+      {
+       "at": "gone forever",
+       "scale": 1.5,
+       "opacity": 0,
+       "dur": 0.25,
+       "ease": "out",
+       "sfx": "pop"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 250,
+     "y": 812,
+     "scale": 1.2,
+     "pose": "idle",
+     "face": "neutral",
+     "look": 0.4,
+     "keys": [
+      {
+       "at": "One tap",
+       "pose": "think",
+       "face": "focused",
+       "dur": 0.15
+      },
+      {
+       "at": "gone forever",
+       "face": "happy",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Delete the wrong one",
+   "bg": "void",
+   "camera": "drift",
+   "transition": "cut",
+   "fx": [
+    "glitch",
+    {
+     "type": "dust",
+     "n": 25,
+     "color": "#B9A6FF"
+    }
+   ],
+   "props": "<rect x='-20' y='-20' width='580' height='1000' fill='#140E26'/>",
+   "objects": [
+    {
+     "id": "b3a",
+     "x": 150,
+     "y": 520,
+     "svg": "<circle r='60' fill='#FF6B9A' opacity='.22'/><circle r='60' fill='none' stroke='#FF6B9A' stroke-width='4'/><path d='M-36 -21 A42 42 0 0 1 -12 -43' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(1.30)'><path d='M0 24 L-22 0 Q-30 -22 -12 -24 Q-2 -24 0 -12 Q2 -24 12 -24 Q30 -22 22 0 Z' fill='#FF6B9A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 1.8
+     }
+    },
+    {
+     "id": "b3b",
+     "x": 390,
+     "y": 470,
+     "svg": "<circle r='60' fill='#7AA8FF' opacity='.22'/><circle r='60' fill='none' stroke='#7AA8FF' stroke-width='4'/><path d='M-36 -21 A42 42 0 0 1 -12 -43' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(1.30)'><circle cy='-14' r='11' fill='#7AA8FF' stroke='#141218' stroke-width='3'/><path d='M-18 26 Q-18 0 0 0 Q18 0 18 26 Z' fill='#7AA8FF' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 2.2
+     },
+     "keys": [
+      {
+       "at": "never even know",
+       "scale": 1.5,
+       "opacity": 0,
+       "dur": 0.25,
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "id": "b3c",
+     "x": 280,
+     "y": 700,
+     "svg": "<circle r='60' fill='#FFD27A' opacity='.22'/><circle r='60' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-36 -21 A42 42 0 0 1 -12 -43' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(1.30)'><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(0)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(45)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(90)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(135)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(180)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(225)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(270)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(315)'/><circle r='16' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 2.0
+     }
+    }
+   ]
+  },
+  {
+   "start": "Day one",
+   "bg": "void",
+   "camera": "pan_right",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 100,
+     "spin": 4,
+     "opacity": 0.12,
+     "color": "#FFF3A8"
+    },
+    {
+     "type": "dust",
+     "n": 20,
+     "color": "#FFF3A8"
+    }
+   ],
+   "props": "<rect x='-20' y='-20' width='580' height='1000' fill='#1A0F1F'/><path d='M-10 120 Q15 440 -10 800' stroke='#8E1F3A' stroke-width='60' fill='none'/><path d='M40 120 Q65 440 40 800' stroke='#8E1F3A' stroke-width='60' fill='none'/><path d='M90 120 Q115 440 90 800' stroke='#8E1F3A' stroke-width='60' fill='none'/><path d='M450 120 Q425 440 450 800' stroke='#8E1F3A' stroke-width='60' fill='none'/><path d='M500 120 Q475 440 500 800' stroke='#8E1F3A' stroke-width='60' fill='none'/><path d='M550 120 Q525 440 550 800' stroke='#8E1F3A' stroke-width='60' fill='none'/><rect x='-20' y='100' width='580' height='60' fill='#A8264A' stroke='#141218' stroke-width='5'/><path d='M-20 160 Q30 200 80 160 T180 160 T280 160 T380 160 T480 160 T580 160' fill='#A8264A' stroke='#141218' stroke-width='5'/><path d='M270 100 L120 820 L420 820 Z' fill='#FFF3A8' opacity='.16'/><ellipse cx='270' cy='815' rx='150' ry='22' fill='#FFF3A8' opacity='.25'/><rect x='-20' y='800' width='580' height='200' fill='#8B5E3C' stroke='#141218' stroke-width='5'/><path d='M40 800 L0 1000' stroke='#6B4A3A' stroke-width='4'/><path d='M120 800 L80 1000' stroke='#6B4A3A' stroke-width='4'/><path d='M200 800 L160 1000' stroke='#6B4A3A' stroke-width='4'/><path d='M280 800 L240 1000' stroke='#6B4A3A' stroke-width='4'/><path d='M360 800 L320 1000' stroke='#6B4A3A' stroke-width='4'/><path d='M440 800 L400 1000' stroke='#6B4A3A' stroke-width='4'/><path d='M520 800 L480 1000' stroke='#6B4A3A' stroke-width='4'/>",
+   "front_props": "<circle cx='40' cy='930' r='26' fill='#2A2238' stroke='#141218' stroke-width='3'/><circle cx='120' cy='945' r='26' fill='#2A2238' stroke='#141218' stroke-width='3'/><circle cx='200' cy='925' r='26' fill='#2A2238' stroke='#141218' stroke-width='3'/><circle cx='280' cy='950' r='26' fill='#2A2238' stroke='#141218' stroke-width='3'/><circle cx='360' cy='930' r='26' fill='#2A2238' stroke='#141218' stroke-width='3'/><circle cx='440' cy='945' r='26' fill='#2A2238' stroke='#141218' stroke-width='3'/><circle cx='520' cy='925' r='26' fill='#2A2238' stroke='#141218' stroke-width='3'/>",
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 150,
+     "y": 812,
+     "scale": 1.15,
+     "pose": "walk_a",
+     "face": "happy",
+     "look": 0.5,
+     "keys": [
+      {
+       "at": "Day one",
+       "x": 250,
+       "dur": 1.0,
+       "cycle": "walk"
+      },
+      {
+       "at": "You trip",
+       "cycle": null,
+       "pose": "fall",
+       "face": "shocked",
+       "rot": 70,
+       "dur": 0.25,
+       "sfx": "thud"
+      },
+      {
+       "at": "the whole school",
+       "pose": "lie",
+       "face": "sad",
+       "rot": 90,
+       "dur": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Tap#2",
+   "bg": "void",
+   "transition": "flash",
+   "cam_start": {
+    "zoom": 1.25,
+    "cx": 270,
+    "cy": 640
+   },
+   "cam": [
+    {
+     "at": "Tap#2",
+     "zoom": 1.0,
+     "cx": 270,
+     "cy": 560,
+     "dur": 2.0,
+     "ease": "out"
+    }
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "n": 30,
+     "color": "#A8264A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "cur5",
+     "x": 0,
+     "y": 0,
+     "svg": "<rect x='-20' y='-20' width='580' height='1000' fill='#1A0F1F'/><path d='M-10 120 Q15 440 -10 800' stroke='#8E1F3A' stroke-width='60' fill='none'/><path d='M40 120 Q65 440 40 800' stroke='#8E1F3A' stroke-width='60' fill='none'/><path d='M90 120 Q115 440 90 800' stroke='#8E1F3A' stroke-width='60' fill='none'/><path d='M450 120 Q425 440 450 800' stroke='#8E1F3A' stroke-width='60' fill='none'/><path d='M500 120 Q475 440 500 800' stroke='#8E1F3A' stroke-width='60' fill='none'/><path d='M550 120 Q525 440 550 800' stroke='#8E1F3A' stroke-width='60' fill='none'/><rect x='-20' y='100' width='580' height='60' fill='#A8264A' stroke='#141218' stroke-width='5'/><path d='M-20 160 Q30 200 80 160 T180 160 T280 160 T380 160 T480 160 T580 160' fill='#A8264A' stroke='#141218' stroke-width='5'/><rect x='-20' y='800' width='580' height='200' fill='#8B5E3C' stroke='#141218' stroke-width='5'/><path d='M40 800 L0 1000' stroke='#6B4A3A' stroke-width='4'/><path d='M120 800 L80 1000' stroke='#6B4A3A' stroke-width='4'/><path d='M200 800 L160 1000' stroke='#6B4A3A' stroke-width='4'/><path d='M280 800 L240 1000' stroke='#6B4A3A' stroke-width='4'/><path d='M360 800 L320 1000' stroke='#6B4A3A' stroke-width='4'/><path d='M440 800 L400 1000' stroke='#6B4A3A' stroke-width='4'/><path d='M520 800 L480 1000' stroke='#6B4A3A' stroke-width='4'/>",
+     "keys": [
+      {
+       "at": "and so is the stage",
+       "opacity": 0,
+       "dur": 1.0
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 812,
+     "scale": 1.2,
+     "pose": "idle",
+     "face": "happy",
+     "look": 0.3,
+     "keys": [
+      {
+       "at": "even remember being",
+       "pose": "shrug",
+       "face": "neutral",
+       "dur": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Week one",
+   "bg": "space",
+   "camera": "pan_left",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 80
+    }
+   ],
+   "objects": [
+    {
+     "id": "g6",
+     "x": 130,
+     "y": 480,
+     "svg": "<circle r='62' fill='#B9A6FF' opacity='.22'/><circle r='62' fill='none' stroke='#B9A6FF' stroke-width='4'/><path d='M-37 -22 A43 43 0 0 1 -12 -45' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(1.35)'><path d='M-22 26 L-22 -6 Q-22 -30 0 -30 Q22 -30 22 -6 L22 26 L12 18 L4 26 L-4 18 L-12 26 Z' fill='#F4F1FF' stroke='#141218' stroke-width='3'/><circle cx='-8' cy='-8' r='4' fill='#141218'/><circle cx='8' cy='-8' r='4' fill='#141218'/><ellipse cy='6' rx='5' ry='7' fill='#141218'/></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 1.7
+     },
+     "keys": [
+      {
+       "at": "a horror movie+0.5",
+       "scale": 1.5,
+       "opacity": 0,
+       "dur": 0.25,
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "id": "t6",
+     "x": 390,
+     "y": 560,
+     "svg": "<circle r='62' fill='#7FE0FF' opacity='.22'/><circle r='62' fill='none' stroke='#7FE0FF' stroke-width='4'/><path d='M-37 -22 A43 43 0 0 1 -12 -45' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(1.35)'><path d='M-20 -24 Q0 -32 20 -24 Q28 -6 18 8 L12 28 Q6 30 4 18 L0 8 L-4 18 Q-6 30 -12 28 L-18 8 Q-28 -6 -20 -24 Z' fill='#F4F1FF' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 2.1
+     },
+     "keys": [
+      {
+       "at": "the dentist+0.3",
+       "scale": 1.5,
+       "opacity": 0,
+       "dur": 0.25,
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "id": "m6",
+     "x": 230,
+     "y": 700,
+     "svg": "<circle r='66' fill='#FFB547' opacity='.22'/><circle r='66' fill='none' stroke='#FFB547' stroke-width='4'/><path d='M-40 -23 A46 46 0 0 1 -13 -48' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(1.43)'><rect x='-30' y='-20' width='60' height='36' rx='12' fill='#F4F1FF' stroke='#141218' stroke-width='3'/><path d='M-10 16 L-16 28 L2 16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='3'/><text y='6' font-size='18' font-weight='900' text-anchor='middle' font-family='Arial' fill='#141218'>MOM?</text></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 1.9
+     },
+     "keys": [
+      {
+       "at": "teacher mom+0.2",
+       "scale": 1.5,
+       "opacity": 0,
+       "dur": 0.25,
+       "ease": "out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Month one",
+   "bg": "cool_interior",
+   "camera": "push",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 18
+    }
+   ],
+   "objects": [
+    {
+     "id": "t7",
+     "x": 110,
+     "y": 470,
+     "svg": "<circle r='44' fill='#FF6B6B' opacity='.22'/><circle r='44' fill='none' stroke='#FF6B6B' stroke-width='4'/><path d='M-26 -15 A31 31 0 0 1 -9 -32' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.96)'><rect x='-20' y='-28' width='40' height='54' rx='4' fill='#F4F1FF' stroke='#141218' stroke-width='3'/><text y='14' font-size='34' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FF4D4D'>F</text></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 1.6
+     },
+     "keys": [
+      {
+       "at": "A lost game",
+       "scale": 1.5,
+       "opacity": 0,
+       "dur": 0.25,
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "id": "b7",
+     "x": 270,
+     "y": 440,
+     "svg": "<circle r='44' fill='#6BCB77' opacity='.22'/><circle r='44' fill='none' stroke='#6BCB77' stroke-width='4'/><path d='M-26 -15 A31 31 0 0 1 -9 -32' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.96)'><circle r='24' fill='#F4F1FF' stroke='#141218' stroke-width='3'/><path d='M0 -10 L10 -3 L6 9 L-6 9 L-10 -3 Z' fill='#141218'/></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 1.8
+     },
+     "keys": [
+      {
+       "at": "A fight with",
+       "scale": 1.5,
+       "opacity": 0,
+       "dur": 0.25,
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "id": "f7",
+     "x": 410,
+     "y": 470,
+     "svg": "<circle r='44' fill='#FFD27A' opacity='.22'/><circle r='44' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-26 -15 A31 31 0 0 1 -9 -32' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.96)'><path d='M6 -30 L-16 4 L-2 4 L-8 30 L16 -6 L2 -6 Z' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 2.0
+     },
+     "keys": [
+      {
+       "at": "After all",
+       "scale": 1.5,
+       "opacity": 0,
+       "dur": 0.25,
+       "ease": "out"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 170,
+     "y": 812,
+     "scale": 1.15,
+     "pose": "idle",
+     "face": "smug",
+     "look": 0.5,
+     "keys": [
+      {
+       "at": "You get greedy",
+       "pose": "cheer",
+       "face": "happy",
+       "dur": 0.2
+      },
+      {
+       "at": "A fight with",
+       "pose": "point",
+       "face": "focused",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "mia",
+     "char": "mia",
+     "x": 380,
+     "y": 812,
+     "scale": 1.1,
+     "flip": true,
+     "pose": "idle",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "your best friend Mia",
+       "face": "sad",
+       "pose": "slump",
+       "dur": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "After all",
+   "bg": "void",
+   "camera": "zoom_in",
+   "zoom": 1.25,
+   "cx": 270,
+   "cy": 560,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "bubbles",
+     "n": 30,
+     "speed": 0.6,
+     "color": "#BFE3FF"
+    }
+   ],
+   "props": "<rect x='-20' y='-20' width='580' height='1000' fill='#101A2E'/>",
+   "objects": [
+    {
+     "id": "bo8",
+     "x": 270,
+     "y": 580,
+     "svg": "<circle r='90' fill='#BFE3FF' opacity='.22'/><circle r='90' fill='none' stroke='#BFE3FF' stroke-width='4'/><path d='M-54 -31 A63 63 0 0 1 -18 -65' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(1.96)'><rect x='-12' y='-12' width='24' height='40' rx='8' fill='#BFE3FF' stroke='#141218' stroke-width='3'/><rect x='-9' y='-22' width='18' height='12' rx='3' fill='#FFB547' stroke='#141218' stroke-width='3'/><path d='M-5 -22 Q0 -34 5 -22' fill='#FFB547' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 2.4
+     },
+     "keys": [
+      {
+       "at": "from before you were three",
+       "opacity": 0.25,
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "sm80",
+     "x": 120,
+     "y": 700,
+     "svg": "<circle r='26' fill='#FFD27A' opacity='.22'/><circle r='26' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-16 -9 A18 18 0 0 1 -5 -19' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.57)'><path d='M0 -28 L8 -9 L28 -8 L12 5 L18 26 L0 14 L-18 26 L-12 5 L-28 -8 L-8 -9 Z' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "drift": [
+       0,
+       -40
+      ],
+      "bob": 5,
+      "period": 1.5
+     },
+     "keys": [
+      {
+       "at": "threw away",
+       "opacity": 0,
+       "dur": 1.5
+      }
+     ]
+    },
+    {
+     "id": "sm81",
+     "x": 420,
+     "y": 720,
+     "svg": "<circle r='26' fill='#6BCB77' opacity='.22'/><circle r='26' fill='none' stroke='#6BCB77' stroke-width='4'/><path d='M-16 -9 A18 18 0 0 1 -5 -19' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.57)'><circle r='24' fill='#F4F1FF' stroke='#141218' stroke-width='3'/><path d='M0 -10 L10 -3 L6 9 L-6 9 L-10 -3 Z' fill='#141218'/></g>",
+     "anim": {
+      "drift": [
+       0,
+       -40
+      ],
+      "bob": 5,
+      "period": 1.5
+     },
+     "keys": [
+      {
+       "at": "threw away",
+       "opacity": 0,
+       "dur": 1.5
+      }
+     ]
+    },
+    {
+     "id": "sm82",
+     "x": 160,
+     "y": 470,
+     "svg": "<circle r='26' fill='#FF6B9A' opacity='.22'/><circle r='26' fill='none' stroke='#FF6B9A' stroke-width='4'/><path d='M-16 -9 A18 18 0 0 1 -5 -19' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.57)'><path d='M0 24 L-22 0 Q-30 -22 -12 -24 Q-2 -24 0 -12 Q2 -24 12 -24 Q30 -22 22 0 Z' fill='#FF6B9A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "drift": [
+       0,
+       -40
+      ],
+      "bob": 5,
+      "period": 1.5
+     },
+     "keys": [
+      {
+       "at": "threw away",
+       "opacity": 0,
+       "dur": 1.5
+      }
+     ]
+    },
+    {
+     "id": "sm83",
+     "x": 400,
+     "y": 440,
+     "svg": "<circle r='26' fill='#FFD27A' opacity='.22'/><circle r='26' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-16 -9 A18 18 0 0 1 -5 -19' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.57)'><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(0)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(45)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(90)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(135)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(180)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(225)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(270)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(315)'/><circle r='16' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "drift": [
+       0,
+       -40
+      ],
+      "bob": 5,
+      "period": 1.5
+     },
+     "keys": [
+      {
+       "at": "threw away",
+       "opacity": 0,
+       "dur": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "But your brain",
+   "bg": "lab",
+   "camera": "reveal",
+   "cx": 270,
+   "cy": 560,
+   "zoom": 2.0,
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 560,
+     "r": 160,
+     "period": 1.4,
+     "color": "#B9A6FF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "br9",
+     "x": 270,
+     "y": 560,
+     "svg": "<circle r='190' fill='#FF9ECF' opacity='0.1'/><circle r='142' fill='#FF9ECF' opacity='0.1'/><circle r='95' fill='#FF9ECF' opacity='0.1'/><path d='M-120 10 C-150 -60 -110 -130 -40 -135 C0 -165 70 -150 95 -110 C150 -100 165 -30 140 15 C160 70 110 120 50 110 C20 140 -50 140 -70 105 C-130 110 -150 55 -120 10 Z' fill='#FF9ECF' stroke='#141218' stroke-width='7'/><path d='M-90 -40 Q-60 -80 -20 -60 Q10 -40 -10 -10' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M10 -110 Q30 -70 70 -80 Q110 -85 105 -40' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M-100 40 Q-60 20 -40 60 Q-20 95 20 70' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M30 10 Q70 -10 90 30 Q110 70 70 85' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M-30 -110 Q-60 -100 -70 -70' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M2 -150 L2 128' stroke='#D9649F' stroke-width='5' opacity='.6'/>",
+     "anim": {
+      "pulse": 0.05,
+      "period": 1.2
+     }
+    },
+    {
+     "id": "bx90",
+     "x": 110,
+     "y": 760,
+     "svg": "<rect x='-38' y='-30' width='76' height='60' fill='#B07A4F' stroke='#141218' stroke-width='4'/><path d='M-38 -10 L38 -10' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "bob": 4,
+      "period": 1.3
+     },
+     "keys": [
+      {
+       "at": "separate boxes",
+       "rot": -25,
+       "opacity": 0,
+       "y": 860,
+       "dur": 0.6,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "id": "bx91",
+     "x": 220,
+     "y": 760,
+     "svg": "<rect x='-38' y='-30' width='76' height='60' fill='#B07A4F' stroke='#141218' stroke-width='4'/><path d='M-38 -10 L38 -10' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "bob": 4,
+      "period": 1.5
+     },
+     "keys": [
+      {
+       "at": "separate boxes",
+       "rot": 25,
+       "opacity": 0,
+       "y": 860,
+       "dur": 0.6,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "id": "bx92",
+     "x": 330,
+     "y": 760,
+     "svg": "<rect x='-38' y='-30' width='76' height='60' fill='#B07A4F' stroke='#141218' stroke-width='4'/><path d='M-38 -10 L38 -10' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "bob": 4,
+      "period": 1.7000000000000002
+     },
+     "keys": [
+      {
+       "at": "separate boxes",
+       "rot": -25,
+       "opacity": 0,
+       "y": 860,
+       "dur": 0.6,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "id": "bx93",
+     "x": 440,
+     "y": 760,
+     "svg": "<rect x='-38' y='-30' width='76' height='60' fill='#B07A4F' stroke='#141218' stroke-width='4'/><path d='M-38 -10 L38 -10' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "bob": 4,
+      "period": 1.9000000000000001
+     },
+     "keys": [
+      {
+       "at": "separate boxes",
+       "rot": 25,
+       "opacity": 0,
+       "y": 860,
+       "dur": 0.6,
+       "ease": "in"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Every time you remember",
+   "bg": "void",
+   "camera": "static",
+   "transition": "cut",
+   "cam_start": {
+    "zoom": 0.9,
+    "cx": 270,
+    "cy": 500
+   },
+   "cam": [
+    {
+     "at": "Every time you remember",
+     "zoom": 1.05,
+     "cx": 270,
+     "cy": 500,
+     "dur": 4.0,
+     "ease": "inout"
+    }
+   ],
+   "fx": [
+    {
+     "type": "stars",
+     "n": 50
+    }
+   ],
+   "props": "<rect x='-20' y='-20' width='580' height='1000' fill='#120C24'/><path d='M120 430 L270 580' stroke='#B9A6FF' stroke-width='4' opacity='.55' stroke-dasharray='8 6'/><path d='M420 440 L270 580' stroke='#B9A6FF' stroke-width='4' opacity='.55' stroke-dasharray='8 6'/><path d='M90 650 L270 580' stroke='#B9A6FF' stroke-width='4' opacity='.55' stroke-dasharray='8 6'/><path d='M450 680 L270 580' stroke='#B9A6FF' stroke-width='4' opacity='.55' stroke-dasharray='8 6'/><path d='M120 430 L90 650' stroke='#B9A6FF' stroke-width='4' opacity='.55' stroke-dasharray='8 6'/><path d='M420 440 L450 680' stroke='#B9A6FF' stroke-width='4' opacity='.55' stroke-dasharray='8 6'/><path d='M270 360 L120 430' stroke='#B9A6FF' stroke-width='4' opacity='.55' stroke-dasharray='8 6'/><path d='M270 360 L420 440' stroke='#B9A6FF' stroke-width='4' opacity='.55' stroke-dasharray='8 6'/><path d='M90 650 L270 780' stroke='#B9A6FF' stroke-width='4' opacity='.55' stroke-dasharray='8 6'/><path d='M450 680 L270 780' stroke='#B9A6FF' stroke-width='4' opacity='.55' stroke-dasharray='8 6'/>",
+   "objects": [
+    {
+     "id": "core10",
+     "x": 270,
+     "y": 580,
+     "svg": "<circle r='60' fill='#FF9ECF' opacity='0.3'/><circle r='45' fill='#FF9ECF' opacity='0.3'/><circle r='30' fill='#FF9ECF' opacity='0.3'/>",
+     "anim": {
+      "pulse": 0.2,
+      "period": 0.8
+     }
+    },
+    {
+     "id": "n100",
+     "x": 120,
+     "y": 430,
+     "svg": "<circle r='40' fill='#FFD27A' opacity='.22'/><circle r='40' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><path d='M0 -28 L8 -9 L28 -8 L12 5 L18 26 L0 14 L-18 26 L-12 5 L-28 -8 L-8 -9 Z' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "pulse": 0.08,
+      "period": 0.9
+     }
+    },
+    {
+     "id": "n101",
+     "x": 420,
+     "y": 440,
+     "svg": "<circle r='40' fill='#B9A6FF' opacity='.22'/><circle r='40' fill='none' stroke='#B9A6FF' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><path d='M-22 26 L-22 -6 Q-22 -30 0 -30 Q22 -30 22 -6 L22 26 L12 18 L4 26 L-4 18 L-12 26 Z' fill='#F4F1FF' stroke='#141218' stroke-width='3'/><circle cx='-8' cy='-8' r='4' fill='#141218'/><circle cx='8' cy='-8' r='4' fill='#141218'/><ellipse cy='6' rx='5' ry='7' fill='#141218'/></g>",
+     "anim": {
+      "pulse": 0.08,
+      "period": 1.05
+     }
+    },
+    {
+     "id": "n102",
+     "x": 90,
+     "y": 650,
+     "svg": "<circle r='40' fill='#FF6B9A' opacity='.22'/><circle r='40' fill='none' stroke='#FF6B9A' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><path d='M0 24 L-22 0 Q-30 -22 -12 -24 Q-2 -24 0 -12 Q2 -24 12 -24 Q30 -22 22 0 Z' fill='#FF6B9A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "pulse": 0.08,
+      "period": 1.2
+     }
+    },
+    {
+     "id": "n103",
+     "x": 450,
+     "y": 680,
+     "svg": "<circle r='40' fill='#6BCB77' opacity='.22'/><circle r='40' fill='none' stroke='#6BCB77' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><circle r='24' fill='#F4F1FF' stroke='#141218' stroke-width='3'/><path d='M0 -10 L10 -3 L6 9 L-6 9 L-10 -3 Z' fill='#141218'/></g>",
+     "anim": {
+      "pulse": 0.08,
+      "period": 1.35
+     }
+    },
+    {
+     "id": "n104",
+     "x": 270,
+     "y": 360,
+     "svg": "<circle r='40' fill='#FFD27A' opacity='.22'/><circle r='40' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><path d='M6 -30 L-16 4 L-2 4 L-8 30 L16 -6 L2 -6 Z' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "pulse": 0.08,
+      "period": 1.5
+     }
+    },
+    {
+     "id": "n105",
+     "x": 270,
+     "y": 780,
+     "svg": "<circle r='40' fill='#7AA8FF' opacity='.22'/><circle r='40' fill='none' stroke='#7AA8FF' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><circle cy='-14' r='11' fill='#7AA8FF' stroke='#141218' stroke-width='3'/><path d='M-18 26 Q-18 0 0 0 Q18 0 18 26 Z' fill='#7AA8FF' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "pulse": 0.08,
+      "period": 1.65
+     }
+    }
+   ]
+  },
+  {
+   "start": "Pull one out",
+   "bg": "space",
+   "camera": "drift",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 60
+    }
+   ],
+   "objects": [
+    {
+     "id": "chain11",
+     "x": 200,
+     "y": 560,
+     "svg": "<path d='M0 0 L-110 -90 M0 0 L-120 110' stroke='#B9A6FF' stroke-width='5'/><g transform='translate(-110 -90)'><circle r='44' fill='#FF6B9A' opacity='.22'/><circle r='44' fill='none' stroke='#FF6B9A' stroke-width='4'/><path d='M-26 -15 A31 31 0 0 1 -9 -32' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.96)'><path d='M0 24 L-22 0 Q-30 -22 -12 -24 Q-2 -24 0 -12 Q2 -24 12 -24 Q30 -22 22 0 Z' fill='#FF6B9A' stroke='#141218' stroke-width='3'/></g></g><g transform='translate(-120 110)'><circle r='44' fill='#FFD27A' opacity='.22'/><circle r='44' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-26 -15 A31 31 0 0 1 -9 -32' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.96)'><path d='M0 -28 L8 -9 L28 -8 L12 5 L18 26 L0 14 L-18 26 L-12 5 L-28 -8 L-8 -9 Z' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g></g><circle r='56' fill='#FFD27A' opacity='.22'/><circle r='56' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-34 -20 A39 39 0 0 1 -11 -40' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(1.22)'><path d='M6 -30 L-16 4 L-2 4 L-8 30 L16 -6 L2 -6 Z' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "sway": 3,
+      "period": 0.6
+     },
+     "keys": [
+      {
+       "at": "Pull one out",
+       "x": 330,
+       "dur": 0.4,
+       "ease": "back"
+      },
+      {
+       "at": "drags others",
+       "x": 720,
+       "dur": 1.0,
+       "ease": "in",
+       "sfx": "whoosh"
+      }
+     ]
+    },
+    {
+     "id": "s11a",
+     "x": 420,
+     "y": 420,
+     "svg": "<circle r='40' fill='#FFD27A' opacity='.22'/><circle r='40' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(0)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(45)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(90)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(135)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(180)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(225)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(270)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(315)'/><circle r='16' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 1.4
+     }
+    },
+    {
+     "id": "s11b",
+     "x": 440,
+     "y": 720,
+     "svg": "<circle r='40' fill='#7FE0FF' opacity='.22'/><circle r='40' fill='none' stroke='#7FE0FF' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><path d='M-20 -24 Q0 -32 20 -24 Q28 -6 18 8 L12 28 Q6 30 4 18 L0 8 L-4 18 Q-6 30 -12 28 L-18 8 Q-28 -6 -20 -24 Z' fill='#F4F1FF' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 1.7
+     }
+    }
+   ]
+  },
+  {
+   "start": "You delete the fight",
+   "bg": "warm_interior",
+   "transition": "cut",
+   "cam_start": {
+    "zoom": 1.0,
+    "cx": 270,
+    "cy": 600
+   },
+   "cam": [
+    {
+     "at": "and now you",
+     "zoom": 2.0,
+     "cx": 150,
+     "cy": 600,
+     "dur": 1.2,
+     "ease": "inout"
+    }
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "n": 16
+    }
+   ],
+   "props": "<rect x='20' y='690' width='500' height='22' rx='6' fill='#B07A4F' stroke='#141218' stroke-width='4'/><rect x='50' y='712' width='16' height='100' fill='#6B4A3A'/><rect x='474' y='712' width='16' height='100' fill='#6B4A3A'/>",
+   "objects": [
+    {
+     "id": "tr12a",
+     "x": 150,
+     "y": 680,
+     "svg": "<rect x='-30' y='-8' width='60' height='14' rx='4' fill='#7FC0FF' stroke='#141218' stroke-width='3'/><circle cx='-8' cy='-12' r='9' fill='#FFB547' stroke='#141218' stroke-width='2'/>"
+    },
+    {
+     "id": "tr12b",
+     "x": 420,
+     "y": 680,
+     "svg": "<rect x='-30' y='-8' width='60' height='14' rx='4' fill='#7FC0FF' stroke='#141218' stroke-width='3'/><circle cx='-8' cy='-12' r='9' fill='#FFB547' stroke='#141218' stroke-width='2'/>"
+    },
+    {
+     "id": "f12",
+     "x": 270,
+     "y": 470,
+     "svg": "<circle r='40' fill='#FFD27A' opacity='.22'/><circle r='40' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><path d='M6 -30 L-16 4 L-2 4 L-8 30 L16 -6 L2 -6 Z' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 1.5
+     },
+     "keys": [
+      {
+       "at": "the fight with Mia+0.3",
+       "scale": 1.5,
+       "opacity": 0,
+       "dur": 0.25,
+       "ease": "out"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 140,
+     "y": 812,
+     "scale": 1.15,
+     "pose": "sit",
+     "face": "neutral",
+     "look": 0.6,
+     "keys": [
+      {
+       "at": "and now you",
+       "face": "worried",
+       "pose": "think",
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "mia",
+     "char": "mia",
+     "x": 430,
+     "y": 812,
+     "scale": 1.1,
+     "flip": true,
+     "pose": "sit",
+     "face": "sad",
+     "look": 0.2
+    }
+   ]
+  },
+  {
+   "start": "Month three",
+   "bg": "void",
+   "camera": "push",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "embers",
+     "n": 25,
+     "color": "#FF8A3D"
+    }
+   ],
+   "props": "<rect x='-20' y='-20' width='580' height='1000' fill='#3A2A30'/><rect x='-20' y='-20' width='580' height='520' fill='#4A3440'/><rect x='0' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='0' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='0' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='0' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='0' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='0' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='60' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='60' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='60' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='60' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='60' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='60' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='120' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='120' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='120' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='120' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='120' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='120' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='180' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='180' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='180' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='180' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='180' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='180' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='240' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='240' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='240' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='240' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='240' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='240' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='300' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='300' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='300' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='300' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='300' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='300' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='360' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='360' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='360' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='360' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='360' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='360' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='420' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='420' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='420' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='420' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='420' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='420' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='480' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='480' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='480' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='480' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='480' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='480' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='-20' y='640' width='580' height='360' fill='#6B4A3A' stroke='#141218' stroke-width='5'/><rect x='-20' y='620' width='580' height='26' fill='#D8D4E6' stroke='#141218' stroke-width='4'/>",
+   "objects": [
+    {
+     "id": "glow13",
+     "x": 330,
+     "y": 560,
+     "svg": "<circle r='70' fill='#FF6B3D' opacity='0.25'/><circle r='52' fill='#FF6B3D' opacity='0.25'/><circle r='35' fill='#FF6B3D' opacity='0.25'/>",
+     "anim": {
+      "pulse": 0.15,
+      "period": 0.7
+     }
+    },
+    {
+     "id": "st13",
+     "x": 380,
+     "y": 650,
+     "svg": "<rect x='-110' y='-30' width='220' height='190' rx='8' fill='#D8D4E6' stroke='#141218' stroke-width='5'/><rect x='-80' y='40' width='160' height='90' rx='8' fill='#2A2238' stroke='#141218' stroke-width='4'/><ellipse cx='-50' cy='-34' rx='42' ry='12' fill='#FF4D2E' stroke='#141218' stroke-width='4'/><ellipse cx='50' cy='-34' rx='42' ry='12' fill='#3A3448' stroke='#141218' stroke-width='4'/><circle cx='-70' cy='12' r='9' fill='#8E879C' stroke='#141218' stroke-width='3'/><circle cx='-35' cy='12' r='9' fill='#8E879C' stroke='#141218' stroke-width='3'/><circle cx='35' cy='12' r='9' fill='#8E879C' stroke='#141218' stroke-width='3'/><circle cx='70' cy='12' r='9' fill='#8E879C' stroke='#141218' stroke-width='3'/>"
+    },
+    {
+     "id": "fl13",
+     "x": 150,
+     "y": 470,
+     "svg": "<circle r='46' fill='#FF8A3D' opacity='.22'/><circle r='46' fill='none' stroke='#FF8A3D' stroke-width='4'/><path d='M-28 -16 A32 32 0 0 1 -9 -33' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(1.00)'><path d='M0 -30 Q20 -6 16 10 Q12 28 0 28 Q-12 28 -16 10 Q-18 -4 -4 -12 Q-2 -2 4 0 Q8 -14 0 -30 Z' fill='#FF8A3D' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 1.5
+     },
+     "keys": [
+      {
+       "at": "on the stove",
+       "scale": 1.5,
+       "opacity": 0,
+       "dur": 0.25,
+       "ease": "out"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 150,
+     "y": 812,
+     "scale": 1.15,
+     "pose": "idle",
+     "face": "neutral",
+     "look": 0.5,
+     "keys": [
+      {
+       "at": "burning your hand",
+       "pose": "think",
+       "face": "focused",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "So the next morning",
+   "bg": "void",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 1.8,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "embers",
+     "n": 30,
+     "color": "#FF8A3D",
+     "speed": 1.3
+    }
+   ],
+   "props": "<rect x='-20' y='-20' width='580' height='1000' fill='#3A2A30'/><rect x='-20' y='-20' width='580' height='520' fill='#4A3440'/><rect x='0' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='0' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='0' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='0' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='0' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='0' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='60' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='60' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='60' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='60' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='60' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='60' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='120' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='120' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='120' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='120' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='120' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='120' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='180' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='180' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='180' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='180' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='180' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='180' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='240' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='240' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='240' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='240' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='240' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='240' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='300' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='300' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='300' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='300' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='300' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='300' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='360' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='360' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='360' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='360' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='360' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='360' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='420' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='420' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='420' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='420' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='420' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='420' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='480' y='260' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='480' y='300' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='480' y='340' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='480' y='380' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='480' y='420' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='480' y='460' width='58' height='38' fill='none' stroke='#5C4452' stroke-width='3'/><rect x='-20' y='640' width='580' height='360' fill='#6B4A3A' stroke='#141218' stroke-width='5'/><rect x='-20' y='620' width='580' height='26' fill='#D8D4E6' stroke='#141218' stroke-width='4'/>",
+   "objects": [
+    {
+     "id": "glow14",
+     "x": 330,
+     "y": 616,
+     "svg": "<circle r='70' fill='#FF6B3D' opacity='0.25'/><circle r='52' fill='#FF6B3D' opacity='0.25'/><circle r='35' fill='#FF6B3D' opacity='0.25'/>",
+     "anim": {
+      "pulse": 0.15,
+      "period": 0.7
+     }
+    },
+    {
+     "id": "st14",
+     "x": 380,
+     "y": 650,
+     "svg": "<rect x='-110' y='-30' width='220' height='190' rx='8' fill='#D8D4E6' stroke='#141218' stroke-width='5'/><rect x='-80' y='40' width='160' height='90' rx='8' fill='#2A2238' stroke='#141218' stroke-width='4'/><ellipse cx='-50' cy='-34' rx='42' ry='12' fill='#FF4D2E' stroke='#141218' stroke-width='4'/><ellipse cx='50' cy='-34' rx='42' ry='12' fill='#3A3448' stroke='#141218' stroke-width='4'/><circle cx='-70' cy='12' r='9' fill='#8E879C' stroke='#141218' stroke-width='3'/><circle cx='-35' cy='12' r='9' fill='#8E879C' stroke='#141218' stroke-width='3'/><circle cx='35' cy='12' r='9' fill='#8E879C' stroke='#141218' stroke-width='3'/><circle cx='70' cy='12' r='9' fill='#8E879C' stroke='#141218' stroke-width='3'/>"
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 225,
+     "y": 812,
+     "scale": 1.2,
+     "pose": "idle",
+     "face": "happy",
+     "look": 0.6,
+     "keys": [
+      {
+       "at": "you touch",
+       "pose": "point",
+       "x": 245,
+       "dur": 0.4
+      },
+      {
+       "at": "the stove again",
+       "pose": "shrug",
+       "face": "shocked",
+       "x": 200,
+       "dur": 0.12,
+       "sfx": "buzz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Your brain stamps",
+   "bg": "void",
+   "camera": "zoom_in",
+   "zoom": 1.2,
+   "cx": 270,
+   "cy": 560,
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "alarm",
+     "period": 1.0
+    }
+   ],
+   "props": "<rect x='-20' y='-20' width='580' height='1000' fill='#1A0E14'/>",
+   "objects": [
+    {
+     "id": "br15",
+     "x": 270,
+     "y": 600,
+     "svg": "<circle r='190' fill='#FF9ECF' opacity='0.1'/><circle r='142' fill='#FF9ECF' opacity='0.1'/><circle r='95' fill='#FF9ECF' opacity='0.1'/><path d='M-120 10 C-150 -60 -110 -130 -40 -135 C0 -165 70 -150 95 -110 C150 -100 165 -30 140 15 C160 70 110 120 50 110 C20 140 -50 140 -70 105 C-130 110 -150 55 -120 10 Z' fill='#FF9ECF' stroke='#141218' stroke-width='7'/><path d='M-90 -40 Q-60 -80 -20 -60 Q10 -40 -10 -10' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M10 -110 Q30 -70 70 -80 Q110 -85 105 -40' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M-100 40 Q-60 20 -40 60 Q-20 95 20 70' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M30 10 Q70 -10 90 30 Q110 70 70 85' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M-30 -110 Q-60 -100 -70 -70' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M2 -150 L2 128' stroke='#D9649F' stroke-width='5' opacity='.6'/>",
+     "anim": {
+      "sway": 2,
+      "period": 1.5
+     }
+    },
+    {
+     "id": "sm15",
+     "x": 270,
+     "y": 580,
+     "front": true,
+     "svg": "<rect x='-60' y='-30' width='120' height='60' rx='8' fill='none' stroke='#FF4D4D' stroke-width='8'/><text y='16' font-size='40' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FF4D4D'>DANGER</text>",
+     "rot": -12,
+     "keys": [
+      {
+       "at": 0,
+       "opacity": 0
+      },
+      {
+       "at": "scary moments+0.2",
+       "opacity": 1,
+       "dur": 0.05
+      },
+      {
+       "at": "peeling off the stamps",
+       "y": 900,
+       "rot": 40,
+       "opacity": 0,
+       "dur": 1.0,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "id": "hd15",
+     "x": 270,
+     "y": 300,
+     "front": true,
+     "svg": "<rect x='-18' y='-130' width='36' height='80' rx='10' fill='#8B5E3C' stroke='#141218' stroke-width='4'/><rect x='-55' y='-55' width='110' height='30' rx='6' fill='#5C3A2A' stroke='#141218' stroke-width='4'/>",
+     "keys": [
+      {
+       "at": "scary moments",
+       "y": 560,
+       "dur": 0.2,
+       "ease": "in",
+       "sfx": "thud"
+      },
+      {
+       "at": "extra deep",
+       "y": 250,
+       "dur": 0.5,
+       "ease": "out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Weird, though",
+   "bg": "warm_interior",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 2.2,
+   "transition": "cut",
+   "fx": [
+    "glitch",
+    {
+     "type": "dust",
+     "n": 14
+    }
+   ],
+   "objects": [
+    {
+     "id": "band16",
+     "x": 0,
+     "y": 0,
+     "front": true,
+     "svg": "<rect x='-26' y='-10' width='52' height='20' rx='9' fill='#F2C9A0' stroke='#141218' stroke-width='3' transform='rotate(-20)'/><rect x='-9' y='-8' width='18' height='16' rx='3' fill='#E0A878' transform='rotate(-20)'/>",
+     "attach": "hero.hand",
+     "keys": [
+      {
+       "at": 0,
+       "attach": "hero.hand",
+       "dx": 0,
+       "dy": 0
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 240,
+     "y": 812,
+     "scale": 1.2,
+     "pose": "hold",
+     "face": "neutral",
+     "look": 0.3,
+     "keys": [
+      {
+       "at": "a bandage",
+       "face": "worried",
+       "look": -0.3,
+       "dur": 0.3
+      },
+      {
+       "at": "no idea",
+       "face": "shocked",
+       "dur": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Month six",
+   "bg": "city_day",
+   "camera": "pan_left",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "speedlines",
+     "dir": "left",
+     "speed": 2
+    },
+    {
+     "type": "rain",
+     "n": 40
+    }
+   ],
+   "objects": [
+    {
+     "id": "car17",
+     "x": -200,
+     "y": 740,
+     "svg": "<rect x='-150' y='-20' width='300' height='70' rx='22' fill='#5BA8FF' stroke='#141218' stroke-width='6'/><path d='M-90 -20 L-60 -80 L60 -80 L100 -20 Z' fill='#BFE3FF' stroke='#141218' stroke-width='6'/><path d='M0 -80 L0 -20' stroke='#141218' stroke-width='6'/><circle cx='-80' cy='52' r='30' fill='#141218'/><circle cx='-80' cy='52' r='12' fill='#8E879C'/><circle cx='85' cy='52' r='30' fill='#141218'/><circle cx='85' cy='52' r='12' fill='#8E879C'/><circle cx='-40' cy='-50' r='14' fill='#7AA8FF' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "bob": 3,
+      "period": 0.3
+     },
+     "keys": [
+      {
+       "at": "Every car ride",
+       "x": 270,
+       "dur": 1.0,
+       "ease": "out"
+      },
+      {
+       "at": "every rainy Sunday",
+       "x": 800,
+       "dur": 1.2,
+       "ease": "in",
+       "sfx": "whoosh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Looking back",
+   "bg": "void",
+   "camera": "static",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "warp",
+     "x": 270,
+     "y": 580,
+     "n": 60,
+     "speed": 1.2,
+     "color": "#B9A6FF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "ck18",
+     "x": 270,
+     "y": 580,
+     "svg": "<circle r='150' fill='#F4F1FF' stroke='#141218' stroke-width='10'/><rect x='-5' y='-140' width='10' height='26' rx='4' fill='#141218' transform='rotate(0)'/><rect x='-5' y='-140' width='10' height='26' rx='4' fill='#141218' transform='rotate(30)'/><rect x='-5' y='-140' width='10' height='26' rx='4' fill='#141218' transform='rotate(60)'/><rect x='-5' y='-140' width='10' height='26' rx='4' fill='#141218' transform='rotate(90)'/><rect x='-5' y='-140' width='10' height='26' rx='4' fill='#141218' transform='rotate(120)'/><rect x='-5' y='-140' width='10' height='26' rx='4' fill='#141218' transform='rotate(150)'/><rect x='-5' y='-140' width='10' height='26' rx='4' fill='#141218' transform='rotate(180)'/><rect x='-5' y='-140' width='10' height='26' rx='4' fill='#141218' transform='rotate(210)'/><rect x='-5' y='-140' width='10' height='26' rx='4' fill='#141218' transform='rotate(240)'/><rect x='-5' y='-140' width='10' height='26' rx='4' fill='#141218' transform='rotate(270)'/><rect x='-5' y='-140' width='10' height='26' rx='4' fill='#141218' transform='rotate(300)'/><rect x='-5' y='-140' width='10' height='26' rx='4' fill='#141218' transform='rotate(330)'/>",
+     "anim": {
+      "sway": 2,
+      "period": 0.8
+     },
+     "keys": [
+      {
+       "at": "shrinks to a blur",
+       "scale": 0.25,
+       "opacity": 0.3,
+       "dur": 1.2,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "id": "hl18",
+     "x": 270,
+     "y": 580,
+     "svg": "<rect x='-6' y='-125' width='12' height='135' rx='6' fill='#141218'/>",
+     "anim": {
+      "spin": 720
+     },
+     "keys": [
+      {
+       "at": "shrinks to a blur",
+       "scale": 0.25,
+       "opacity": 0.3,
+       "dur": 1.2,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "id": "hs18",
+     "x": 270,
+     "y": 580,
+     "svg": "<rect x='-8' y='-80' width='16' height='90' rx='8' fill='#FF6B6B' stroke='#141218' stroke-width='3'/><circle r='14' fill='#141218'/>",
+     "anim": {
+      "spin": 90
+     },
+     "keys": [
+      {
+       "at": "shrinks to a blur",
+       "scale": 0.25,
+       "opacity": 0.3,
+       "dur": 1.2,
+       "ease": "in"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "same reason one week",
+   "bg": "desert",
+   "camera": "pan_right",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 30,
+     "color": "#F2D27A"
+    },
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 380,
+     "spin": 5,
+     "opacity": 0.12,
+     "color": "#FFD27A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "cal0",
+     "x": 420,
+     "y": 470,
+     "rot": 10,
+     "svg": "<rect x='-30' y='-34' width='60' height='68' rx='5' fill='#F4F1FF' stroke='#141218' stroke-width='4'/><rect x='-30' y='-34' width='60' height='18' rx='5' fill='#FF6B6B' stroke='#141218' stroke-width='4'/><text y='24' font-size='28' font-weight='900' text-anchor='middle' font-family='Arial' fill='#141218'>1</text>",
+     "anim": {
+      "drift": [
+       -60,
+       -25
+      ],
+      "spin": -40,
+      "bob": 8,
+      "period": 1.2
+     }
+    },
+    {
+     "id": "cal1",
+     "x": 500,
+     "y": 560,
+     "rot": -15,
+     "svg": "<rect x='-30' y='-34' width='60' height='68' rx='5' fill='#F4F1FF' stroke='#141218' stroke-width='4'/><rect x='-30' y='-34' width='60' height='18' rx='5' fill='#FF6B6B' stroke='#141218' stroke-width='4'/><text y='24' font-size='28' font-weight='900' text-anchor='middle' font-family='Arial' fill='#141218'>2</text>",
+     "anim": {
+      "drift": [
+       -60,
+       -25
+      ],
+      "spin": 40,
+      "bob": 8,
+      "period": 1.2
+     }
+    },
+    {
+     "id": "cal2",
+     "x": 380,
+     "y": 640,
+     "rot": 20,
+     "svg": "<rect x='-30' y='-34' width='60' height='68' rx='5' fill='#F4F1FF' stroke='#141218' stroke-width='4'/><rect x='-30' y='-34' width='60' height='18' rx='5' fill='#FF6B6B' stroke='#141218' stroke-width='4'/><text y='24' font-size='28' font-weight='900' text-anchor='middle' font-family='Arial' fill='#141218'>3</text>",
+     "anim": {
+      "drift": [
+       -60,
+       -25
+      ],
+      "spin": -40,
+      "bob": 8,
+      "period": 1.2
+     }
+    },
+    {
+     "id": "cal3",
+     "x": 560,
+     "y": 430,
+     "rot": -5,
+     "svg": "<rect x='-30' y='-34' width='60' height='68' rx='5' fill='#F4F1FF' stroke='#141218' stroke-width='4'/><rect x='-30' y='-34' width='60' height='18' rx='5' fill='#FF6B6B' stroke='#141218' stroke-width='4'/><text y='24' font-size='28' font-weight='900' text-anchor='middle' font-family='Arial' fill='#141218'>4</text>",
+     "anim": {
+      "drift": [
+       -60,
+       -25
+      ],
+      "spin": 40,
+      "bob": 8,
+      "period": 1.2
+     }
+    },
+    {
+     "id": "cal4",
+     "x": 470,
+     "y": 700,
+     "rot": 12,
+     "svg": "<rect x='-30' y='-34' width='60' height='68' rx='5' fill='#F4F1FF' stroke='#141218' stroke-width='4'/><rect x='-30' y='-34' width='60' height='18' rx='5' fill='#FF6B6B' stroke='#141218' stroke-width='4'/><text y='24' font-size='28' font-weight='900' text-anchor='middle' font-family='Arial' fill='#141218'>5</text>",
+     "anim": {
+      "drift": [
+       -60,
+       -25
+      ],
+      "spin": -40,
+      "bob": 8,
+      "period": 1.2
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 60,
+     "y": 828,
+     "scale": 1.0,
+     "pose": "walk_a",
+     "face": "happy",
+     "look": 0.5,
+     "keys": [
+      {
+       "at": "same reason one week",
+       "x": 300,
+       "dur": 3.5,
+       "cycle": "walk",
+       "ease": "linear"
+      },
+      {
+       "at": "ordinary school days",
+       "cycle": null,
+       "pose": "cheer",
+       "dur": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Year one",
+   "bg": "dusk",
+   "camera": "reveal",
+   "cx": 270,
+   "cy": 560,
+   "zoom": 1.8,
+   "transition": "flash",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 560,
+     "spin": 8,
+     "opacity": 0.14,
+     "color": "#FFB547"
+    }
+   ],
+   "objects": [
+    {
+     "id": "c19",
+     "x": 130,
+     "y": 470,
+     "svg": "<circle r='70' fill='#8E879C' opacity='.22'/><circle r='70' fill='none' stroke='#8E879C' stroke-width='4'/><path d='M-42 -24 A49 49 0 0 1 -14 -50' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(1.52)'><g fill='#8E879C' stroke='#141218' stroke-width='3'><circle cx='-12' cy='-4' r='14'/><circle cx='8' cy='-10' r='16'/><circle cx='18' cy='4' r='11'/></g><path d='M-10 16 L-14 28 M2 16 L-2 28 M14 16 L10 28' stroke='#5BA8FF' stroke-width='4' stroke-linecap='round'/></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 1.6
+     },
+     "keys": [
+      {
+       "at": "A whole summer",
+       "scale": 1.5,
+       "opacity": 0,
+       "dur": 0.25,
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "id": "s19",
+     "x": 400,
+     "y": 520,
+     "svg": "<circle r='70' fill='#FFD27A' opacity='.22'/><circle r='70' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-42 -24 A49 49 0 0 1 -14 -50' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(1.52)'><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(0)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(45)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(90)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(135)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(180)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(225)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(270)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(315)'/><circle r='16' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 1.9
+     },
+     "keys": [
+      {
+       "at": "A person",
+       "scale": 1.5,
+       "opacity": 0,
+       "dur": 0.25,
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "id": "p19",
+     "x": 260,
+     "y": 690,
+     "svg": "<circle r='80' fill='#7AA8FF' opacity='.22'/><circle r='80' fill='none' stroke='#7AA8FF' stroke-width='4'/><path d='M-48 -28 A56 56 0 0 1 -16 -58' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(1.74)'><circle cy='-14' r='11' fill='#7AA8FF' stroke='#141218' stroke-width='3'/><path d='M-18 26 Q-18 0 0 0 Q18 0 18 26 Z' fill='#7AA8FF' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 8,
+      "sway": 4,
+      "period": 2.2
+     },
+     "keys": [
+      {
+       "at": "At dinner-0.3",
+       "scale": 1.5,
+       "opacity": 0,
+       "dur": 0.25,
+       "ease": "out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "At dinner",
+   "bg": "warm_interior",
+   "camera": "push",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 14
+    }
+   ],
+   "props": "<rect x='20' y='690' width='500' height='22' rx='6' fill='#B07A4F' stroke='#141218' stroke-width='4'/><rect x='50' y='712' width='16' height='100' fill='#6B4A3A'/><rect x='474' y='712' width='16' height='100' fill='#6B4A3A'/>",
+   "objects": [
+    {
+     "id": "tr20",
+     "x": 320,
+     "y": 680,
+     "svg": "<rect x='-30' y='-8' width='60' height='14' rx='4' fill='#7FC0FF' stroke='#141218' stroke-width='3'/><circle cx='-8' cy='-12' r='9' fill='#FFB547' stroke='#141218' stroke-width='2'/>"
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 150,
+     "y": 812,
+     "scale": 1.15,
+     "pose": "sit",
+     "face": "happy",
+     "look": 0.6,
+     "keys": [
+      {
+       "at": "have a cousin",
+       "face": "shocked",
+       "pose": "shrug",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "mom",
+     "char": "mom",
+     "x": 400,
+     "y": 812,
+     "scale": 1.15,
+     "flip": true,
+     "pose": "sit",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "your mom asks",
+       "pose": "point",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Your phone is full",
+   "bg": "void",
+   "camera": "zoom_in",
+   "zoom": 1.2,
+   "cx": 270,
+   "cy": 580,
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 580,
+     "spin": 5,
+     "opacity": 0.1,
+     "color": "#7FC0FF"
+    }
+   ],
+   "props": "<rect x='-20' y='-20' width='580' height='1000' fill='#0F1630'/>",
+   "objects": [
+    {
+     "id": "ph21",
+     "x": 270,
+     "y": 590,
+     "svg": "<rect x='-120' y='-230' width='240' height='460' rx='34' fill='#2A2238' stroke='#141218' stroke-width='8'/><rect x='-104' y='-200' width='208' height='400' rx='10' fill='#0D0B1A'/><rect x='-30' y='-220' width='60' height='10' rx='5' fill='#141218'/>",
+     "anim": {
+      "sway": 1.5,
+      "period": 2
+     }
+    },
+    {
+     "id": "pa21",
+     "x": 270,
+     "y": 500,
+     "svg": "<rect x='-95.0' y='-75.0' width='190' height='150' rx='8' fill='#7FC0FF' stroke='#F4F1FF' stroke-width='6'/><circle cx='48' cy='-30' r='18' fill='#FFD27A'/><path d='M-95.0 8 Q0 -8 95.0 8 L95.0 38 L-95.0 38 Z' fill='#2F6FD6'/><path d='M-95.0 38 L95.0 38 L95.0 75.0 L-95.0 75.0 Z' fill='#F2D27A'/><path d='M-57 52 L-61 -22' stroke='#6B4A3A' stroke-width='6'/><path d='M-61 -22 q-30 -6 -40 14 M-61 -22 q30 -8 40 12 M-61 -22 q-6 -26 -26 -30' stroke='#3E9A4E' stroke-width='7' fill='none' stroke-linecap='round'/><text x='80' y='66' font-size='26' font-weight='900' text-anchor='end' font-family='Arial' fill='#FF4D4D'>?</text>",
+     "keys": [
+      {
+       "at": "a beach",
+       "x": -200,
+       "dur": 0.5,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "id": "pb21",
+     "x": 270,
+     "y": 680,
+     "svg": "<rect x='-95.0' y='-75.0' width='190' height='150' rx='8' fill='#7FC0FF' stroke='#F4F1FF' stroke-width='6'/><circle cx='48' cy='-30' r='18' fill='#FFD27A'/><path d='M-95.0 8 Q0 -8 95.0 8 L95.0 38 L-95.0 38 Z' fill='#2F6FD6'/><path d='M-95.0 38 L95.0 38 L95.0 75.0 L-95.0 75.0 Z' fill='#F2D27A'/><path d='M-57 52 L-61 -22' stroke='#6B4A3A' stroke-width='6'/><path d='M-61 -22 q-30 -6 -40 14 M-61 -22 q30 -8 40 12 M-61 -22 q-6 -26 -26 -30' stroke='#3E9A4E' stroke-width='7' fill='none' stroke-linecap='round'/><text x='80' y='66' font-size='26' font-weight='900' text-anchor='end' font-family='Arial' fill='#FF4D4D'>?</text>",
+     "keys": [
+      {
+       "at": "a beach",
+       "y": 500,
+       "dur": 0.5
+      },
+      {
+       "at": "never seen",
+       "x": -200,
+       "dur": 0.5,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "id": "pc21",
+     "x": 700,
+     "y": 500,
+     "svg": "<rect x='-95.0' y='-75.0' width='190' height='150' rx='8' fill='#7FC0FF' stroke='#F4F1FF' stroke-width='6'/><circle cx='48' cy='-30' r='18' fill='#FFD27A'/><path d='M-95.0 8 Q0 -8 95.0 8 L95.0 38 L-95.0 38 Z' fill='#2F6FD6'/><path d='M-95.0 38 L95.0 38 L95.0 75.0 L-95.0 75.0 Z' fill='#F2D27A'/><path d='M-57 52 L-61 -22' stroke='#6B4A3A' stroke-width='6'/><path d='M-61 -22 q-30 -6 -40 14 M-61 -22 q30 -8 40 12 M-61 -22 q-6 -26 -26 -30' stroke='#3E9A4E' stroke-width='7' fill='none' stroke-linecap='round'/><text x='80' y='66' font-size='26' font-weight='900' text-anchor='end' font-family='Arial' fill='#FF4D4D'>?</text>",
+     "keys": [
+      {
+       "at": "never seen",
+       "x": 270,
+       "dur": 0.5,
+       "ease": "out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "and a dog",
+   "bg": "cool_interior",
+   "camera": "pan_right",
+   "transition": "cut",
+   "props": "<rect x='330' y='420' width='120' height='390' fill='#5C6A9A' stroke='#141218' stroke-width='5'/><circle cx='432' cy='620' r='7' fill='#FFD27A'/><rect x='60' y='450' width='70' height='56' fill='#F4F1FF' stroke='#141218' stroke-width='4'/><rect x='170' y='450' width='70' height='56' fill='#F4F1FF' stroke='#141218' stroke-width='4'/>",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 14
+    }
+   ],
+   "objects": [
+    {
+     "id": "dg22",
+     "x": 170,
+     "y": 740,
+     "svg": "<ellipse cx='0' cy='0' rx='70' ry='38' fill='#E0A050' stroke='#141218' stroke-width='5'/><rect x='-55' y='20' width='16' height='52' rx='7' fill='#E0A050' stroke='#141218' stroke-width='4'/><rect x='-30' y='20' width='16' height='52' rx='7' fill='#E0A050' stroke='#141218' stroke-width='4'/><rect x='22' y='20' width='16' height='52' rx='7' fill='#E0A050' stroke='#141218' stroke-width='4'/><rect x='46' y='20' width='16' height='52' rx='7' fill='#E0A050' stroke='#141218' stroke-width='4'/><circle cx='68' cy='-38' r='36' fill='#E0A050' stroke='#141218' stroke-width='5'/><ellipse cx='60' cy='-62' rx='14' ry='26' fill='#A86A30' stroke='#141218' stroke-width='4' transform='rotate(-20 60 -62)'/><circle cx='80' cy='-44' r='6' fill='#141218'/><ellipse cx='102' cy='-30' rx='9' ry='7' fill='#141218'/><path d='M84 -16 Q92 -4 100 -16' stroke='#141218' stroke-width='4' fill='#FF6B9A'/>",
+     "anim": {
+      "bob": 4,
+      "period": 0.4
+     }
+    },
+    {
+     "id": "tl22",
+     "x": 104,
+     "y": 730,
+     "svg": "<path d='M0 0 Q-30 -30 -20 -60' stroke='#E0A050' stroke-width='14' fill='none' stroke-linecap='round'/><path d='M0 0 Q-30 -30 -20 -60' stroke='#141218' stroke-width='3' fill='none' opacity='.5'/>",
+     "anim": {
+      "sway": 30,
+      "period": 0.25
+     }
+    },
+    {
+     "id": "q22",
+     "x": 400,
+     "y": 470,
+     "svg": "<text font-size='70' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFD27A' stroke='#141218' stroke-width='3'>?</text>",
+     "anim": {
+      "bob": 8,
+      "period": 0.9
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 390,
+     "y": 812,
+     "scale": 1.15,
+     "flip": true,
+     "pose": "idle",
+     "face": "worried",
+     "look": 0.2,
+     "keys": [
+      {
+       "at": "wagging at you",
+       "pose": "shrug",
+       "dur": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Your friends laugh",
+   "bg": "day_park",
+   "camera": "push",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 3,
+     "opacity": 0.7
+    }
+   ],
+   "objects": [
+    {
+     "id": "hb22",
+     "x": 360,
+     "y": 470,
+     "svg": "<text font-size='52' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFD27A' stroke='#141218' stroke-width='3'>HA HA</text>",
+     "anim": {
+      "bob": 10,
+      "sway": 5,
+      "period": 0.5
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 140,
+     "y": 815,
+     "scale": 1.1,
+     "pose": "idle",
+     "face": "neutral",
+     "look": 0.5,
+     "keys": [
+      {
+       "at": "never heard",
+       "pose": "shrug",
+       "face": "worried",
+       "dur": 0.3
+      },
+      {
+       "at": "You laugh along",
+       "pose": "cheer",
+       "face": "happy",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "mia",
+     "char": "mia",
+     "x": 300,
+     "y": 815,
+     "scale": 1.05,
+     "flip": true,
+     "pose": "cheer",
+     "face": "happy"
+    },
+    {
+     "id": "leo",
+     "char": "leo",
+     "x": 420,
+     "y": 815,
+     "scale": 1.05,
+     "flip": true,
+     "pose": "cheer",
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "start": "inside your pillowcase",
+   "bg": "night_city",
+   "camera": "reveal",
+   "cx": 300,
+   "cy": 640,
+   "zoom": 2.2,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 40
+    },
+    {
+     "type": "pulse",
+     "x": 300,
+     "y": 640,
+     "r": 50,
+     "period": 1.2,
+     "color": "#FFF3C4"
+    }
+   ],
+   "props": "<rect x='30' y='700' width='480' height='70' rx='12' fill='#5B6CC9' stroke='#141218' stroke-width='5'/><rect x='30' y='770' width='20' height='40' fill='#6B4A3A'/><rect x='490' y='770' width='20' height='40' fill='#6B4A3A'/><rect x='10' y='560' width='26' height='250' rx='6' fill='#8B5E3C' stroke='#141218' stroke-width='4'/>",
+   "objects": [
+    {
+     "id": "pl23",
+     "x": 250,
+     "y": 670,
+     "svg": "<path d='M-120 -40 Q0 -70 120 -40 Q140 0 120 40 Q0 70 -120 40 Q-140 0 -120 -40 Z' fill='#F4F1FF' stroke='#141218' stroke-width='5'/>"
+    },
+    {
+     "id": "nt23",
+     "x": 300,
+     "y": 660,
+     "svg": "<rect x='-34' y='-24' width='68' height='48' rx='3' fill='#FFF3C4' stroke='#141218' stroke-width='4'/><path d='M-22 -8 L22 -8 M-22 4 L14 4 M-22 14 L18 14' stroke='#5C4452' stroke-width='3'/>",
+     "anim": {
+      "pulse": 0.08,
+      "period": 1.0
+     },
+     "keys": [
+      {
+       "at": "a folded note",
+       "y": 600,
+       "rot": -8,
+       "dur": 0.6,
+       "ease": "out",
+       "sfx": "swish"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "your handwriting",
+   "bg": "void",
+   "camera": "zoom_in",
+   "zoom": 1.15,
+   "cx": 270,
+   "cy": 600,
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 20,
+     "color": "#FFF3C4"
+    }
+   ],
+   "props": "<rect x='-20' y='-20' width='580' height='1000' fill='#1A1430'/>",
+   "objects": [
+    {
+     "id": "nb24",
+     "x": 270,
+     "y": 600,
+     "rot": -3,
+     "svg": "<rect x='-210' y='-170' width='420' height='340' rx='6' fill='#FFF3C4' stroke='#141218' stroke-width='6'/><path d='M-210 -60 L210 -60' stroke='#E8D9A0' stroke-width='4'/><path d='M-210 -100 L210 -100 M-210 -20 L210 -20 M-210 20 L210 20 M-210 60 L210 60' stroke='#E8D9A0' stroke-width='3'/><text x='0' y='-110' font-size='40' font-weight='700' text-anchor='middle' font-family='Comic Sans MS, Comic Neue, cursive' fill='#2F3FA8' transform='rotate(-3)'>DON'T DELETE</text><text x='0' y='-55' font-size='40' font-weight='700' text-anchor='middle' font-family='Comic Sans MS, Comic Neue, cursive' fill='#2F3FA8' transform='rotate(-3)'>THIS NOTE!</text><text x='0' y='20' font-size='26' font-weight='700' text-anchor='middle' font-family='Comic Sans MS, Comic Neue, cursive' fill='#2F3FA8'>times deleted:</text>",
+     "anim": {
+      "sway": 1.5,
+      "period": 2.0
+     }
+    },
+    {
+     "id": "ta24",
+     "x": 270,
+     "y": 600,
+     "rot": -3,
+     "svg": "<path d='M-170 70 L-166 130' stroke='#2F3FA8' stroke-width='6' stroke-linecap='round'/><path d='M-150 70 L-146 130' stroke='#2F3FA8' stroke-width='6' stroke-linecap='round'/><path d='M-130 70 L-126 130' stroke='#2F3FA8' stroke-width='6' stroke-linecap='round'/><path d='M-110 70 L-106 130' stroke='#2F3FA8' stroke-width='6' stroke-linecap='round'/><path d='M-180 120 L-95 80' stroke='#2F3FA8' stroke-width='6' stroke-linecap='round'/><path d='M-60 70 L-56 130' stroke='#2F3FA8' stroke-width='6' stroke-linecap='round'/><path d='M-40 70 L-36 130' stroke='#2F3FA8' stroke-width='6' stroke-linecap='round'/><path d='M-20 70 L-16 130' stroke='#2F3FA8' stroke-width='6' stroke-linecap='round'/><path d='M0 70 L4 130' stroke='#2F3FA8' stroke-width='6' stroke-linecap='round'/><path d='M-70 120 L15 80' stroke='#2F3FA8' stroke-width='6' stroke-linecap='round'/><path d='M50 70 L54 130' stroke='#2F3FA8' stroke-width='6' stroke-linecap='round'/>",
+     "keys": [
+      {
+       "at": 0,
+       "opacity": 0
+      },
+      {
+       "at": "eleven times",
+       "opacity": 1,
+       "dur": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "you felt happier",
+   "bg": "night_city",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 2.0,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 50
+    }
+   ],
+   "props": "<rect x='30' y='700' width='480' height='70' rx='12' fill='#5B6CC9' stroke='#141218' stroke-width='5'/><rect x='30' y='770' width='20' height='40' fill='#6B4A3A'/><rect x='490' y='770' width='20' height='40' fill='#6B4A3A'/><rect x='10' y='560' width='26' height='250' rx='6' fill='#8B5E3C' stroke='#141218' stroke-width='4'/>",
+   "objects": [
+    {
+     "id": "nt25",
+     "x": 0,
+     "y": 0,
+     "front": true,
+     "svg": "<rect x='-34' y='-24' width='68' height='48' rx='3' fill='#FFF3C4' stroke='#141218' stroke-width='4'/><path d='M-22 -8 L22 -8 M-22 4 L14 4 M-22 14 L18 14' stroke='#5C4452' stroke-width='3'/>",
+     "keys": [
+      {
+       "at": 0,
+       "attach": "hero.hand",
+       "dx": 10,
+       "dy": -20
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 260,
+     "y": 812,
+     "scale": 1.2,
+     "pose": "hold",
+     "face": "worried",
+     "look": 0.4,
+     "keys": [
+      {
+       "at": "you felt happier",
+       "face": "sad",
+       "dur": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Your thumb",
+   "bg": "void",
+   "camera": "drift",
+   "transition": "cut",
+   "cam_start": {
+    "zoom": 2.2,
+    "cx": 260,
+    "cy": 560
+   },
+   "cam": [
+    {
+     "at": "Your thumb",
+     "zoom": 2.4,
+     "cx": 260,
+     "cy": 555,
+     "dur": 3.0,
+     "ease": "inout"
+    }
+   ],
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 300,
+     "y": 545,
+     "r": 40,
+     "period": 0.8,
+     "color": "#FF9ECF"
+    },
+    {
+     "type": "stars",
+     "n": 30
+    }
+   ],
+   "props": "<rect x='-20' y='-20' width='580' height='1000' fill='#140E26'/>",
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 250,
+     "y": 812,
+     "scale": 1.2,
+     "pose": "think",
+     "face": "worried",
+     "look": 0.3,
+     "shadow": false,
+     "keys": [
+      {
+       "at": "gone forever#2",
+       "face": "focused",
+       "dur": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "So tomorrow",
+   "bg": "void",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 70,
+     "speed": 0.6
+    },
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 580,
+     "r": 150,
+     "period": 1.6,
+     "color": "#FF9ECF"
+    }
+   ],
+   "cam_start": {
+    "zoom": 1.0,
+    "cx": 270,
+    "cy": 580
+   },
+   "cam": [
+    {
+     "at": "So tomorrow",
+     "zoom": 1.35,
+     "cx": 270,
+     "cy": 620,
+     "dur": 3.5,
+     "ease": "inout"
+    }
+   ],
+   "objects": [
+    {
+     "id": "zbr",
+     "x": 270,
+     "y": 580,
+     "svg": "<circle r='190' fill='#FF9ECF' opacity='0.1'/><circle r='142' fill='#FF9ECF' opacity='0.1'/><circle r='95' fill='#FF9ECF' opacity='0.1'/><path d='M-120 10 C-150 -60 -110 -130 -40 -135 C0 -165 70 -150 95 -110 C150 -100 165 -30 140 15 C160 70 110 120 50 110 C20 140 -50 140 -70 105 C-130 110 -150 55 -120 10 Z' fill='#FF9ECF' stroke='#141218' stroke-width='7'/><path d='M-90 -40 Q-60 -80 -20 -60 Q10 -40 -10 -10' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M10 -110 Q30 -70 70 -80 Q110 -85 105 -40' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M-100 40 Q-60 20 -40 60 Q-20 95 20 70' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M30 10 Q70 -10 90 30 Q110 70 70 85' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M-30 -110 Q-60 -100 -70 -70' stroke='#D9649F' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M2 -150 L2 128' stroke='#D9649F' stroke-width='5' opacity='.6'/>",
+     "anim": {
+      "pulse": 0.04,
+      "period": 1.6,
+      "sway": 2
+     }
+    },
+    {
+     "id": "zb0",
+     "x": 80,
+     "y": 500,
+     "svg": "<circle r='40' fill='#FFD27A' opacity='.22'/><circle r='40' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><path d='M0 -28 L8 -9 L28 -8 L12 5 L18 26 L0 14 L-18 26 L-12 5 L-28 -8 L-8 -9 Z' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 12,
+      "sway": 5,
+      "period": 1.6,
+      "drift": [
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "id": "zb1",
+     "x": 460,
+     "y": 500,
+     "svg": "<circle r='40' fill='#B9A6FF' opacity='.22'/><circle r='40' fill='none' stroke='#B9A6FF' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><path d='M-22 26 L-22 -6 Q-22 -30 0 -30 Q22 -30 22 -6 L22 26 L12 18 L4 26 L-4 18 L-12 26 Z' fill='#F4F1FF' stroke='#141218' stroke-width='3'/><circle cx='-8' cy='-8' r='4' fill='#141218'/><circle cx='8' cy='-8' r='4' fill='#141218'/><ellipse cy='6' rx='5' ry='7' fill='#141218'/></g>",
+     "anim": {
+      "bob": 12,
+      "sway": 5,
+      "period": 1.85,
+      "drift": [
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "id": "zb2",
+     "x": 60,
+     "y": 660,
+     "svg": "<circle r='40' fill='#7FE0FF' opacity='.22'/><circle r='40' fill='none' stroke='#7FE0FF' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><path d='M-20 -24 Q0 -32 20 -24 Q28 -6 18 8 L12 28 Q6 30 4 18 L0 8 L-4 18 Q-6 30 -12 28 L-18 8 Q-28 -6 -20 -24 Z' fill='#F4F1FF' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 12,
+      "sway": 5,
+      "period": 2.1,
+      "drift": [
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "id": "zb3",
+     "x": 475,
+     "y": 680,
+     "svg": "<circle r='40' fill='#FF6B9A' opacity='.22'/><circle r='40' fill='none' stroke='#FF6B9A' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><path d='M0 24 L-22 0 Q-30 -22 -12 -24 Q-2 -24 0 -12 Q2 -24 12 -24 Q30 -22 22 0 Z' fill='#FF6B9A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 12,
+      "sway": 5,
+      "period": 2.35,
+      "drift": [
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "id": "zb4",
+     "x": 130,
+     "y": 800,
+     "svg": "<circle r='40' fill='#6BCB77' opacity='.22'/><circle r='40' fill='none' stroke='#6BCB77' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><circle r='24' fill='#F4F1FF' stroke='#141218' stroke-width='3'/><path d='M0 -10 L10 -3 L6 9 L-6 9 L-10 -3 Z' fill='#141218'/></g>",
+     "anim": {
+      "bob": 12,
+      "sway": 5,
+      "period": 2.6,
+      "drift": [
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "id": "zb5",
+     "x": 410,
+     "y": 810,
+     "svg": "<circle r='40' fill='#FFD27A' opacity='.22'/><circle r='40' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(0)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(45)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(90)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(135)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(180)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(225)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(270)'/><rect x='-3' y='-30' width='6' height='10' rx='3' fill='#FFD27A' transform='rotate(315)'/><circle r='16' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 12,
+      "sway": 5,
+      "period": 2.85,
+      "drift": [
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "id": "zb6",
+     "x": 270,
+     "y": 840,
+     "svg": "<circle r='40' fill='#FFD27A' opacity='.22'/><circle r='40' fill='none' stroke='#FFD27A' stroke-width='4'/><path d='M-24 -14 A28 28 0 0 1 -8 -29' stroke='#FFFFFF' stroke-width='5' fill='none' opacity='.7' stroke-linecap='round'/><g transform='scale(0.87)'><path d='M6 -30 L-16 4 L-2 4 L-8 30 L16 -6 L2 -6 Z' fill='#FFD27A' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 12,
+      "sway": 5,
+      "period": 3.1,
+      "drift": [
+       0,
+       0
+      ]
+     }
+    }
+   ]
   }
  ],
- "hud": []
+ "hud": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "until": "One tap",
+   "small": "WHAT IF YOU COULD",
+   "text": "DELETE ANY MEMORY?",
+   "color": "#FF9ECF",
+   "size": 66,
+   "top": 150
+  },
+  {
+   "type": "title",
+   "at": "no trace at all",
+   "until": "Day one",
+   "text": "NO TRACE",
+   "color": "#F4F1FF",
+   "size": 100,
+   "top": 160,
+   "captions": true
+  },
+  {
+   "type": "marker",
+   "at": "Day one",
+   "until": "Tap#2",
+   "text": "DAY 1",
+   "color": "#FFD27A"
+  },
+  {
+   "type": "marker",
+   "at": "Week one",
+   "until": "You delete a horror",
+   "text": "WEEK 1",
+   "color": "#B9A6FF"
+  },
+  {
+   "type": "marker",
+   "at": "Month one",
+   "until": "You get greedy",
+   "text": "MONTH 1",
+   "color": "#7FE0FF"
+  },
+  {
+   "type": "note",
+   "at": "almost everything",
+   "until": "But your brain",
+   "label": "REAL SCIENCE",
+   "text": "Almost no one remembers being 2."
+  },
+  {
+   "type": "title",
+   "at": "rebuilds it",
+   "until": "Pull one out",
+   "text": "REBUILT",
+   "color": "#B9A6FF",
+   "size": 96,
+   "top": 160,
+   "captions": true,
+   "small": "EVERY TIME YOU REMEMBER"
+  },
+  {
+   "type": "marker",
+   "at": "Month three",
+   "until": "You delete burning",
+   "text": "MONTH 3",
+   "color": "#FF8A3D"
+  },
+  {
+   "type": "note",
+   "at": "Your brain stamps",
+   "until": "Weird, though",
+   "label": "REAL SCIENCE",
+   "text": "Scary moments are stored extra strongly."
+  },
+  {
+   "type": "marker",
+   "at": "Month six",
+   "until": "You delete boredom",
+   "text": "MONTH 6",
+   "color": "#5BA8FF"
+  },
+  {
+   "type": "marker",
+   "at": "Year one",
+   "until": "You go bigger",
+   "text": "YEAR 1",
+   "color": "#FFB547"
+  },
+  {
+   "type": "title",
+   "at": "delete this note",
+   "until": "already deleted it",
+   "text": "DON'T DELETE THIS NOTE",
+   "color": "#FFF3C4",
+   "size": 58,
+   "top": 150,
+   "captions": false
+  },
+  {
+   "type": "title",
+   "at": "eleven times",
+   "until": "you felt happier",
+   "text": "11 TIMES",
+   "color": "#FF6B6B",
+   "size": 110,
+   "top": 160,
+   "captions": true,
+   "small": "ALREADY DELETED",
+   "sfx": "boom"
+  },
+  {
+   "type": "title",
+   "at": "the twelfth time",
+   "text": "#12",
+   "color": "#FF9ECF",
+   "size": 130,
+   "top": 160,
+   "captions": true
+  }
+ ],
+ "accent": "#FF9ECF",
+ "show_ep": false,
+ "thumbnail": "eleven times+0.6",
+ "highlights": {
+  "any memory": "amber",
+  "no trace at all": "amber",
+  "never even know": "amber",
+  "before you were three": "green",
+  "rebuilds it": "green",
+  "drags others with it": "amber",
+  "touch the stove again": "amber",
+  "extra deep": "green",
+  "a bandage": "amber",
+  "shrinks to a blur": "green",
+  "A person": "amber",
+  "have a cousin": "amber",
+  "eleven times": "amber",
+  "twelfth time": "amber"
+ },
+ "music": [
+  {
+   "track": "music/the-forest-awakes.mp3",
+   "at": 0
+  },
+  {
+   "track": "music/unknown.mp3",
+   "at": "But your brain"
+  },
+  {
+   "track": "music/remember.mp3",
+   "at": "inside your pillowcase"
+  }
+ ],
+ "music_db_below_voice": 20,
+ "shakes": [
+  {
+   "at": "the stove again",
+   "amp": 14,
+   "dur": 0.5
+  },
+  {
+   "at": "A person",
+   "amp": 12,
+   "dur": 0.5
+  },
+  {
+   "at": "eleven times",
+   "amp": 10,
+   "dur": 0.4,
+   "sfx": ""
+  }
+ ],
+ "flashes": [
+  {
+   "at": "Tap#2",
+   "dur": 0.15,
+   "color": "#fff"
+  },
+  {
+   "at": "the stove again",
+   "dur": 0.15,
+   "color": "#FF6B3D"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "riser",
+   "at": "inside your pillowcase",
+   "gain": 0.5
+  }
+ ]
 }

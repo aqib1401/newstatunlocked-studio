@@ -2117,5 +2117,22 @@
    }
   },
   "length_bucket": "under 60 s"
+ },
+ {
+  "ep": 52,
+  "v": 2,
+  "title": "What If You Could Delete Any Memory?",
+  "lane": "MIND",
+  "shape": "B timeline",
+  "ending": "twist",
+  "duration_s": 104.4,
+  "status": "rendered",
+  "video": "videos/ep52.mp4",
+  "rendered_at": "2026-12-02T22:57:43Z",
+  "critic": "REVISE 6.2 (revised once)",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  }
  }
 ]
