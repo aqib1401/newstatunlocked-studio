@@ -1233,12 +1233,13 @@
  {
   "id": 69,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Could Run at the Speed of Sound?",
   "lane": "BODY",
   "premise": "1,235 km/h on foot: London to Paris in fifteen minutes.",
   "science": "Air resistance grows with the square of speed; a sonic boom; friction heats the air in front of you.",
-  "twist": "Every step you take breaks every window on the street."
+  "twist": "Every step you take breaks every window on the street.",
+  "ep": 51
  },
  {
   "id": 70,
