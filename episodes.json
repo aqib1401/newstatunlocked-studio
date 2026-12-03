@@ -2146,13 +2146,21 @@
   "shape": "B timeline",
   "ending": "twist",
   "duration_s": 104.4,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep52.mp4",
   "rendered_at": "2026-12-02T22:57:43Z",
   "critic": "REVISE 6.2 (revised once)",
   "posted": {
-   "youtube": null,
-   "facebook": null
+   "youtube": {
+    "at": "2026-12-03T17:53:00Z",
+    "zernio_post": "6b11abf18217d0f7f503600d",
+    "first_comment": "Ugy0SWNEdB2EFUiN6BR4AaABAg"
+   },
+   "facebook": {
+    "at": "2026-12-03T17:53:00Z",
+    "zernio_post": "6b11abf86be8d53fe1bdbc06",
+    "first_comment": "122117054013534040_4791893291088006"
+   }
   },
   "length_bucket": "100 s+"
  }
