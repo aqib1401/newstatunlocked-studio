@@ -1,0 +1,10 @@
+{
+ "recall": 0.978,
+ "last_ok": true,
+ "missing": [
+  "a and",
+  "a and"
+ ],
+ "heard": "What if one second lasted a whole year? The world keeps its normal speed. But your mind runs so fast that every tick of the clock feels like 12 months, and your body is stuck at normal speed too. So you make toast. It takes about two minutes to pop, which means you stare at that toaster for 120 years. You look out the window at the sunrise. That sunlight left the sun about eight minutes ago. So for you, it's been traveling for 500 years, then a storm rolls in, a lightning flash lasts about a fifth of a second. So you get to watch it crawl across the sky for over two months. Your heart beats about once a second. So every heartbeat is a whole year of thump and silence. Then your best friend Mia says hi. Just that one word takes her six months to say, you spend a whole year deciding what to say back. And she just thinks you're a bit slow today. Live to 80 and inside your head you'll have lived 2 and a half billion years and 120 of them were spent waiting for one piece of toast.",
+ "ok": false
+}
