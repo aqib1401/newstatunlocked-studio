@@ -2201,5 +2201,22 @@
    "facebook": null
   },
   "length_bucket": "under 60 s"
+ },
+ {
+  "ep": 54,
+  "v": 2,
+  "title": "What If Gravity Switched Off for 5 Seconds?",
+  "lane": "WORLD",
+  "shape": "C spiral",
+  "ending": "question",
+  "duration_s": 66.0,
+  "status": "rendered",
+  "video": "videos/ep54.mp4",
+  "rendered_at": "2026-12-03T22:42:01+00:00",
+  "critic": "REVISE 5.7 (draft), revised once",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  }
  }
 ]
