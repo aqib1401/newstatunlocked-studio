@@ -1528,5 +1528,16 @@
   "premise": "The Moon is suddenly ten times closer: it fills the sky and lights up midnight.",
   "science": "Tidal pull scales with the cube of distance (1,000x); the ground already rises ~30 cm a day; Io's volcanoes come from tides.",
   "twist": "It really was that close 4.5 billion years ago, it's still leaving at fingernail speed, and total eclipses will end."
+ },
+ {
+  "id": 97,
+  "v": 2,
+  "status": "used",
+  "ep": 56,
+  "title": "What If You Slept for 1,000 Years?",
+  "lane": "TIME",
+  "premise": "You fall asleep tonight and wake in the year 3026, not a day older.",
+  "science": "Halley's Comet returns every ~76 years; English of 1,000 years ago (Old English) is unreadable today; the Moon drifts ~3.8 cm a year.",
+  "twist": "The girl who greets you is Mia's descendant, 40 generations on, who learned your 'ancient' language to read you Mia's letter."
  }
 ]
