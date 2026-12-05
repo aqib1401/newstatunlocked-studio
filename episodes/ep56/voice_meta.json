@@ -1,0 +1,20 @@
+{
+ "engine": "qwen3_clone",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+ "ref": "voice/ref_liam.wav",
+ "mode": "passages",
+ "gen_s": 452.4,
+ "full_take_check": {
+  "recall": 0.989,
+  "last_ok": true,
+  "missing": [
+   "1977 is"
+  ],
+  "heard": "What if you fell asleep tonight and didn't wake up for a thousand years? You don't age, you don't get hungry, your body just pauses and nothing can wake you. Night one, your alarm rings for an hour, your phone fills with messages and then the battery dies. Week one, doctors try everything from air horns to ice water and you just keep snoring. Year one, you're the most famous sleeper on the planet and people line up around the block to watch you breathe. Year 35, Halley's Comet swings past Earth and you sleep right through it. It only comes back every 76 years, so you'll miss it about 13 times. Year 60, your best friend Mia is an old woman now. She sits by your bed one last time, writes you a letter and makes her grandkids promise, give this to them when they wake up. Year 200, a museum takes you in, bed and all, and your old phone gets its own glass case labeled ancient technology. Year 300, the scientists hold a vote, try to wake you early or let you finish. They let you sleep and hang a sign on your bed that says, \"Do not disturb.\" But here's the problem nobody thinks about. A thousand years ago, people in England spoke old English. And today you couldn't understand a single sentence of it. So while you sleep, every word you know is slowly going out of date. Year 500, the spacecraft Voyager 1 launched in 1977. It's still flying away from the sun at 17 kilometers every second, and it still hasn't reached another star. It won't pass close to one for about 40,000 years. Year 900, even the moon has quietly drifted about 35 meters farther from Earth because it slips away almost four centimeters every year. Year 1000, your eyes open. A crowd is staring at you, talking fast, and you can't understand a single word. Then a girl steps forward, holding an old yellow envelope. Her family is passed it down for 40 generations, and she learned your ancient language just to read it to you. It's me as letter. She unfolds it, clears her throat, and reads the first line. I told you you'd oversleep.",
+  "ok": false
+ },
+ "passages_gen_s": 502.6,
+ "audio_s": 110.8,
+ "total_s": 955.0,
+ "ok": true
+}
