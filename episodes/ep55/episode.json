@@ -4,8 +4,1101 @@
  "voiceover": "voiceover.wav",
  "scenes": [
   {
-   "bg": "void"
+   "bg": "sky",
+   "transition": "none",
+   "camera": "drift",
+   "fx": [
+    {
+     "type": "speedlines",
+     "dir": "left",
+     "n": 10,
+     "speed": 1.4
+    }
+   ],
+   "objects": [
+    {
+     "id": "c10",
+     "x": 60,
+     "y": 480,
+     "scale": 0.8,
+     "svg": "<g fill='#F4F1FF' stroke='#141218' stroke-width='5'><circle cx='-40' cy='0' r='34'/><circle cx='10' cy='-18' r='44'/><circle cx='56' cy='4' r='30'/><rect x='-74' y='0' width='160' height='34' rx='16'/></g>",
+     "anim": {
+      "drift": [
+       -120,
+       0
+      ],
+      "bob": 4,
+      "period": 2.0
+     }
+    },
+    {
+     "id": "c11",
+     "x": 260,
+     "y": 650,
+     "scale": 0.65,
+     "svg": "<g fill='#F4F1FF' stroke='#141218' stroke-width='5'><circle cx='-40' cy='0' r='34'/><circle cx='10' cy='-18' r='44'/><circle cx='56' cy='4' r='30'/><rect x='-74' y='0' width='160' height='34' rx='16'/></g>",
+     "anim": {
+      "drift": [
+       -120,
+       0
+      ],
+      "bob": 4,
+      "period": 2.0
+     }
+    },
+    {
+     "id": "c12",
+     "x": 460,
+     "y": 480,
+     "scale": 0.8,
+     "svg": "<g fill='#F4F1FF' stroke='#141218' stroke-width='5'><circle cx='-40' cy='0' r='34'/><circle cx='10' cy='-18' r='44'/><circle cx='56' cy='4' r='30'/><rect x='-74' y='0' width='160' height='34' rx='16'/></g>",
+     "anim": {
+      "drift": [
+       -120,
+       0
+      ],
+      "bob": 4,
+      "period": 2.0
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 150,
+     "y": 600,
+     "scale": 1.2,
+     "shadow": false,
+     "pose": "reach_up",
+     "face": "happy",
+     "rot": 78,
+     "keys": [
+      {
+       "at": 0.2,
+       "y": 570,
+       "dur": 1.5,
+       "ease": "inout"
+      },
+      {
+       "at": "never land",
+       "face": "shocked",
+       "dur": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Day one is amazing",
+   "bg": "city_day",
+   "camera": "pan_right",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "speedlines",
+     "dir": "left",
+     "n": 6,
+     "speed": 1.0
+    }
+   ],
+   "objects": [
+    {
+     "id": "bus2",
+     "x": 130,
+     "y": 812,
+     "svg": "<g stroke='#141218' stroke-width='5' stroke-linejoin='round'><rect x='-90' y='-70' width='180' height='70' rx='12' fill='#FFC93C'/><rect x='-78' y='-60' width='26' height='24' fill='#9BF6FF'/><rect x='-42' y='-60' width='26' height='24' fill='#9BF6FF'/><rect x='-6' y='-60' width='26' height='24' fill='#9BF6FF'/><rect x='30' y='-60' width='26' height='24' fill='#9BF6FF'/><rect x='66' y='-60' width='26' height='24' fill='#9BF6FF'/><rect x='-90' y='-28' width='180' height='8' fill='#141218' stroke='none'/><circle cx='-52' cy='2' r='15' fill='#2A2633'/><circle cx='52' cy='2' r='15' fill='#2A2633'/></g>",
+     "anim": {
+      "bob": 1.5,
+      "period": 0.3
+     },
+     "keys": [
+      {
+       "at": "Day one is amazing",
+       "x": 220,
+       "dur": 5.0,
+       "ease": "linear"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": -40,
+     "y": 640,
+     "scale": 0.7,
+     "shadow": false,
+     "pose": "reach_up",
+     "face": "happy",
+     "rot": 80,
+     "keys": [
+      {
+       "at": "You skip the bus",
+       "x": 600,
+       "dur": 1.6,
+       "ease": "in",
+       "sfx": "swish"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "with a face full of bugs",
+   "bg": "sky",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 2.2,
+   "focus_y": 470,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "speedlines",
+     "dir": "left",
+     "n": 12,
+     "speed": 1.8
+    },
+    {
+     "type": "clouds",
+     "speed": 2.5,
+     "opacity": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 200,
+     "y": 640,
+     "scale": 1.3,
+     "shadow": false,
+     "pose": "idle",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "face full of bugs+0.2",
+       "face": "shocked",
+       "dur": 0.1
+      }
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "id": "b30",
+     "x": 560,
+     "y": 290,
+     "scale": 1.1,
+     "svg": "<g stroke='#141218' stroke-width='3'><ellipse cx='-7' cy='-7' rx='8' ry='5' fill='#F4F1FF' opacity='.85'/><ellipse cx='7' cy='-7' rx='8' ry='5' fill='#F4F1FF' opacity='.85'/><ellipse rx='6' ry='9' fill='#2A2633'/></g>",
+     "front": true,
+     "anim": {
+      "bob": 6,
+      "period": 0.2
+     },
+     "keys": [
+      {
+       "at": "with a face full+0.00",
+       "x": 255,
+       "y": 400,
+       "dur": 0.35,
+       "ease": "in",
+       "sfx": "click"
+      }
+     ]
+    },
+    {
+     "id": "b31",
+     "x": 600,
+     "y": 360,
+     "scale": 1.1,
+     "svg": "<g stroke='#141218' stroke-width='3'><ellipse cx='-7' cy='-7' rx='8' ry='5' fill='#F4F1FF' opacity='.85'/><ellipse cx='7' cy='-7' rx='8' ry='5' fill='#F4F1FF' opacity='.85'/><ellipse rx='6' ry='9' fill='#2A2633'/></g>",
+     "front": true,
+     "anim": {
+      "bob": 6,
+      "period": 0.2
+     },
+     "keys": [
+      {
+       "at": "with a face full+0.35",
+       "x": 263,
+       "y": 410,
+       "dur": 0.35,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "id": "b32",
+     "x": 640,
+     "y": 430,
+     "scale": 1.1,
+     "svg": "<g stroke='#141218' stroke-width='3'><ellipse cx='-7' cy='-7' rx='8' ry='5' fill='#F4F1FF' opacity='.85'/><ellipse cx='7' cy='-7' rx='8' ry='5' fill='#F4F1FF' opacity='.85'/><ellipse rx='6' ry='9' fill='#2A2633'/></g>",
+     "front": true,
+     "anim": {
+      "bob": 6,
+      "period": 0.2
+     },
+     "keys": [
+      {
+       "at": "with a face full+0.70",
+       "x": 271,
+       "y": 400,
+       "dur": 0.35,
+       "ease": "in"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Night one",
+   "bg": "warm_interior",
+   "camera": "push",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 14,
+     "speed": 0.5
+    },
+    {
+     "type": "pulse",
+     "x": 300,
+     "y": 690,
+     "r": 40,
+     "period": 1.2,
+     "color": "#9BF6FF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "bed4",
+     "x": 300,
+     "y": 808,
+     "svg": "<g stroke='#141218' stroke-width='6' stroke-linejoin='round'><rect x='-150' y='-60' width='300' height='50' rx='10' fill='#6B4A3A'/><rect x='-140' y='-90' width='280' height='36' rx='14' fill='#F4F1FF'/><rect x='-140' y='-98' width='70' height='30' rx='12' fill='#FFE9A8'/><rect x='-40' y='-92' width='180' height='40' rx='14' fill='#7FB3FF'/><rect x='-160' y='-150' width='22' height='150' rx='6' fill='#6B4A3A'/><path d='M-140 -10 L-140 0 M140 -10 L140 0' stroke-width='10'/></g>"
+    },
+    {
+     "id": "gap4",
+     "x": 300,
+     "y": 712,
+     "svg": "<path d='M-16 0 L16 0 M0 -40 L0 0 M-10 -30 L0 -40 L10 -30 M-10 -10 L0 0 L10 -10' stroke='#FFD27A' stroke-width='5' fill='none' stroke-linecap='round'/>",
+     "front": true,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "and hover",
+       "opacity": 1,
+       "dur": 0.3
+      }
+     ],
+     "anim": {
+      "pulse": 0.15,
+      "period": 0.6
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 430,
+     "y": 655,
+     "scale": 1.1,
+     "shadow": false,
+     "pose": "idle",
+     "face": "neutral",
+     "rot": -90,
+     "keys": [
+      {
+       "at": "Night one+0.3",
+       "y": 640,
+       "dur": 0.6
+      },
+      {
+       "at": "and hover",
+       "y": 650,
+       "face": "bored",
+       "dur": 0.6,
+       "ease": "inout"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "So you go up instead",
+   "bg": "sky",
+   "camera": "tilt_up",
+   "from_y": 640,
+   "to_y": 380,
+   "zoom": 1.25,
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 20,
+     "speed": 1.4,
+     "color": "#F4F1FF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "c50",
+     "x": 60,
+     "y": 260,
+     "scale": 0.7,
+     "svg": "<g fill='#F4F1FF' stroke='#141218' stroke-width='5'><circle cx='-40' cy='0' r='34'/><circle cx='10' cy='-18' r='44'/><circle cx='56' cy='4' r='30'/><rect x='-74' y='0' width='160' height='34' rx='16'/></g>",
+     "anim": {
+      "drift": [
+       -120,
+       140
+      ],
+      "bob": 4,
+      "period": 2.0
+     }
+    },
+    {
+     "id": "c51",
+     "x": 260,
+     "y": 430,
+     "scale": 0.5499999999999999,
+     "svg": "<g fill='#F4F1FF' stroke='#141218' stroke-width='5'><circle cx='-40' cy='0' r='34'/><circle cx='10' cy='-18' r='44'/><circle cx='56' cy='4' r='30'/><rect x='-74' y='0' width='160' height='34' rx='16'/></g>",
+     "anim": {
+      "drift": [
+       -120,
+       140
+      ],
+      "bob": 4,
+      "period": 2.0
+     }
+    },
+    {
+     "id": "c52",
+     "x": 460,
+     "y": 260,
+     "scale": 0.7,
+     "svg": "<g fill='#F4F1FF' stroke='#141218' stroke-width='5'><circle cx='-40' cy='0' r='34'/><circle cx='10' cy='-18' r='44'/><circle cx='56' cy='4' r='30'/><rect x='-74' y='0' width='160' height='34' rx='16'/></g>",
+     "anim": {
+      "drift": [
+       -120,
+       140
+      ],
+      "bob": 4,
+      "period": 2.0
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 260,
+     "y": 820,
+     "scale": 0.6,
+     "shadow": false,
+     "pose": "reach_up",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "So you go up instead",
+       "y": 520,
+       "dur": 3.5,
+       "ease": "linear",
+       "sfx": "whoosh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Every kilometer",
+   "bg": "void",
+   "camera": "zoom_in",
+   "zoom": 1.15,
+   "cx": 270,
+   "cy": 640,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "snow",
+     "n": 40,
+     "speed": 0.8
+    }
+   ],
+   "objects": [
+    {
+     "id": "th6",
+     "x": 230,
+     "y": 660,
+     "svg": "<g stroke='#141218' stroke-width='7'><rect x='-34' y='-300' width='68' height='420' rx='34' fill='#F4F1FF'/><circle cx='0' cy='150' r='62' fill='#FF6B6B'/></g><path d='M40 -260 L70 -260' stroke='#141218' stroke-width='6'/><text x='84' y='-250' font-family='Chakra Petch' font-weight='700' font-size='30' fill='#F4F1FF'>-36\u00b0</text><path d='M40 -200 L70 -200' stroke='#141218' stroke-width='6'/><text x='84' y='-190' font-family='Chakra Petch' font-weight='700' font-size='30' fill='#F4F1FF'>-30\u00b0</text><path d='M40 -140 L70 -140' stroke='#141218' stroke-width='6'/><text x='84' y='-130' font-family='Chakra Petch' font-weight='700' font-size='30' fill='#F4F1FF'>-24\u00b0</text><path d='M40 -80 L70 -80' stroke='#141218' stroke-width='6'/><text x='84' y='-70' font-family='Chakra Petch' font-weight='700' font-size='30' fill='#F4F1FF'>-18\u00b0</text><path d='M40 -20 L70 -20' stroke='#141218' stroke-width='6'/><text x='84' y='-10' font-family='Chakra Petch' font-weight='700' font-size='30' fill='#F4F1FF'>-12\u00b0</text><path d='M40 40 L70 40' stroke='#141218' stroke-width='6'/><text x='84' y='50' font-family='Chakra Petch' font-weight='700' font-size='30' fill='#F4F1FF'>-6\u00b0</text><path d='M40 100 L70 100' stroke='#141218' stroke-width='6'/><text x='84' y='110' font-family='Chakra Petch' font-weight='700' font-size='30' fill='#F4F1FF'>0\u00b0</text>"
+    },
+    {
+     "id": "mc6",
+     "x": 230,
+     "y": 810,
+     "svg": "<rect x='-18' y='-380' width='36' height='380' rx='18' fill='#FF6B6B'/>",
+     "front": true,
+     "keys": [
+      {
+       "at": "Every kilometer+0.3",
+       "scale": 0.35,
+       "dur": 2.5,
+       "ease": "out"
+      }
+     ],
+     "anim": {
+      "flicker": 0.08,
+      "period": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "start": "By the height",
+   "bg": "snow",
+   "camera": "reveal",
+   "cx": 240,
+   "cy": 430,
+   "zoom": 1.9,
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "snow",
+     "n": 70,
+     "speed": 2.2
+    },
+    {
+     "type": "speedlines",
+     "dir": "left",
+     "n": 5,
+     "speed": 0.8
+    }
+   ],
+   "objects": [
+    {
+     "id": "mt7",
+     "x": 270,
+     "y": 830,
+     "svg": "<g stroke='#141218' stroke-width='7' stroke-linejoin='round'><path d='M-300 0 L-40 -420 L30 -330 L80 -380 L320 0 Z' fill='#5B6C8F'/><path d='M-40 -420 L-100 -320 L-60 -330 L-30 -290 L10 -340 L30 -330 Z' fill='#F4F1FF'/><path d='M80 -380 L50 -330 L80 -340 L110 -320 Z' fill='#F4F1FF'/></g>"
+    },
+    {
+     "id": "fl7",
+     "x": 230,
+     "y": 412,
+     "svg": "<path d='M0 0 L0 -50' stroke='#141218' stroke-width='5'/><path d='M0 -50 L30 -42 L0 -34 Z' fill='#FF6B6B' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "sway": 8,
+      "period": 0.3
+     }
+    },
+    {
+     "id": "ob7",
+     "x": 270,
+     "y": 700,
+     "svg": "<g stroke='#141218' stroke-width='6'><rect x='-150' y='-26' width='300' height='52' rx='14' fill='#2A2633'/></g><text x='0' y='-40' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='30' fill='#9BF6FF'>OXYGEN</text>",
+     "front": true
+    },
+    {
+     "id": "of7",
+     "x": 128,
+     "y": 700,
+     "svg": "<rect x='0' y='-18' width='284' height='36' rx='10' fill='#9BF6FF'/>",
+     "front": true,
+     "keys": [
+      {
+       "at": "only a third",
+       "scale": 0.34,
+       "dur": 1.0,
+       "ease": "out",
+       "sfx": "buzz"
+      }
+     ],
+     "anim": {
+      "flicker": 0.15,
+      "period": 0.4
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 170,
+     "y": 470,
+     "scale": 0.45,
+     "shadow": false,
+     "pose": "tired",
+     "face": "worried",
+     "rot": 6,
+     "keys": [
+      {
+       "at": "every breath",
+       "rot": -6,
+       "dur": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "At eleven kilometers",
+   "bg": "earth_orbit",
+   "camera": "drift",
+   "transition": "zoom",
+   "fx": [
+    "stars",
+    {
+     "type": "speedlines",
+     "dir": "left",
+     "n": 6,
+     "speed": 1.2
+    }
+   ],
+   "objects": [
+    {
+     "id": "jet8",
+     "x": 700,
+     "y": 430,
+     "svg": "<g stroke='#141218' stroke-width='6' stroke-linejoin='round'><path d='M-170 -10 Q-170 -34 -140 -34 L150 -34 Q200 -30 210 0 Q200 26 150 26 L-140 26 Q-170 26 -170 -10 Z' fill='#F4F1FF'/><path d='M-20 0 L-90 90 L-50 90 L50 0 Z' fill='#C9C4D9'/><path d='M-20 -20 L-80 -100 L-50 -100 L40 -20 Z' fill='#C9C4D9'/><path d='M-150 -30 L-180 -100 L-140 -100 L-110 -30 Z' fill='#FF6B6B'/></g><circle cx='-100' cy='-12' r='8' fill='#9BF6FF' stroke='#141218' stroke-width='3'/><circle cx='-64' cy='-12' r='8' fill='#9BF6FF' stroke='#141218' stroke-width='3'/><circle cx='-28' cy='-12' r='8' fill='#9BF6FF' stroke='#141218' stroke-width='3'/><circle cx='8' cy='-12' r='8' fill='#9BF6FF' stroke='#141218' stroke-width='3'/><circle cx='44' cy='-12' r='8' fill='#9BF6FF' stroke='#141218' stroke-width='3'/><circle cx='80' cy='-12' r='8' fill='#9BF6FF' stroke='#141218' stroke-width='3'/><circle cx='116' cy='-12' r='8' fill='#9BF6FF' stroke='#141218' stroke-width='3'/>",
+     "keys": [
+      {
+       "at": "a jet roars past",
+       "x": -260,
+       "dur": 2.2,
+       "ease": "linear",
+       "sfx": "whoosh"
+      }
+     ]
+    },
+    {
+     "id": "vu8",
+     "x": 680,
+     "y": 560,
+     "svg": "<g stroke='#141218' stroke-width='5' stroke-linejoin='round'><path d='M-150 -10 Q-80 -70 0 -10 Q80 -70 150 -10 Q80 -30 0 10 Q-80 -30 -150 -10 Z' fill='#5A3E2B'/><ellipse cx='0' cy='6' rx='34' ry='22' fill='#7A5A40'/><circle cx='42' cy='-6' r='14' fill='#E8C9A8'/><path d='M54 -8 L70 -2 L54 2 Z' fill='#FFB547'/><circle cx='45' cy='-9' r='3' fill='#141218'/></g>",
+     "scale": 1.1,
+     "anim": {
+      "bob": 10,
+      "period": 0.8
+     },
+     "keys": [
+      {
+       "at": "and so does a vulture",
+       "x": 300,
+       "dur": 1.6,
+       "ease": "out"
+      },
+      {
+       "at": "hit a plane",
+       "rot": -25,
+       "x": 260,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Then everything goes dark",
+   "bg": "void",
+   "camera": "tilt_down",
+   "from_y": 360,
+   "to_y": 640,
+   "zoom": 1.2,
+   "transition": "flash",
+   "props": "<rect x='0' y='0' width='540' height='960' fill='#0B0A12' opacity='.55'/>",
+   "fx": [
+    "glitch",
+    {
+     "type": "speedlines",
+     "dir": "right",
+     "n": 8,
+     "speed": 1.6
+    }
+   ],
+   "objects": [
+    {
+     "id": "c90",
+     "x": 60,
+     "y": 600,
+     "scale": 0.6,
+     "svg": "<g fill='#F4F1FF' stroke='#141218' stroke-width='5'><circle cx='-40' cy='0' r='34'/><circle cx='10' cy='-18' r='44'/><circle cx='56' cy='4' r='30'/><rect x='-74' y='0' width='160' height='34' rx='16'/></g>",
+     "anim": {
+      "drift": [
+       -120,
+       -200
+      ],
+      "bob": 4,
+      "period": 2.0
+     }
+    },
+    {
+     "id": "c91",
+     "x": 260,
+     "y": 770,
+     "scale": 0.44999999999999996,
+     "svg": "<g fill='#F4F1FF' stroke='#141218' stroke-width='5'><circle cx='-40' cy='0' r='34'/><circle cx='10' cy='-18' r='44'/><circle cx='56' cy='4' r='30'/><rect x='-74' y='0' width='160' height='34' rx='16'/></g>",
+     "anim": {
+      "drift": [
+       -120,
+       -200
+      ],
+      "bob": 4,
+      "period": 2.0
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 250,
+     "y": 380,
+     "scale": 1.0,
+     "shadow": false,
+     "pose": "fall",
+     "face": "sad",
+     "rot": 0,
+     "keys": [
+      {
+       "at": "Then everything goes dark",
+       "rot": 360,
+       "y": 760,
+       "dur": 3.2,
+       "ease": "linear"
+      },
+      {
+       "at": "drift all the way down",
+       "rot": 720,
+       "dur": 2.0,
+       "ease": "out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "and wake up floating",
+   "bg": "day_park",
+   "camera": "push",
+   "transition": "cut",
+   "props": "<rect x='0' y='790' width='540' height='160' fill='#3FAE6A'/><path d='M0 792 L6 776 L12 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/><path d='M30 792 L36 776 L42 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/><path d='M60 792 L66 776 L72 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/><path d='M90 792 L96 776 L102 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/><path d='M120 792 L126 776 L132 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/><path d='M150 792 L156 776 L162 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/><path d='M180 792 L186 776 L192 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/><path d='M210 792 L216 776 L222 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/><path d='M240 792 L246 776 L252 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/><path d='M270 792 L276 776 L282 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/><path d='M300 792 L306 776 L312 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/><path d='M330 792 L336 776 L342 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/><path d='M360 792 L366 776 L372 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/><path d='M390 792 L396 776 L402 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/><path d='M420 792 L426 776 L432 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/><path d='M450 792 L456 776 L462 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/><path d='M480 792 L486 776 L492 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/><path d='M510 792 L516 776 L522 792' fill='#2E8F55' stroke='#141218' stroke-width='2'/>",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 0.6,
+     "opacity": 0.5,
+     "y0": 140
+    },
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 790,
+     "r": 30,
+     "period": 1.0,
+     "color": "#FFD27A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "hs10",
+     "x": 450,
+     "y": 790,
+     "svg": "<g stroke='#141218' stroke-width='6' stroke-linejoin='round'><rect x='-90' y='-140' width='180' height='140' fill='#E8D7C0'/><path d='M-110 -136 L0 -220 L110 -136 Z' fill='#C0504D'/><rect x='-20' y='-80' width='44' height='80' fill='#6B4A3A'/><rect x='-70' y='-110' width='36' height='36' fill='#9BF6FF'/><rect x='34' y='-110' width='36' height='36' fill='#9BF6FF'/></g>",
+     "scale": 0.6
+    },
+    {
+     "id": "gp10",
+     "x": 230,
+     "y": 770,
+     "svg": "<path d='M-16 0 L16 0 M0 -40 L0 0 M-10 -30 L0 -40 L10 -30 M-10 -10 L0 0 L10 -10' stroke='#FFD27A' stroke-width='5' fill='none' stroke-linecap='round'/>",
+     "front": true,
+     "scale": 0.7,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "above the grass",
+       "opacity": 1,
+       "dur": 0.25
+      }
+     ],
+     "anim": {
+      "pulse": 0.2,
+      "period": 0.5
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 360,
+     "y": 735,
+     "scale": 1.15,
+     "shadow": false,
+     "pose": "idle",
+     "face": "neutral",
+     "rot": -90,
+     "keys": [
+      {
+       "at": "and wake up floating+0.4",
+       "face": "shocked",
+       "dur": 0.15
+      },
+      {
+       "at": "above the grass",
+       "y": 742,
+       "dur": 0.8,
+       "ease": "inout"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Your new life coach",
+   "bg": "dusk",
+   "camera": "pan_left",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 640,
+     "spin": 6,
+     "opacity": 0.12
+    },
+    {
+     "type": "dust",
+     "n": 16,
+     "color": "#FFE9A8"
+    }
+   ],
+   "objects": [
+    {
+     "id": "sw11",
+     "x": 600,
+     "y": 560,
+     "svg": "<g stroke='#141218' stroke-width='4' stroke-linejoin='round'><path d='M-110 30 Q-50 -10 0 -6 Q50 -10 110 30 Q50 6 10 10 L30 50 L0 26 L-30 50 L-10 10 Q-50 6 -110 30 Z' fill='#2A2633'/><circle cx='0' cy='-6' r='12' fill='#2A2633'/><circle cx='4' cy='-9' r='3' fill='#F4F1FF' stroke='none'/></g>",
+     "scale": 1.4,
+     "anim": {
+      "sway": 14,
+      "period": 0.5
+     },
+     "keys": [
+      {
+       "at": "Your new life coach",
+       "x": 260,
+       "y": 480,
+       "dur": 2.0,
+       "ease": "out",
+       "arc": 60
+      }
+     ]
+    },
+    {
+     "id": "sw11b",
+     "x": -80,
+     "y": 650,
+     "svg": "<g stroke='#141218' stroke-width='4' stroke-linejoin='round'><path d='M-110 30 Q-50 -10 0 -6 Q50 -10 110 30 Q50 6 10 10 L30 50 L0 26 L-30 50 L-10 10 Q-50 6 -110 30 Z' fill='#2A2633'/><circle cx='0' cy='-6' r='12' fill='#2A2633'/><circle cx='4' cy='-9' r='3' fill='#F4F1FF' stroke='none'/></g>",
+     "scale": 0.7,
+     "anim": {
+      "sway": 14,
+      "period": 0.45,
+      "drift": [
+       60,
+       -10
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "start": "It eats bugs in flight",
+   "bg": "night_city",
+   "camera": "push",
+   "transition": "cut",
+   "fx": [
+    "stars",
+    {
+     "type": "embers",
+     "n": 18,
+     "speed": 0.5,
+     "color": "#C8FF4D"
+    }
+   ],
+   "objects": [
+    {
+     "id": "mn12",
+     "x": 380,
+     "y": 330,
+     "svg": "<circle r='70' fill='#FFE9A8' stroke='#141218' stroke-width='6'/><circle cx='-20' cy='-10' r='12' fill='#F0D58A'/><circle cx='22' cy='20' r='9' fill='#F0D58A'/>",
+     "anim": {
+      "pulse": 0.03,
+      "period": 3
+     }
+    },
+    {
+     "id": "sw12",
+     "x": 120,
+     "y": 500,
+     "svg": "<g stroke='#141218' stroke-width='4' stroke-linejoin='round'><path d='M-110 30 Q-50 -10 0 -6 Q50 -10 110 30 Q50 6 10 10 L30 50 L0 26 L-30 50 L-10 10 Q-50 6 -110 30 Z' fill='#2A2633'/><circle cx='0' cy='-6' r='12' fill='#2A2633'/><circle cx='4' cy='-9' r='3' fill='#F4F1FF' stroke='none'/></g>",
+     "scale": 1.3,
+     "anim": {
+      "sway": 8,
+      "period": 0.6,
+      "drift": [
+       40,
+       0
+      ]
+     }
+    },
+    {
+     "id": "zz12",
+     "x": 170,
+     "y": 420,
+     "svg": "<text x='0' y='0' font-family='Chakra Petch' font-weight='700' font-size='44' fill='#9BF6FF' stroke='#141218' stroke-width='3'>z z z</text>",
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": "sleeps up there",
+       "opacity": 1,
+       "dur": 0.4
+      }
+     ],
+     "anim": {
+      "bob": 8,
+      "drift": [
+       40,
+       -10
+      ],
+      "period": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "start": "So breakfast is easy",
+   "bg": "sky",
+   "camera": "drift",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "speedlines",
+     "dir": "left",
+     "n": 10,
+     "speed": 1.4
+    }
+   ],
+   "objects": [
+    {
+     "id": "c130",
+     "x": 60,
+     "y": 480,
+     "scale": 0.8,
+     "svg": "<g fill='#F4F1FF' stroke='#141218' stroke-width='5'><circle cx='-40' cy='0' r='34'/><circle cx='10' cy='-18' r='44'/><circle cx='56' cy='4' r='30'/><rect x='-74' y='0' width='160' height='34' rx='16'/></g>",
+     "anim": {
+      "drift": [
+       -120,
+       0
+      ],
+      "bob": 4,
+      "period": 2.0
+     }
+    },
+    {
+     "id": "c131",
+     "x": 260,
+     "y": 650,
+     "scale": 0.65,
+     "svg": "<g fill='#F4F1FF' stroke='#141218' stroke-width='5'><circle cx='-40' cy='0' r='34'/><circle cx='10' cy='-18' r='44'/><circle cx='56' cy='4' r='30'/><rect x='-74' y='0' width='160' height='34' rx='16'/></g>",
+     "anim": {
+      "drift": [
+       -120,
+       0
+      ],
+      "bob": 4,
+      "period": 2.0
+     }
+    },
+    {
+     "id": "c132",
+     "x": 460,
+     "y": 480,
+     "scale": 0.8,
+     "svg": "<g fill='#F4F1FF' stroke='#141218' stroke-width='5'><circle cx='-40' cy='0' r='34'/><circle cx='10' cy='-18' r='44'/><circle cx='56' cy='4' r='30'/><rect x='-74' y='0' width='160' height='34' rx='16'/></g>",
+     "anim": {
+      "drift": [
+       -120,
+       0
+      ],
+      "bob": 4,
+      "period": 2.0
+     }
+    },
+    {
+     "id": "b130",
+     "x": 560,
+     "y": 340,
+     "scale": 1.1,
+     "svg": "<g stroke='#141218' stroke-width='3'><ellipse cx='-7' cy='-7' rx='8' ry='5' fill='#F4F1FF' opacity='.85'/><ellipse cx='7' cy='-7' rx='8' ry='5' fill='#F4F1FF' opacity='.85'/><ellipse rx='6' ry='9' fill='#2A2633'/></g>",
+     "front": true,
+     "anim": {
+      "bob": 6,
+      "period": 0.2
+     },
+     "keys": [
+      {
+       "at": "keep your mouth open+0.00",
+       "x": 300,
+       "y": 450,
+       "dur": 0.35,
+       "ease": "in",
+       "sfx": "click"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 150,
+     "y": 600,
+     "scale": 1.2,
+     "shadow": false,
+     "pose": "reach_up",
+     "face": "happy",
+     "rot": 78,
+     "keys": [
+      {
+       "at": "keep your mouth open",
+       "face": "shocked",
+       "dur": 0.15
+      },
+      {
+       "at": "end:mouth open",
+       "face": "smug",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
   }
  ],
- "hud": []
+ "hud": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "until": "Day one is amazing",
+   "small": "WHAT IF YOU COULD FLY...",
+   "text": "BUT NEVER LAND?",
+   "color": "#9BF6FF",
+   "size": 70,
+   "top": 150
+  },
+  {
+   "type": "title",
+   "at": "eighty kilometers",
+   "until": "Night one",
+   "text": "80 KM/H",
+   "color": "#C8FF4D",
+   "size": 96,
+   "top": 160,
+   "captions": true,
+   "small": "RACING PIGEON SPEED"
+  },
+  {
+   "type": "title",
+   "at": "only a third",
+   "until": "At eleven kilometers",
+   "text": "1/3 THE OXYGEN",
+   "color": "#9BF6FF",
+   "size": 78,
+   "top": 160,
+   "captions": true,
+   "small": "TOP OF EVEREST"
+  },
+  {
+   "type": "title",
+   "at": "At eleven kilometers",
+   "until": "Then everything goes dark",
+   "text": "11 KM UP",
+   "color": "#FFD27A",
+   "size": 96,
+   "top": 160,
+   "captions": true,
+   "small": "JET ALTITUDE"
+  },
+  {
+   "type": "title",
+   "at": "ten months",
+   "until": "It eats bugs in flight",
+   "text": "10 MONTHS",
+   "color": "#FFD27A",
+   "size": 100,
+   "top": 160,
+   "captions": true,
+   "small": "IN THE AIR WITHOUT LANDING"
+  }
+ ],
+ "accent": "#9BF6FF",
+ "show_ep": false,
+ "thumbnail": "above the grass+0.6",
+ "highlights": {
+  "never land": "amber",
+  "eighty kilometers an hour": "green",
+  "colder than your freezer": "amber",
+  "a third of the oxygen": "amber",
+  "ten months": "green",
+  "keep your mouth open": "green"
+ },
+ "music": [
+  {
+   "track": "music/from-here.mp3",
+   "at": 0
+  },
+  {
+   "track": "music/unknown.mp3",
+   "at": "By the height"
+  },
+  {
+   "track": "music/lost-islands.mp3",
+   "at": "Your new life coach"
+  }
+ ],
+ "music_db_below_voice": 20,
+ "shakes": [
+  {
+   "at": "hit a plane",
+   "amp": 14,
+   "dur": 0.5
+  },
+  {
+   "at": "above the grass",
+   "amp": 10,
+   "dur": 0.4,
+   "sfx": "thud"
+  }
+ ],
+ "flashes": [
+  {
+   "at": "hit a plane",
+   "dur": 0.12,
+   "color": "#fff"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "glitch",
+   "at": "Then everything goes dark",
+   "gain": 0.6
+  }
+ ]
 }
