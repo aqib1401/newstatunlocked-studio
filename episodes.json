@@ -2284,13 +2284,21 @@
   "shape": "D twist",
   "ending": "punchline",
   "duration_s": 49.7,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep55.mp4",
   "rendered_at": "2026-12-05T18:04:12Z",
   "critic": "REVISE (avg 6.2) -> revised once",
   "posted": {
-   "youtube": null,
-   "facebook": null
+   "youtube": {
+    "at": "2026-12-05T22:52:54Z",
+    "zernio_post": "6b14957a9dfca510f8ffe190",
+    "first_comment": "UgzxzqwJ5Jc8uNE8Go94AaABAg"
+   },
+   "facebook": {
+    "at": "2026-12-05T22:52:54Z",
+    "zernio_post": "6b14957f2f78fd2a65c1d2e8",
+    "first_comment": "122117706429534040_4534567850187437"
+   }
   },
   "length_bucket": "under 60 s"
  },
