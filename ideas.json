@@ -1439,12 +1439,13 @@
  {
   "id": 88,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If Earth Had Rings Like Saturn?",
   "lane": "WORLD",
   "premise": "Earth has rings.",
   "science": "Rings would cast huge shadows on parts of the planet, changing the seasons there.",
-  "twist": "From the equator, the rings are an invisible thin line."
+  "twist": "From the equator, the rings are an invisible thin line.",
+  "ep": 57
  },
  {
   "id": 89,
