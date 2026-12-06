@@ -1289,12 +1289,13 @@
  {
   "id": 74,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Could Shrink to the Size of an Atom?",
   "lane": "BODY",
   "premise": "You shrink past cells, past viruses, to the size of an atom.",
   "science": "Atoms are mostly empty space; at that size, light waves are bigger than you.",
-  "twist": "At the bottom, you can't see anything at all, because you're smaller than light."
+  "twist": "At the bottom, you can't see anything at all, because you're smaller than light.",
+  "ep": 58
  },
  {
   "id": 75,
