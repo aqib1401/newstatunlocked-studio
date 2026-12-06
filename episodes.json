@@ -2347,5 +2347,22 @@
    }
   },
   "length_bucket": "100 s+"
+ },
+ {
+  "ep": 57,
+  "v": 2,
+  "title": "What If Earth Had Rings Like Saturn?",
+  "lane": "WORLD",
+  "shape": "D twist",
+  "ending": "punchline",
+  "duration_s": 49.2,
+  "status": "rendered",
+  "video": "videos/ep57.mp4",
+  "rendered_at": "2026-12-06T18:05:00Z",
+  "critic": "REVISE 6.8 (one rewrite applied)",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  }
  }
 ]
