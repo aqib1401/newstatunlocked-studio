@@ -3,7 +3,7 @@ ALT TITLES: What If You Shrank 10 Billion Times? / What If You Were Smaller Than
 LANE: BODY
 SHAPE: C (science spiral)
 ENDING: twist
-LENGTH: 211 words, est. 75 s
+LENGTH: 211 words, est. 75 s (voiced: 57.5 s)
 CAST: hero only
 
 SCRIPT:
