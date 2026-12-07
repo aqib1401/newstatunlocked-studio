@@ -2422,13 +2422,21 @@
   "shape": "C spiral",
   "ending": "twist",
   "duration_s": 57.5,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep58.mp4",
   "rendered_at": "2026-12-06T22:37:38+00:00",
   "critic": "REVISE 6.6 (draft), one rewrite applied",
   "posted": {
-   "youtube": null,
-   "facebook": null
+   "youtube": {
+    "at": "2026-12-07T18:03:18Z",
+    "zernio_post": "6b16f48dec043569e68322fe",
+    "first_comment": "Ugx2z6dNxL-dnblmRa14AaABAg"
+   },
+   "facebook": {
+    "at": "2026-12-07T18:03:18Z",
+    "zernio_post": "6b16f4927abe175bab936853",
+    "first_comment": "122118230355534040_1727237625398258"
+   }
   },
   "length_bucket": "under 60 s"
  },
