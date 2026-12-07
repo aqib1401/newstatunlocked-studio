@@ -1,0 +1,20 @@
+{
+ "engine": "qwen3_clone",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+ "ref": "voice/ref_liam.wav",
+ "mode": "full (passages were worse)",
+ "gen_s": 660.6,
+ "full_take_check": {
+  "recall": 0.988,
+  "last_ok": true,
+  "missing": [
+   "pass in"
+  ],
+  "heard": "What if you lived your whole life? Backwards, you're born 80 years old and every birthday makes you one year younger while the rest of the world keeps moving forward. And there's one moment at the very end that nobody thinks about. Day one, the nurses stare at a newborn with gray hair, wrinkles, and a tiny cane. And your mom says you have your grandpa smile. Age five. On your first day of school, a girl named Mia. asks why the new kid is a grandpa. She becomes your best friend anyway. Your knees creak, your back aches, and you're the only kid at recess complaining about the weather. But here's the weird part you're getting taller. After 40, most people slowly lose height about a centimeter every 10 years as the discs in their spine flatten. You win those centimeters back. Age 20, you look 60, and for the first time in your life, your back stops hurting. Age 40. For exactly one year, you and Mia match perfectly. Same knees, same jokes, same gray hairs. It's the best year of your life, because from here on, you only drift further apart. Age 60. Mia retires, you start college. Age 63, you look 17 and a high buzz in the mall, makes you wince while Mia hears nothing. Many teenagers can hear sounds around 17,000 hertz that most adults lost long ago. Age 65. You're the only person on earth with a senior discount card and a school bus passing the same wallet. Age 75. Mia walks you to your first day of kindergarten at the same school where she once met a little old man, age 79. Your skeleton is going back to nearly 300 pieces because babies are born with about 300 bones that only fuse into 206 as they grow. Age 80. Me and now, an old woman picks you up and holds you close. A newborn can only see clearly about 30 centimeters, almost exactly the distance to the face of whoever is holding them. So the last thing you ever see is the first thing everyone sees. Someone smiling down at you?",
+  "ok": false
+ },
+ "passages_gen_s": 760.0,
+ "audio_s": 95.4,
+ "total_s": 1420.8,
+ "ok": false
+}
