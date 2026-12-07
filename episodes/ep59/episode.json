@@ -1,0 +1,11 @@
+{
+ "ep": 59,
+ "script": "What if you could use one hundred percent of your brain? Every neuron, all at once. You've seen the movies: you learn kung fu in a minute and lift cars with your mind. So you flip the switch... and eighty-six billion neurons scream at the same time. Picture a stadium where every fan yells at full volume. Nobody can hear the announcer... and you can't hear a single thought. That part is real. Doctors see the closest thing to it in a seizure, and instead of turning into a genius, the brain often just goes offline. Because your brain works thanks to quiet. At any moment, most of your neurons are resting, and that silence is how one thought stands out. And here's the twist. Brain scans show that across one ordinary day, you already use nearly all of it, just in turns, like windows lighting up across a city at night. So you already have the hundred percent brain. And it runs on about twenty watts... about as much power as a dim light bulb.",
+ "voiceover": "voiceover.wav",
+ "scenes": [
+  {
+   "bg": "void"
+  }
+ ],
+ "hud": []
+}
