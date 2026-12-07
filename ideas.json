@@ -1541,5 +1541,16 @@
   "premise": "You fall asleep tonight and wake in the year 3026, not a day older.",
   "science": "Halley's Comet returns every ~76 years; English of 1,000 years ago (Old English) is unreadable today; the Moon drifts ~3.8 cm a year.",
   "twist": "The girl who greets you is Mia's descendant, 40 generations on, who learned your 'ancient' language to read you Mia's letter."
+ },
+ {
+  "id": 98,
+  "title": "What If You Used 100% of Your Brain?",
+  "lane": "MIND",
+  "v": 2,
+  "premise": "Flip a switch and every neuron in your brain fires at once, like in the movies.",
+  "science": "Brain is ~2% of body mass, ~20% of energy, ~20 W; all neurons firing together is closest to a seizure; scans show nearly all regions are used over a day.",
+  "twist": "You already use nearly all of it, just in turns; the quiet is what makes thinking possible.",
+  "status": "used",
+  "ep": 59
  }
 ]
