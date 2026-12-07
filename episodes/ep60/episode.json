@@ -4,8 +4,2359 @@
  "voiceover": "voiceover.wav",
  "scenes": [
   {
-   "bg": "void"
+   "bg": "void",
+   "camera": "push",
+   "transition": "none",
+   "fx": [
+    {
+     "type": "warp",
+     "x": 270,
+     "y": 560,
+     "n": 40,
+     "speed": -0.8,
+     "color": "#9BF6FF"
+    },
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 560,
+     "spin": -8,
+     "opacity": 0.12,
+     "color": "#FFD27A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s1ar",
+     "x": 270,
+     "y": 560,
+     "scale": 1.0,
+     "svg": "<path d='M-150 -40 A158 158 0 0 1 40 -152' fill='none' stroke='#9BF6FF' stroke-width='12' stroke-linecap='round'/><path d='M-170 -50 L-150 -10 L-128 -48 Z' fill='#9BF6FF'/>",
+     "anim": {
+      "spin": -40
+     }
+    },
+    {
+     "id": "s1f",
+     "x": 270,
+     "y": 560,
+     "scale": 1.0,
+     "svg": "<g stroke='#141218'><circle r='130' fill='#FFF4DC' stroke-width='10'/><circle r='112' fill='none' stroke='#E8D6B0' stroke-width='4'/><path d='M100 0 L116 0' stroke-width='8'/><path d='M87 50 L100 58' stroke-width='4'/><path d='M50 87 L58 100' stroke-width='4'/><path d='M0 100 L0 116' stroke-width='8'/><path d='M-50 87 L-58 100' stroke-width='4'/><path d='M-87 50 L-100 58' stroke-width='4'/><path d='M-100 0 L-116 0' stroke-width='8'/><path d='M-87 -50 L-100 -58' stroke-width='4'/><path d='M-50 -87 L-58 -100' stroke-width='4'/><path d='M-0 -100 L-0 -116' stroke-width='8'/><path d='M50 -87 L58 -100' stroke-width='4'/><path d='M87 -50 L100 -58' stroke-width='4'/></g>",
+     "anim": {
+      "pulse": 0.02,
+      "period": 1.0
+     }
+    },
+    {
+     "id": "s1m",
+     "x": 270,
+     "y": 560,
+     "scale": 1.0,
+     "svg": "<path d='M0 12 L0 -96' stroke='#141218' stroke-width='10' stroke-linecap='round'/>",
+     "anim": {
+      "spin": -260
+     }
+    },
+    {
+     "id": "s1h",
+     "x": 270,
+     "y": 560,
+     "scale": 1.0,
+     "svg": "<path d='M0 10 L0 -62' stroke='#FF6B6B' stroke-width='14' stroke-linecap='round'/>",
+     "anim": {
+      "spin": -21.666666666666668
+     }
+    },
+    {
+     "id": "s1c",
+     "x": 270,
+     "y": 560,
+     "scale": 1.0,
+     "svg": "<circle r='12' fill='#141218'/>"
+    }
+   ]
+  },
+  {
+   "start": "You're born eighty",
+   "bg": "warm_interior",
+   "camera": "zoom_in",
+   "zoom": 1.25,
+   "cx": 270,
+   "cy": 600,
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "confetti",
+     "n": 26
+    }
+   ],
+   "objects": [
+    {
+     "id": "s2cake",
+     "x": 270,
+     "y": 720,
+     "svg": "<g stroke='#141218' stroke-width='6' stroke-linejoin='round'><rect x='-120' y='-20' width='240' height='110' rx='14' fill='#FF9EC4'/><path d='M-120 10 Q-100 30 -80 10 Q-60 30 -40 10 Q-20 30 0 10 Q20 30 40 10 Q60 30 80 10 Q100 30 120 10' fill='none' stroke='#fff' stroke-width='8'/><rect x='-150' y='88' width='300' height='18' rx='9' fill='#E9E4F2'/></g>",
+     "anim": {
+      "bob": 3,
+      "period": 1.6
+     }
+    },
+    {
+     "id": "s2n80",
+     "x": 270,
+     "y": 692,
+     "svg": "<text x='0' y='0' text-anchor='middle' font-size='120' font-weight='900' fill='#C8FF4D' stroke='#141218' stroke-width='6' paint-order='stroke' font-family='Inter'>80</text><path d='M-30 -100 Q-38 -120 -30 -134 Q-22 -120 -30 -100 Z M30 -100 Q22 -120 30 -134 Q38 -120 30 -100 Z' fill='#FFD27A' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "flicker": 0.15,
+      "period": 0.4
+     },
+     "opacity": 1,
+     "keys": [
+      {
+       "at": "one year younger",
+       "opacity": 0,
+       "dur": 0.1
+      }
+     ]
+    },
+    {
+     "id": "s2n79",
+     "x": 270,
+     "y": 692,
+     "svg": "<text x='0' y='0' text-anchor='middle' font-size='120' font-weight='900' fill='#FFD27A' stroke='#141218' stroke-width='6' paint-order='stroke' font-family='Inter'>79</text><path d='M-30 -100 Q-38 -120 -30 -134 Q-22 -120 -30 -100 Z M30 -100 Q22 -120 30 -134 Q38 -120 30 -100 Z' fill='#FFD27A' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "flicker": 0.15,
+      "period": 0.4
+     },
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "one year younger",
+       "opacity": 1,
+       "dur": 0.12,
+       "sfx": "pop"
+      },
+      {
+       "at": "while the rest",
+       "opacity": 0,
+       "dur": 0.1
+      }
+     ]
+    },
+    {
+     "id": "s2n78",
+     "x": 270,
+     "y": 692,
+     "svg": "<text x='0' y='0' text-anchor='middle' font-size='120' font-weight='900' fill='#FFD27A' stroke='#141218' stroke-width='6' paint-order='stroke' font-family='Inter'>78</text><path d='M-30 -100 Q-38 -120 -30 -134 Q-22 -120 -30 -100 Z M30 -100 Q22 -120 30 -134 Q38 -120 30 -100 Z' fill='#FFD27A' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "flicker": 0.15,
+      "period": 0.4
+     },
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "while the rest",
+       "opacity": 1,
+       "dur": 0.12,
+       "sfx": "pop"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "while the rest",
+   "bg": "city_day",
+   "camera": "pan_right",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 0.8,
+     "opacity": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "w0",
+     "char": "extra",
+     "shirt": "#7EDC8A",
+     "x": -40,
+     "y": 815,
+     "scale": 0.55,
+     "pose": "walk_a",
+     "keys": [
+      {
+       "at": "while the rest",
+       "x": 220,
+       "dur": 4.5,
+       "cycle": "walk",
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "id": "w1",
+     "char": "extra",
+     "shirt": "#FF8A6B",
+     "x": 60,
+     "y": 815,
+     "scale": 0.55,
+     "pose": "walk_a",
+     "keys": [
+      {
+       "at": "while the rest",
+       "x": 320,
+       "dur": 4.5,
+       "cycle": "walk",
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "id": "w2",
+     "char": "extra",
+     "shirt": "#FFD27A",
+     "x": 150,
+     "y": 815,
+     "scale": 0.55,
+     "pose": "walk_a",
+     "keys": [
+      {
+       "at": "while the rest",
+       "x": 410,
+       "dur": 4.5,
+       "cycle": "walk",
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "id": "w3",
+     "char": "extra",
+     "shirt": "#B48CFF",
+     "x": 250,
+     "y": 815,
+     "scale": 0.55,
+     "pose": "walk_a",
+     "keys": [
+      {
+       "at": "while the rest",
+       "x": 510,
+       "dur": 4.5,
+       "cycle": "walk",
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 470,
+     "y": 815,
+     "scale": 0.55,
+     "flip": true,
+     "pose": "walk_a",
+     "keys": [
+      {
+       "at": "while the rest",
+       "x": 300,
+       "dur": 4.5,
+       "cycle": "walk",
+       "ease": "linear"
+      }
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "id": "hero_hair",
+     "x": 0,
+     "y": 0,
+     "svg": "<path d='M-31 -6 Q-42 -24 -27 -33 Q-22 -48 -6 -42 Q2 -52 13 -42 Q28 -48 30 -32 Q44 -24 31 -6 Q26 -26 0 -30 Q-26 -26 -31 -6 Z' fill='#E6E3EE' stroke='#141218' stroke-width='3'/>",
+     "attach": "hero.head",
+     "scale": 0.55,
+     "front": true
+    }
+   ]
+  },
+  {
+   "start": "And there's one moment",
+   "bg": "space",
+   "camera": "zoom_in",
+   "zoom": 1.6,
+   "cx": 270,
+   "cy": 520,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 40,
+     "speed": 0.4
+    },
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 520,
+     "r": 30,
+     "period": 1.4,
+     "color": "#FFD27A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s4p",
+     "x": 270,
+     "y": 520,
+     "svg": "<circle r='14' fill='#FFD27A' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "pulse": 0.3,
+      "period": 1.4
+     }
+    }
+   ]
+  },
+  {
+   "start": "Day one",
+   "bg": "cool_interior",
+   "camera": "push",
+   "transition": "flash",
+   "props": "<rect x='40' y='360' width='130' height='90' rx='8' fill='#BFE6FF' stroke='#141218' stroke-width='6'/><path d='M420 380 L420 430 M395 405 L445 405' stroke='#FF6B6B' stroke-width='16'/><rect x='388' y='372' width='64' height='66' rx='8' fill='none' stroke='#141218' stroke-width='5'/><g stroke='#141218' stroke-width='6' stroke-linejoin='round'><rect x='150' y='590' width='240' height='120' rx='10' fill='#F4F1FF'/><path d='M175 600 L175 700' stroke='#C9C3DC' stroke-width='6'/><path d='M201 600 L201 700' stroke='#C9C3DC' stroke-width='6'/><path d='M227 600 L227 700' stroke='#C9C3DC' stroke-width='6'/><path d='M253 600 L253 700' stroke='#C9C3DC' stroke-width='6'/><path d='M279 600 L279 700' stroke='#C9C3DC' stroke-width='6'/><path d='M305 600 L305 700' stroke='#C9C3DC' stroke-width='6'/><path d='M331 600 L331 700' stroke='#C9C3DC' stroke-width='6'/><path d='M357 600 L357 700' stroke='#C9C3DC' stroke-width='6'/><rect x='150' y='700' width='240' height='14' fill='#E0D9F0'/><path d='M165 714 L165 810 M375 714 L375 810' stroke-width='10'/></g>",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 14
+    }
+   ],
+   "objects": [
+    {
+     "id": "s5b",
+     "x": 280,
+     "y": 580,
+     "scale": 1.5,
+     "svg": "<g stroke-linejoin='round'><path d='M-40 4 Q-46 -26 -14 -28 L30 -22 Q52 -12 48 10 Q44 30 10 30 L-30 26 Q-44 22 -40 4 Z' fill='#BFE6FF' stroke='#141218' stroke-width='5'/><path d='M-4 -24 Q8 0 -2 28' stroke='#8FC3E8' stroke-width='4' fill='none'/><circle cx='-24' cy='-8' r='22' fill='#141218' stroke='#2A2733' stroke-width='3'/><path d='M-34 -12 L-28 -12 M-20 -12 L-14 -12' stroke='#fff' stroke-width='3' stroke-linecap='round'/><path d='M-31 -2 Q-24 2 -17 -2' stroke='#fff' stroke-width='2.5' fill='none'/><path d='M-38 -20 L-32 -18 M-14 -18 L-9 -20 M-34 4 L-30 6' stroke='#9A95B0' stroke-width='2'/><path d='M-44 -16 Q-50 -34 -36 -38 Q-30 -48 -18 -40 Q-8 -46 -6 -32 Q2 -26 -6 -14 Q-20 -30 -44 -16 Z' fill='#E6E3EE' stroke='#141218' stroke-width='3'/></g>",
+     "anim": {
+      "bob": 4,
+      "period": 1.3,
+      "sway": 3
+     }
+    },
+    {
+     "id": "s5c",
+     "x": 350,
+     "y": 560,
+     "scale": 1.2,
+     "svg": "<g stroke-linecap='round' fill='none'><path d='M0 -2 L0 52' stroke='#141218' stroke-width='7'/><path d='M0 -2 L0 52' stroke='#B07A4A' stroke-width='3.5'/><path d='M0 -2 Q0 -12 9 -12 Q16 -12 16 -5' stroke='#141218' stroke-width='7'/><path d='M0 -2 Q0 -12 9 -12 Q16 -12 16 -5' stroke='#B07A4A' stroke-width='3.5'/></g>",
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": "a tiny cane",
+       "opacity": 1,
+       "dur": 0.15,
+       "sfx": "pop"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "n1",
+     "char": "extra",
+     "shirt": "#E9F4EF",
+     "x": 95,
+     "y": 812,
+     "scale": 1.05,
+     "pose": "idle",
+     "face": "neutral",
+     "look": 0.6,
+     "keys": [
+      {
+       "at": "The nurses stare",
+       "face": "shocked",
+       "pose": "shrug",
+       "dur": 0.12
+      }
+     ]
+    },
+    {
+     "id": "mom",
+     "char": "mom",
+     "x": 455,
+     "y": 812,
+     "scale": 1.05,
+     "flip": true,
+     "pose": "idle",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "and your mom says",
+       "pose": "hug",
+       "dur": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Age five",
+   "bg": "day_park",
+   "camera": "pan_left",
+   "transition": "whip",
+   "whip_dir": "left",
+   "props": "<g stroke='#141218' stroke-width='6' stroke-linejoin='round'><rect x='250' y='470' width='260' height='240' fill='#E46F5E'/><path d='M236 480 L380 390 L524 480 Z' fill='#B8483C'/><rect x='350' y='600' width='60' height='110' fill='#6E4630'/><rect x='280' y='520' width='50' height='46' fill='#BFE6FF'/><rect x='430' y='520' width='50' height='46' fill='#BFE6FF'/><path d='M380 390 L380 330' stroke-width='5'/><path d='M380 332 L420 344 L380 356 Z' fill='#C8FF4D'/></g>",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 0.6,
+     "opacity": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 150,
+     "y": 815,
+     "scale": 1.2,
+     "pose": "tired",
+     "face": "neutral",
+     "look": 0.5
+    },
+    {
+     "id": "mia",
+     "char": "mia",
+     "x": 330,
+     "y": 815,
+     "scale": 0.75,
+     "flip": true,
+     "pose": "idle",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "asks why",
+       "pose": "point",
+       "face": "shocked",
+       "dur": 0.12
+      },
+      {
+       "at": "She becomes",
+       "pose": "cheer",
+       "face": "happy",
+       "dur": 0.15
+      }
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "id": "hero_hair",
+     "x": 0,
+     "y": 0,
+     "svg": "<path d='M-31 -6 Q-42 -24 -27 -33 Q-22 -48 -6 -42 Q2 -52 13 -42 Q28 -48 30 -32 Q44 -24 31 -6 Q26 -26 0 -30 Q-26 -26 -31 -6 Z' fill='#E6E3EE' stroke='#141218' stroke-width='3'/>",
+     "attach": "hero.head",
+     "scale": 1.2,
+     "front": true
+    },
+    {
+     "id": "hero_cane",
+     "x": 0,
+     "y": 0,
+     "svg": "<g stroke='#141218' stroke-linecap='round' fill='none'><path d='M0 -6 L0 74' stroke-width='9'/><path d='M0 -6 L0 74' stroke='#B07A4A' stroke-width='5'/><path d='M0 -6 Q0 -20 13 -20 Q24 -20 24 -9' stroke-width='9'/><path d='M0 -6 Q0 -20 13 -20 Q24 -20 24 -9' stroke='#B07A4A' stroke-width='5'/></g>",
+     "attach": "hero.hand",
+     "scale": 1.2,
+     "front": true
+    }
+   ]
+  },
+  {
+   "start": "Your knees creak",
+   "bg": "day_park",
+   "camera": "drift",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 12
+    },
+    {
+     "type": "clouds",
+     "speed": 1.2,
+     "opacity": 0.4
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 120,
+     "y": 815,
+     "scale": 1.15,
+     "pose": "walk_a",
+     "face": "bored",
+     "keys": [
+      {
+       "at": "Your knees creak",
+       "x": 230,
+       "dur": 3.0,
+       "cycle": "walk",
+       "ease": "linear"
+      },
+      {
+       "at": "complaining",
+       "cycle": null,
+       "pose": "shrug",
+       "face": "worried",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "k1",
+     "char": "sam",
+     "x": -40,
+     "y": 815,
+     "scale": 1.0,
+     "pose": "run_a",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "Your knees creak",
+       "x": 600,
+       "dur": 2.6,
+       "cycle": "run",
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "char": "extra",
+     "shirt": "#FFD27A",
+     "x": 600,
+     "y": 815,
+     "scale": 0.7,
+     "flip": true,
+     "pose": "run_a",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "your back aches",
+       "x": -60,
+       "dur": 2.4,
+       "cycle": "run",
+       "ease": "linear"
+      }
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "id": "hero_hair",
+     "x": 0,
+     "y": 0,
+     "svg": "<path d='M-31 -6 Q-42 -24 -27 -33 Q-22 -48 -6 -42 Q2 -52 13 -42 Q28 -48 30 -32 Q44 -24 31 -6 Q26 -26 0 -30 Q-26 -26 -31 -6 Z' fill='#E6E3EE' stroke='#141218' stroke-width='3'/>",
+     "attach": "hero.head",
+     "scale": 1.15,
+     "front": true
+    },
+    {
+     "id": "hero_cane",
+     "x": 0,
+     "y": 0,
+     "svg": "<g stroke='#141218' stroke-linecap='round' fill='none'><path d='M0 -6 L0 74' stroke-width='9'/><path d='M0 -6 L0 74' stroke='#B07A4A' stroke-width='5'/><path d='M0 -6 Q0 -20 13 -20 Q24 -20 24 -9' stroke-width='9'/><path d='M0 -6 Q0 -20 13 -20 Q24 -20 24 -9' stroke='#B07A4A' stroke-width='5'/></g>",
+     "attach": "hero.hand",
+     "scale": 1.15,
+     "front": true
+    }
+   ]
+  },
+  {
+   "start": "But here's the weird part",
+   "bg": "cool_interior",
+   "camera": "tilt_up",
+   "from_y": 640,
+   "to_y": 470,
+   "zoom": 1.3,
+   "transition": "zoom",
+   "props": "<path d='M330 420 L380 420' stroke='#141218' stroke-width='5'/><path d='M330 450 L360 450' stroke='#141218' stroke-width='5'/><path d='M330 480 L380 480' stroke='#141218' stroke-width='5'/><path d='M330 510 L360 510' stroke='#141218' stroke-width='5'/><path d='M330 540 L380 540' stroke='#141218' stroke-width='5'/><path d='M330 570 L360 570' stroke='#141218' stroke-width='5'/><path d='M330 600 L380 600' stroke='#141218' stroke-width='5'/><path d='M330 630 L360 630' stroke='#141218' stroke-width='5'/><path d='M330 660 L380 660' stroke='#141218' stroke-width='5'/><path d='M330 690 L360 690' stroke='#141218' stroke-width='5'/><path d='M330 720 L380 720' stroke='#141218' stroke-width='5'/><path d='M330 750 L360 750' stroke='#141218' stroke-width='5'/><path d='M330 780 L380 780' stroke='#141218' stroke-width='5'/><rect x='318' y='400' width='10' height='410' fill='#E9E4F2' stroke='#141218' stroke-width='4'/>",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 250,
+     "y": 500,
+     "spin": 6,
+     "opacity": 0.1,
+     "color": "#C8FF4D"
+    }
+   ],
+   "objects": [
+    {
+     "id": "hero_hair",
+     "x": 0,
+     "y": 0,
+     "svg": "<path d='M-31 -6 Q-42 -24 -27 -33 Q-22 -48 -6 -42 Q2 -52 13 -42 Q28 -48 30 -32 Q44 -24 31 -6 Q26 -26 0 -30 Q-26 -26 -31 -6 Z' fill='#E6E3EE' stroke='#141218' stroke-width='3'/>",
+     "attach": "hero.head",
+     "scale": 1.1,
+     "front": true
+    },
+    {
+     "id": "s8arrow",
+     "x": 420,
+     "y": 520,
+     "svg": "<path d='M0 40 L0 -40 M-20 -18 L0 -42 L20 -18' stroke='#C8FF4D' stroke-width='10' fill='none' stroke-linecap='round'/>",
+     "anim": {
+      "bob": 12,
+      "period": 0.8
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 250,
+     "y": 812,
+     "scale": 1.1,
+     "pose": "idle",
+     "face": "worried",
+     "look": 0.3,
+     "keys": [
+      {
+       "at": "you're getting taller",
+       "scale": 1.32,
+       "face": "shocked",
+       "pose": "stand",
+       "dur": 1.2,
+       "ease": "out",
+       "sfx": "riser"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "After forty",
+   "bg": "lab",
+   "camera": "zoom_in",
+   "zoom": 1.2,
+   "cx": 270,
+   "cy": 600,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 600,
+     "r": 50,
+     "period": 1.6,
+     "color": "#FF9EC4"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s9v0",
+     "x": 270,
+     "y": 520,
+     "svg": "<rect x='-60' y='-26' width='120' height='52' rx='14' fill='#F4F1FF' stroke='#141218' stroke-width='6'/>",
+     "anim": {
+      "sway": 1.5,
+      "period": 2.0
+     },
+     "keys": [
+      {
+       "at": "as the discs",
+       "y": 560,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "s9v1",
+     "x": 270,
+     "y": 586,
+     "svg": "<rect x='-60' y='-26' width='120' height='52' rx='14' fill='#F4F1FF' stroke='#141218' stroke-width='6'/>",
+     "anim": {
+      "sway": 1.5,
+      "period": 2.2
+     },
+     "keys": [
+      {
+       "at": "as the discs",
+       "y": 616,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "s9v2",
+     "x": 270,
+     "y": 652,
+     "svg": "<rect x='-60' y='-26' width='120' height='52' rx='14' fill='#F4F1FF' stroke='#141218' stroke-width='6'/>",
+     "anim": {
+      "sway": 1.5,
+      "period": 2.4
+     },
+     "keys": [
+      {
+       "at": "as the discs",
+       "y": 672,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "s9v3",
+     "x": 270,
+     "y": 718,
+     "svg": "<rect x='-60' y='-26' width='120' height='52' rx='14' fill='#F4F1FF' stroke='#141218' stroke-width='6'/>",
+     "anim": {
+      "sway": 1.5,
+      "period": 2.6
+     },
+     "keys": [
+      {
+       "at": "as the discs",
+       "y": 728,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "s9v4",
+     "x": 270,
+     "y": 784,
+     "svg": "<rect x='-60' y='-26' width='120' height='52' rx='14' fill='#F4F1FF' stroke='#141218' stroke-width='6'/>",
+     "anim": {
+      "sway": 1.5,
+      "period": 2.8
+     },
+     "keys": [
+      {
+       "at": "as the discs",
+       "y": 784,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "s9d0",
+     "x": 270,
+     "y": 553,
+     "svg": "<rect x='-52' y='-10' width='104' height='20' rx='10' fill='#FF9EC4' stroke='#141218' stroke-width='5'/>",
+     "anim": {
+      "pulse": 0.05,
+      "period": 1.0
+     },
+     "keys": [
+      {
+       "at": "as the discs",
+       "y": 588,
+       "scale": 0.6,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "s9d1",
+     "x": 270,
+     "y": 619,
+     "svg": "<rect x='-52' y='-10' width='104' height='20' rx='10' fill='#FF9EC4' stroke='#141218' stroke-width='5'/>",
+     "anim": {
+      "pulse": 0.05,
+      "period": 1.0
+     },
+     "keys": [
+      {
+       "at": "as the discs",
+       "y": 644,
+       "scale": 0.6,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "s9d2",
+     "x": 270,
+     "y": 685,
+     "svg": "<rect x='-52' y='-10' width='104' height='20' rx='10' fill='#FF9EC4' stroke='#141218' stroke-width='5'/>",
+     "anim": {
+      "pulse": 0.05,
+      "period": 1.0
+     },
+     "keys": [
+      {
+       "at": "as the discs",
+       "y": 700,
+       "scale": 0.6,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "s9d3",
+     "x": 270,
+     "y": 751,
+     "svg": "<rect x='-52' y='-10' width='104' height='20' rx='10' fill='#FF9EC4' stroke='#141218' stroke-width='5'/>",
+     "anim": {
+      "pulse": 0.05,
+      "period": 1.0
+     },
+     "keys": [
+      {
+       "at": "as the discs",
+       "y": 756,
+       "scale": 0.6,
+       "dur": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "You win those",
+   "bg": "warm_interior",
+   "camera": "push",
+   "transition": "cut",
+   "props": "<g stroke='#141218' stroke-width='7'><rect x='250' y='300' width='190' height='520' fill='#8A5A3C'/><rect x='272' y='322' width='146' height='498' fill='#C98F5E'/><circle cx='400' cy='580' r='10' fill='#FFD27A'/></g>",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 10
+    }
+   ],
+   "objects": [
+    {
+     "id": "s10m0",
+     "x": 300,
+     "y": 640,
+     "opacity": 0,
+     "svg": "<path d='M-20 0 L20 0' stroke='#141218' stroke-width='6' stroke-linecap='round'/><text x='26' y='8' font-size='20' font-weight='900' fill='#fff' stroke='#141218' stroke-width='3' paint-order='stroke'>1</text>",
+     "keys": [
+      {
+       "at": "You win those+0.00",
+       "opacity": 1,
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "s10m1",
+     "x": 300,
+     "y": 606,
+     "opacity": 0,
+     "svg": "<path d='M-20 0 L20 0' stroke='#141218' stroke-width='6' stroke-linecap='round'/><text x='26' y='8' font-size='20' font-weight='900' fill='#fff' stroke='#141218' stroke-width='3' paint-order='stroke'>2</text>",
+     "keys": [
+      {
+       "at": "You win those+0.50",
+       "opacity": 1,
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "s10m2",
+     "x": 300,
+     "y": 572,
+     "opacity": 0,
+     "svg": "<path d='M-20 0 L20 0' stroke='#141218' stroke-width='6' stroke-linecap='round'/><text x='26' y='8' font-size='20' font-weight='900' fill='#fff' stroke='#141218' stroke-width='3' paint-order='stroke'>3</text>",
+     "keys": [
+      {
+       "at": "You win those+1.00",
+       "opacity": 1,
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "s10m3",
+     "x": 300,
+     "y": 538,
+     "opacity": 0,
+     "svg": "<path d='M-20 0 L20 0' stroke='#141218' stroke-width='6' stroke-linecap='round'/><text x='26' y='8' font-size='20' font-weight='900' fill='#fff' stroke='#141218' stroke-width='3' paint-order='stroke'>4</text>",
+     "keys": [
+      {
+       "at": "You win those+1.50",
+       "opacity": 1,
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "s10m4",
+     "x": 300,
+     "y": 504,
+     "opacity": 0,
+     "svg": "<path d='M-20 0 L20 0' stroke='#141218' stroke-width='6' stroke-linecap='round'/><text x='26' y='8' font-size='20' font-weight='900' fill='#fff' stroke='#141218' stroke-width='3' paint-order='stroke'>5</text>",
+     "keys": [
+      {
+       "at": "You win those+2.00",
+       "opacity": 1,
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "s10m5",
+     "x": 300,
+     "y": 470,
+     "opacity": 0,
+     "svg": "<path d='M-20 0 L20 0' stroke='#141218' stroke-width='6' stroke-linecap='round'/><text x='26' y='8' font-size='20' font-weight='900' fill='#fff' stroke='#141218' stroke-width='3' paint-order='stroke'>6</text>",
+     "keys": [
+      {
+       "at": "You win those+2.50",
+       "opacity": 1,
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "hero_hair",
+     "x": 0,
+     "y": 0,
+     "svg": "<path d='M-31 -6 Q-42 -24 -27 -33 Q-22 -48 -6 -42 Q2 -52 13 -42 Q28 -48 30 -32 Q44 -24 31 -6 Q26 -26 0 -30 Q-26 -26 -31 -6 Z' fill='#E6E3EE' stroke='#141218' stroke-width='3'/>",
+     "attach": "hero.head",
+     "scale": 1.2,
+     "front": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 180,
+     "y": 812,
+     "scale": 1.2,
+     "pose": "idle",
+     "face": "happy",
+     "look": 0.6,
+     "keys": [
+      {
+       "at": "your pants",
+       "pose": "shrug",
+       "face": "bored",
+       "dur": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Age twenty",
+   "bg": "stadium",
+   "camera": "pan_right",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "speedlines",
+     "dir": "left",
+     "n": 10,
+     "speed": 1.2
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 120,
+     "y": 840,
+     "scale": 1.1,
+     "pose": "run_a",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "Age twenty",
+       "x": 360,
+       "dur": 3.5,
+       "cycle": "run",
+       "ease": "linear"
+      },
+      {
+       "at": "your back stops",
+       "cycle": null,
+       "pose": "cheer",
+       "face": "happy",
+       "dur": 0.15,
+       "sfx": "ding"
+      }
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "id": "hero_hair",
+     "x": 0,
+     "y": 0,
+     "svg": "<path d='M-31 -6 Q-42 -24 -27 -33 Q-22 -48 -6 -42 Q2 -52 13 -42 Q28 -48 30 -32 Q44 -24 31 -6 Q26 -26 0 -30 Q-26 -26 -31 -6 Z' fill='#E6E3EE' stroke='#141218' stroke-width='3'/>",
+     "attach": "hero.head",
+     "scale": 1.1,
+     "front": true
+    }
+   ]
+  },
+  {
+   "start": "Age forty",
+   "bg": "dusk",
+   "camera": "push",
+   "transition": "flash",
+   "fx": [
+    {
+     "type": "confetti",
+     "n": 30
+    },
+    {
+     "type": "embers",
+     "n": 14,
+     "color": "#FFD27A"
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 180,
+     "y": 815,
+     "scale": 1.2,
+     "pose": "idle",
+     "face": "happy",
+     "look": 0.6,
+     "keys": [
+      {
+       "at": "match perfectly",
+       "pose": "cheer",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "mia",
+     "char": "mia",
+     "x": 350,
+     "y": 815,
+     "scale": 1.3,
+     "flip": true,
+     "pose": "idle",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "match perfectly",
+       "pose": "cheer",
+       "dur": 0.15
+      },
+      {
+       "at": "same jokes",
+       "pose": "hug",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "id": "hero_tuft",
+     "x": 0,
+     "y": 0,
+     "attach": "hero.head",
+     "scale": 0.7,
+     "front": true,
+     "svg": "<path d='M-30 -14 Q-40 -26 -26 -30 Z M30 -14 Q40 -26 26 -30 Z' fill='#E6E3EE' stroke='#141218' stroke-width='3'/>"
+    },
+    {
+     "id": "mia_tuft",
+     "x": 0,
+     "y": 0,
+     "attach": "mia.head",
+     "scale": 0.78,
+     "front": true,
+     "svg": "<path d='M-30 -14 Q-40 -26 -26 -30 Z M30 -14 Q40 -26 26 -30 Z' fill='#E6E3EE' stroke='#141218' stroke-width='3'/>"
+    }
+   ]
+  },
+  {
+   "start": "It's the best year",
+   "bg": "night_city",
+   "camera": "pull",
+   "transition": "cut",
+   "fx": [
+    "stars"
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 250,
+     "y": 812,
+     "scale": 0.7,
+     "flip": true,
+     "pose": "walk_a",
+     "face": "sad",
+     "keys": [
+      {
+       "at": "drift further apart",
+       "x": 90,
+       "dur": 2.5,
+       "cycle": "walk",
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "id": "mia",
+     "char": "mia",
+     "x": 300,
+     "y": 812,
+     "scale": 0.75,
+     "pose": "walk_a",
+     "face": "sad",
+     "keys": [
+      {
+       "at": "drift further apart",
+       "x": 450,
+       "dur": 2.5,
+       "cycle": "walk",
+       "ease": "linear"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Age fifty",
+   "bg": "city_day",
+   "camera": "pan_left",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 1.0,
+     "opacity": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 170,
+     "y": 815,
+     "scale": 1.15,
+     "pose": "walk_a",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "Age fifty",
+       "x": 230,
+       "dur": 2.0,
+       "cycle": "walk",
+       "ease": "linear"
+      },
+      {
+       "at": "Strangers",
+       "cycle": null,
+       "pose": "shrug",
+       "face": "smug",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "mia",
+     "char": "mia",
+     "x": 320,
+     "y": 815,
+     "scale": 1.2,
+     "pose": "walk_a",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "Age fifty",
+       "x": 360,
+       "dur": 2.0,
+       "cycle": "walk",
+       "ease": "linear"
+      },
+      {
+       "at": "Strangers",
+       "cycle": null,
+       "pose": "facepalm",
+       "face": "bored",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "st",
+     "char": "extra",
+     "shirt": "#7EDC8A",
+     "x": 450,
+     "y": 815,
+     "scale": 0.95,
+     "flip": true,
+     "pose": "idle",
+     "keys": [
+      {
+       "at": "Strangers",
+       "pose": "point",
+       "face": "happy",
+       "dur": 0.12
+      }
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "id": "mia_hair",
+     "x": 0,
+     "y": 0,
+     "svg": "<path d='M-31 -6 Q-42 -24 -27 -33 Q-22 -48 -6 -42 Q2 -52 13 -42 Q28 -48 30 -32 Q44 -24 31 -6 Q26 -26 0 -30 Q-26 -26 -31 -6 Z' fill='#E6E3EE' stroke='#141218' stroke-width='3'/>",
+     "attach": "mia.head",
+     "scale": 1.104,
+     "front": true,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "Mia is getting",
+       "opacity": 1,
+       "dur": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Age sixty",
+   "bg": "desert",
+   "camera": "pan_right",
+   "transition": "cut",
+   "props": "<path d='M-20 640 Q60 625 140 640 Q220 655 300 640 Q380 625 560 640 L560 760 L-20 760 Z' fill='#4FA3D9' stroke='#141218' stroke-width='5'/><path d='M-20 760 L560 760 L560 1000 L-20 1000 Z' fill='#F2D89A'/><g stroke='#141218' stroke-width='6' stroke-linejoin='round'><path d='M150 820 L190 740 L250 740' fill='none' stroke-width='8'/><path d='M330 560 L330 820' stroke-width='7'/><path d='M220 590 Q330 500 440 590 Z' fill='#FF6B6B'/></g>",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 0.5,
+     "opacity": 0.4
+    }
+   ],
+   "objects": [
+    {
+     "id": "mia_hair",
+     "x": 0,
+     "y": 0,
+     "svg": "<path d='M-31 -6 Q-42 -24 -27 -33 Q-22 -48 -6 -42 Q2 -52 13 -42 Q28 -48 30 -32 Q44 -24 31 -6 Q26 -26 0 -30 Q-26 -26 -31 -6 Z' fill='#E6E3EE' stroke='#141218' stroke-width='3'/>",
+     "attach": "mia.head",
+     "scale": 1.0120000000000002,
+     "front": true
+    },
+    {
+     "id": "s15w",
+     "x": 270,
+     "y": 650,
+     "svg": "<path d='M-300 0 Q-250 -10 -200 0 Q-150 10 -100 0 Q-50 -10 0 0 Q50 10 100 0 Q150 -10 200 0 Q250 10 300 0' stroke='#fff' stroke-width='6' fill='none'/>",
+     "anim": {
+      "drift": [
+       12,
+       0
+      ],
+      "bob": 4,
+      "period": 1.6
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "char": "mia",
+     "x": 215,
+     "y": 812,
+     "scale": 1.1,
+     "pose": "sit",
+     "face": "happy",
+     "look": 0.4
+    }
+   ]
+  },
+  {
+   "start": "You start college",
+   "bg": "cool_interior",
+   "camera": "zoom_in",
+   "zoom": 1.2,
+   "cx": 260,
+   "cy": 600,
+   "transition": "cut",
+   "props": "<g stroke='#141218' stroke-width='6' stroke-linejoin='round'><rect x='300' y='650' width='210' height='60' rx='8' fill='#7FB3FF'/><rect x='300' y='620' width='60' height='34' rx='10' fill='#F4F1FF'/><path d='M310 710 L310 810 M500 710 L500 810' stroke-width='10'/><rect x='70' y='420' width='120' height='150' fill='#FFE9A8'/><text x='130' y='505' text-anchor='middle' font-size='30' font-weight='900' fill='#141218' stroke='none'>DORM</text></g>",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 12
+    }
+   ],
+   "objects": [
+    {
+     "id": "s16box",
+     "x": 0,
+     "y": 0,
+     "svg": "<g stroke='#141218' stroke-width='6' stroke-linejoin='round'><rect x='-46' y='-36' width='92' height='72' fill='#C98F5E'/><path d='M-46 -10 L46 -10' stroke-width='4'/><path d='M-14 -36 L-14 -10 L14 -10 L14 -36' fill='#E8D6B0'/></g>",
+     "attach": "hero.hand",
+     "dy": -10,
+     "front": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 60,
+     "y": 812,
+     "scale": 1.2,
+     "pose": "carry",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "You start college",
+       "x": 230,
+       "dur": 2.2,
+       "cycle": "walk",
+       "ease": "out"
+      },
+      {
+       "at": "tiny dorm",
+       "cycle": null,
+       "pose": "carry",
+       "dur": 0.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Age sixty-three",
+   "bg": "future_city",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 1.35,
+   "transition": "whip",
+   "whip_dir": "right",
+   "props": "<g stroke='#141218' stroke-width='6'><rect x='30' y='560' width='200' height='200' fill='#2A2733'/><rect x='30' y='520' width='200' height='46' fill='#FF9EC4'/><text x='130' y='553' text-anchor='middle' font-size='26' font-weight='900' fill='#141218' stroke='none'>SHOES</text><rect x='310' y='560' width='200' height='200' fill='#2A2733'/><rect x='310' y='520' width='200' height='46' fill='#9BF6FF'/><text x='410' y='553' text-anchor='middle' font-size='26' font-weight='900' fill='#141218' stroke='none'>GAMES</text></g>",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 470,
+     "y": 470,
+     "r": 30,
+     "period": 0.5,
+     "color": "#FF6B6B"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s17s",
+     "x": 470,
+     "y": 470,
+     "scale": 0.8,
+     "svg": "<g stroke='#141218' stroke-width='6'><rect x='-40' y='-60' width='80' height='120' rx='12' fill='#2A2733'/><circle cy='-22' r='16' fill='#4A4560'/><circle cy='26' r='26' fill='#4A4560'/><circle cy='26' r='10' fill='#141218'/></g>",
+     "front": true
+    },
+    {
+     "id": "s17w",
+     "x": 400,
+     "y": 470,
+     "scale": 0.8,
+     "svg": "<path d='M30 -50 Q62 0 30 50' fill='none' stroke='#FF6B6B' stroke-width='8' stroke-linecap='round' opacity='0.81'/><path d='M60 -100 Q125 0 60 100' fill='none' stroke='#FF6B6B' stroke-width='8' stroke-linecap='round' opacity='0.62'/><path d='M90 -150 Q188 0 90 150' fill='none' stroke='#FF6B6B' stroke-width='8' stroke-linecap='round' opacity='0.42'/><path d='M120 -200 Q250 0 120 200' fill='none' stroke='#FF6B6B' stroke-width='8' stroke-linecap='round' opacity='0.23'/>",
+     "rot": 180,
+     "anim": {
+      "pulse": 0.2,
+      "period": 0.3
+     }
+    },
+    {
+     "id": "mia_hair",
+     "x": 0,
+     "y": 0,
+     "svg": "<path d='M-31 -6 Q-42 -24 -27 -33 Q-22 -48 -6 -42 Q2 -52 13 -42 Q28 -48 30 -32 Q44 -24 31 -6 Q26 -26 0 -30 Q-26 -26 -31 -6 Z' fill='#E6E3EE' stroke='#141218' stroke-width='3'/>",
+     "attach": "mia.head",
+     "scale": 1.058,
+     "front": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 180,
+     "y": 815,
+     "scale": 1.2,
+     "pose": "idle",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "a high buzz",
+       "pose": "facepalm",
+       "face": "worried",
+       "dur": 0.12
+      }
+     ]
+    },
+    {
+     "id": "mia",
+     "char": "mia",
+     "x": 320,
+     "y": 815,
+     "scale": 1.15,
+     "flip": true,
+     "pose": "idle",
+     "face": "bored",
+     "look": 0.4
+    }
+   ]
+  },
+  {
+   "start": "Age sixty-five",
+   "bg": "void",
+   "camera": "push",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 620,
+     "spin": 10,
+     "opacity": 0.14,
+     "color": "#FFD27A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s18c1",
+     "x": 200,
+     "y": 640,
+     "svg": "<g stroke='#141218' stroke-width='6'><rect x='-120' y='-72' width='240' height='144' rx='16' fill='#FFD27A'/><rect x='-96' y='-46' width='50' height='38' rx='6' fill='#FFD27A'/><text x='0' y='40' text-anchor='middle' font-size='24' font-weight='900' fill='#141218' stroke='none' font-family='Inter'>SENIOR DISCOUNT</text></g>",
+     "rot": -8,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "a senior discount",
+       "y": 520,
+       "opacity": 1,
+       "dur": 0.35,
+       "ease": "back",
+       "sfx": "pop"
+      }
+     ],
+     "anim": {
+      "bob": 6,
+      "period": 1.4
+     }
+    },
+    {
+     "id": "s18c2",
+     "x": 340,
+     "y": 640,
+     "svg": "<g stroke='#141218' stroke-width='6'><rect x='-120' y='-72' width='240' height='144' rx='16' fill='#9BF6FF'/><rect x='-96' y='-46' width='50' height='38' rx='6' fill='#FFD27A'/><text x='0' y='40' text-anchor='middle' font-size='24' font-weight='900' fill='#141218' stroke='none' font-family='Inter'>SCHOOL LUNCH</text></g>",
+     "rot": 9,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "a school lunch",
+       "y": 540,
+       "opacity": 1,
+       "dur": 0.35,
+       "ease": "back",
+       "sfx": "pop"
+      }
+     ],
+     "anim": {
+      "bob": 6,
+      "period": 1.2
+     }
+    },
+    {
+     "id": "s18w",
+     "x": 270,
+     "y": 650,
+     "svg": "<g stroke='#141218' stroke-width='8' stroke-linejoin='round'><rect x='-150' y='-40' width='300' height='190' rx='22' fill='#8A5A3C'/><path d='M-150 10 L150 10' stroke-width='5'/><rect x='60' y='40' width='110' height='60' rx='16' fill='#6E4630'/><circle cx='120' cy='70' r='10' fill='#FFD27A'/></g>",
+     "front": true,
+     "anim": {
+      "sway": 2,
+      "period": 2
+     }
+    }
+   ]
+  },
+  {
+   "start": "Age seventy-five",
+   "bg": "day_park",
+   "camera": "pan_right",
+   "transition": "cut",
+   "props": "<g stroke='#141218' stroke-width='6' stroke-linejoin='round'><rect x='250' y='470' width='260' height='240' fill='#E46F5E'/><path d='M236 480 L380 390 L524 480 Z' fill='#B8483C'/><rect x='350' y='600' width='60' height='110' fill='#6E4630'/><rect x='280' y='520' width='50' height='46' fill='#BFE6FF'/><rect x='430' y='520' width='50' height='46' fill='#BFE6FF'/><path d='M380 390 L380 330' stroke-width='5'/><path d='M380 332 L420 344 L380 356 Z' fill='#C8FF4D'/></g>",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 0.6,
+     "opacity": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "char": "mia",
+     "x": 40,
+     "y": 815,
+     "scale": 1.15,
+     "pose": "walk_a",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "Age seventy-five",
+       "x": 190,
+       "dur": 3.2,
+       "cycle": "walk",
+       "ease": "linear"
+      },
+      {
+       "at": "a little old man",
+       "cycle": null,
+       "pose": "idle",
+       "face": "happy",
+       "look": 0.8,
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 100,
+     "y": 815,
+     "scale": 0.55,
+     "pose": "walk_a",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "Age seventy-five",
+       "x": 250,
+       "dur": 3.2,
+       "cycle": "walk",
+       "ease": "linear"
+      },
+      {
+       "at": "a little old man",
+       "cycle": null,
+       "pose": "wave",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "id": "mia_hair",
+     "x": 0,
+     "y": 0,
+     "svg": "<path d='M-31 -6 Q-42 -24 -27 -33 Q-22 -48 -6 -42 Q2 -52 13 -42 Q28 -48 30 -32 Q44 -24 31 -6 Q26 -26 0 -30 Q-26 -26 -31 -6 Z' fill='#E6E3EE' stroke='#141218' stroke-width='3'/>",
+     "attach": "mia.head",
+     "scale": 1.058,
+     "front": true
+    },
+    {
+     "id": "mia_cane",
+     "x": 0,
+     "y": 0,
+     "svg": "<g stroke='#141218' stroke-linecap='round' fill='none'><path d='M0 -6 L0 74' stroke-width='9'/><path d='M0 -6 L0 74' stroke='#B07A4A' stroke-width='5'/><path d='M0 -6 Q0 -20 13 -20 Q24 -20 24 -9' stroke-width='9'/><path d='M0 -6 Q0 -20 13 -20 Q24 -20 24 -9' stroke='#B07A4A' stroke-width='5'/></g>",
+     "attach": "mia.hand",
+     "scale": 1.15,
+     "front": true
+    }
+   ]
+  },
+  {
+   "start": "Age seventy-nine",
+   "bg": "space",
+   "camera": "reveal",
+   "zoom": 2.0,
+   "cx": 270,
+   "cy": 600,
+   "transition": "flash",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 30,
+     "speed": 0.3
+    }
+   ],
+   "objects": [
+    {
+     "id": "s20b0",
+     "x": 310.0,
+     "y": 690.0,
+     "scale": 0.7,
+     "rot": 0,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 20,
+      "drift": [
+       6.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "id": "s20b1",
+     "x": 211.00850275670035,
+     "y": 737.552607910801,
+     "scale": 1.0,
+     "rot": 37,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 29,
+      "drift": [
+       -4.424362293247473,
+       4.0527790833069055
+      ]
+     }
+    },
+    {
+     "id": "s20b2",
+     "x": 280.4998780127336,
+     "y": 584.8050173069353,
+     "scale": 1.2999999999999998,
+     "rot": 74,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 2,
+      "drift": [
+       0.5249939006366784,
+       -5.976987653015044
+      ]
+     }
+    },
+    {
+     "id": "s20b3",
+     "x": 367.33621032516083,
+     "y": 801.7484352299607,
+     "scale": 0.7,
+     "rot": 111,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 47,
+      "drift": [
+       3.6501078871935313,
+       4.762007183094916
+      ]
+     }
+    },
+    {
+     "id": "s20b4",
+     "x": 230.61248576823493,
+     "y": 683.8636973009511,
+     "scale": 1.0,
+     "rot": 148,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": -16,
+      "drift": [
+       -5.9081271347647615,
+       -1.045960687337878
+      ]
+     }
+    },
+    {
+     "id": "s20b5",
+     "x": 337.5083166985994,
+     "y": 652.2252665727693,
+     "scale": 1.2999999999999998,
+     "rot": 185,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 20,
+      "drift": [
+       5.063123752394953,
+       -3.21943750800261
+      ]
+     }
+    },
+    {
+     "id": "s20b6",
+     "x": 238.8219172543495,
+     "y": 791.9734612036037,
+     "scale": 0.7,
+     "rot": 222,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 11,
+      "drift": [
+       -1.5589041372825247,
+       5.793946659295668
+      ]
+     }
+    },
+    {
+     "id": "s20b7",
+     "x": 196.29142601418198,
+     "y": 565.0305616717242,
+     "scale": 1.0,
+     "rot": 259,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 38,
+      "drift": [
+       -2.764071524468175,
+       -5.325402201489028
+      ]
+     }
+    },
+    {
+     "id": "s20b8",
+     "x": 307.56881386787484,
+     "y": 702.0846854944604,
+     "scale": 1.2999999999999998,
+     "rot": 296,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": -7,
+      "drift": [
+       5.635322080181225,
+       2.0598895729193725
+      ]
+     }
+    },
+    {
+     "id": "s20b9",
+     "x": 196.04225800687038,
+     "y": 716.840034612508,
+     "scale": 0.7,
+     "rot": 333,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 56,
+      "drift": [
+       -5.546830649484722,
+       2.2875029499296606
+      ]
+     }
+    },
+    {
+     "id": "s20b10",
+     "x": 320.90148088043964,
+     "y": 594.3709249721005,
+     "scale": 1.0,
+     "rot": 370,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 20,
+      "drift": [
+       2.545074044021982,
+       -5.433470172039743
+      ]
+     }
+    },
+    {
+     "id": "s20b11",
+     "x": 317.82366501831547,
+     "y": 824.3633413045718,
+     "scale": 1.2999999999999998,
+     "rot": 407,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 29,
+      "drift": [
+       1.7933874381868296,
+       5.725710566956182
+      ]
+     }
+    },
+    {
+     "id": "s20b12",
+     "x": 235.40040468719238,
+     "y": 672.3370166040759,
+     "scale": 0.7,
+     "rot": 444,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 2,
+      "drift": [
+       -5.189939296921143,
+       -3.010735806123426
+      ]
+     }
+    },
+    {
+     "id": "s20b13",
+     "x": 348.1422640665809,
+     "y": 674.9166211631695,
+     "scale": 1.0,
+     "rot": 481,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 47,
+      "drift": [
+       5.860669804993567,
+       -1.2855152417753262
+      ]
+     }
+    },
+    {
+     "id": "s20b14",
+     "x": 200.93394261583882,
+     "y": 776.3561164779923,
+     "scale": 1.2999999999999998,
+     "rot": 518,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": -16,
+      "drift": [
+       -3.453302869208059,
+       4.906597527158651
+      ]
+     }
+    },
+    {
+     "id": "s20b15",
+     "x": 249.52580965961525,
+     "y": 550.3575374352092,
+     "scale": 0.7,
+     "rot": 555,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 20,
+      "drift": [
+       -0.767782137764428,
+       -5.950673120658695
+      ]
+     }
+    },
+    {
+     "id": "s20b16",
+     "x": 300.5707887719512,
+     "y": 712.7003649996593,
+     "scale": 1.0,
+     "rot": 592,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 11,
+      "drift": [
+       4.585618315792682,
+       3.869380397669204
+      ]
+     }
+    },
+    {
+     "id": "s20b17",
+     "x": 190.0662650918897,
+     "y": 692.8648053174305,
+     "scale": 1.2999999999999998,
+     "rot": 629,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 38,
+      "drift": [
+       -5.9950301181082715,
+       0.24415954409918914
+      ]
+     }
+    },
+    {
+     "id": "s20b18",
+     "x": 355.11553502708733,
+     "y": 615.5614366890549,
+     "scale": 0.7,
+     "rot": 666,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": -7,
+      "drift": [
+       4.255776751354367,
+       -4.229463824485519
+      ]
+     }
+    },
+    {
+     "id": "s20b19",
+     "x": 262.4977081524731,
+     "y": 830.645132776899,
+     "scale": 1.0,
+     "rot": 703,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 56,
+      "drift": [
+       -0.2813359442822587,
+       5.993400544470126
+      ]
+     }
+    },
+    {
+     "id": "s20b20",
+     "x": 244.39422642123202,
+     "y": 662.957435921407,
+     "scale": 1.2999999999999998,
+     "rot": 740,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 20,
+      "drift": [
+       -3.840866036815198,
+       -4.609527967942001
+      ]
+     }
+    },
+    {
+     "id": "s20b21",
+     "x": 349.2772919979857,
+     "y": 699.4415008262542,
+     "scale": 0.7,
+     "rot": 777,
+     "svg": "<g stroke='#141218' stroke-width='4' fill='#F4F1FF'><path d='M-22 -4 L22 -4 L22 4 L-22 4 Z'/><circle cx='-24' cy='-7' r='8'/><circle cx='-24' cy='7' r='8'/><circle cx='24' cy='-7' r='8'/><circle cx='24' cy='7' r='8'/><path d='M-22 -2 L22 -2 L22 2 L-22 2 Z' stroke='none'/></g>",
+     "anim": {
+      "spin": 29,
+      "drift": [
+       5.945796899848926,
+       0.8046733658739429
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "start": "Age eighty",
+   "bg": "dusk",
+   "camera": "reveal",
+   "focus": "mia",
+   "zoom": 2.0,
+   "transition": "cut",
+   "props": "<g stroke='#141218' stroke-width='6'><rect x='-20' y='800' width='580' height='40' fill='#8A5A3C'/><path d='M20 700 L20 800' stroke-width='8'/><path d='M80 700 L80 800' stroke-width='8'/><path d='M140 700 L140 800' stroke-width='8'/><path d='M200 700 L200 800' stroke-width='8'/><path d='M260 700 L260 800' stroke-width='8'/><path d='M320 700 L320 800' stroke-width='8'/><path d='M380 700 L380 800' stroke-width='8'/><path d='M440 700 L440 800' stroke-width='8'/><path d='M500 700 L500 800' stroke-width='8'/><path d='M-20 700 L560 700' stroke-width='10'/></g>",
+   "fx": [
+    {
+     "type": "embers",
+     "n": 12,
+     "color": "#FFD27A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "mia_hair",
+     "x": 0,
+     "y": 0,
+     "svg": "<path d='M-31 -6 Q-42 -24 -27 -33 Q-22 -48 -6 -42 Q2 -52 13 -42 Q28 -48 30 -32 Q44 -24 31 -6 Q26 -26 0 -30 Q-26 -26 -31 -6 Z' fill='#E6E3EE' stroke='#141218' stroke-width='3'/>",
+     "attach": "mia.head",
+     "scale": 1.288,
+     "front": true
+    },
+    {
+     "id": "s21baby",
+     "x": 0,
+     "y": 0,
+     "attach": "mia.hand",
+     "dx": -10,
+     "dy": -6,
+     "scale": 0.9,
+     "svg": "<g stroke-linejoin='round'><path d='M-40 4 Q-46 -26 -14 -28 L30 -22 Q52 -12 48 10 Q44 30 10 30 L-30 26 Q-44 22 -40 4 Z' fill='#BFE6FF' stroke='#141218' stroke-width='5'/><path d='M-4 -24 Q8 0 -2 28' stroke='#8FC3E8' stroke-width='4' fill='none'/><circle cx='-24' cy='-8' r='22' fill='#141218' stroke='#2A2733' stroke-width='3'/><circle cx='-31' cy='-11' r='3.5' fill='#fff'/><circle cx='-17' cy='-11' r='3.5' fill='#fff'/><path d='M-31 -1 Q-24 6 -17 -1' stroke='#fff' stroke-width='3' fill='none' stroke-linecap='round'/></g>",
+     "front": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "char": "mia",
+     "x": 250,
+     "y": 812,
+     "scale": 1.4,
+     "pose": "hold",
+     "face": "happy",
+     "look": -0.3
+    }
+   ]
+  },
+  {
+   "start": "A newborn can only",
+   "bg": "dusk",
+   "camera": "closeup",
+   "focus": "mia",
+   "zoom": 2.6,
+   "transition": "cut",
+   "props": "<g stroke='#141218' stroke-width='6'><rect x='-20' y='800' width='580' height='40' fill='#8A5A3C'/><path d='M20 700 L20 800' stroke-width='8'/><path d='M80 700 L80 800' stroke-width='8'/><path d='M140 700 L140 800' stroke-width='8'/><path d='M200 700 L200 800' stroke-width='8'/><path d='M260 700 L260 800' stroke-width='8'/><path d='M320 700 L320 800' stroke-width='8'/><path d='M380 700 L380 800' stroke-width='8'/><path d='M440 700 L440 800' stroke-width='8'/><path d='M500 700 L500 800' stroke-width='8'/><path d='M-20 700 L560 700' stroke-width='10'/></g>",
+   "fx": [
+    {
+     "type": "embers",
+     "n": 12,
+     "color": "#FFD27A"
+    },
+    {
+     "type": "pulse",
+     "x": 250,
+     "y": 520,
+     "r": 40,
+     "period": 1.6,
+     "color": "#FF9EC4"
+    }
+   ],
+   "objects": [
+    {
+     "id": "mia_hair",
+     "x": 0,
+     "y": 0,
+     "svg": "<path d='M-31 -6 Q-42 -24 -27 -33 Q-22 -48 -6 -42 Q2 -52 13 -42 Q28 -48 30 -32 Q44 -24 31 -6 Q26 -26 0 -30 Q-26 -26 -31 -6 Z' fill='#E6E3EE' stroke='#141218' stroke-width='3'/>",
+     "attach": "mia.head",
+     "scale": 1.288,
+     "front": true
+    },
+    {
+     "id": "s22baby",
+     "x": 0,
+     "y": 0,
+     "attach": "mia.hand",
+     "dx": -10,
+     "dy": -6,
+     "scale": 0.9,
+     "svg": "<g stroke-linejoin='round'><path d='M-40 4 Q-46 -26 -14 -28 L30 -22 Q52 -12 48 10 Q44 30 10 30 L-30 26 Q-44 22 -40 4 Z' fill='#BFE6FF' stroke='#141218' stroke-width='5'/><path d='M-4 -24 Q8 0 -2 28' stroke='#8FC3E8' stroke-width='4' fill='none'/><circle cx='-24' cy='-8' r='22' fill='#141218' stroke='#2A2733' stroke-width='3'/><circle cx='-31' cy='-11' r='3.5' fill='#fff'/><circle cx='-17' cy='-11' r='3.5' fill='#fff'/><path d='M-31 -1 Q-24 6 -17 -1' stroke='#fff' stroke-width='3' fill='none' stroke-linecap='round'/></g>",
+     "front": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "char": "mia",
+     "x": 250,
+     "y": 812,
+     "scale": 1.4,
+     "pose": "hold",
+     "face": "happy",
+     "look": -0.3
+    }
+   ]
+  },
+  {
+   "bg": "void",
+   "camera": "pull",
+   "transition": "flash",
+   "fx": [
+    {
+     "type": "warp",
+     "x": 270,
+     "y": 470,
+     "n": 40,
+     "speed": -0.8,
+     "color": "#9BF6FF"
+    },
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 470,
+     "spin": -8,
+     "opacity": 0.12,
+     "color": "#FFD27A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s23ar",
+     "x": 270,
+     "y": 470,
+     "scale": 0.8,
+     "svg": "<path d='M-150 -40 A158 158 0 0 1 40 -152' fill='none' stroke='#9BF6FF' stroke-width='12' stroke-linecap='round'/><path d='M-170 -50 L-150 -10 L-128 -48 Z' fill='#9BF6FF'/>",
+     "anim": {
+      "spin": -40
+     },
+     "opacity": 0.55
+    },
+    {
+     "id": "s23f",
+     "x": 270,
+     "y": 470,
+     "scale": 0.8,
+     "svg": "<g stroke='#141218'><circle r='130' fill='#FFF4DC' stroke-width='10'/><circle r='112' fill='none' stroke='#E8D6B0' stroke-width='4'/><path d='M100 0 L116 0' stroke-width='8'/><path d='M87 50 L100 58' stroke-width='4'/><path d='M50 87 L58 100' stroke-width='4'/><path d='M0 100 L0 116' stroke-width='8'/><path d='M-50 87 L-58 100' stroke-width='4'/><path d='M-87 50 L-100 58' stroke-width='4'/><path d='M-100 0 L-116 0' stroke-width='8'/><path d='M-87 -50 L-100 -58' stroke-width='4'/><path d='M-50 -87 L-58 -100' stroke-width='4'/><path d='M-0 -100 L-0 -116' stroke-width='8'/><path d='M50 -87 L58 -100' stroke-width='4'/><path d='M87 -50 L100 -58' stroke-width='4'/></g>",
+     "anim": {
+      "pulse": 0.02,
+      "period": 1.0
+     },
+     "opacity": 0.55
+    },
+    {
+     "id": "s23m",
+     "x": 270,
+     "y": 470,
+     "scale": 0.8,
+     "svg": "<path d='M0 12 L0 -96' stroke='#141218' stroke-width='10' stroke-linecap='round'/>",
+     "anim": {
+      "spin": -260
+     },
+     "opacity": 0.55
+    },
+    {
+     "id": "s23h",
+     "x": 270,
+     "y": 470,
+     "scale": 0.8,
+     "svg": "<path d='M0 10 L0 -62' stroke='#FF6B6B' stroke-width='14' stroke-linecap='round'/>",
+     "anim": {
+      "spin": -21.666666666666668
+     },
+     "opacity": 0.55
+    },
+    {
+     "id": "s23c",
+     "x": 270,
+     "y": 470,
+     "scale": 0.8,
+     "svg": "<circle r='12' fill='#141218'/>",
+     "opacity": 0.55
+    },
+    {
+     "id": "s23baby",
+     "x": 0,
+     "y": 0,
+     "attach": "mia.hand",
+     "dx": -10,
+     "dy": -6,
+     "scale": 0.8,
+     "svg": "<g stroke-linejoin='round'><path d='M-40 4 Q-46 -26 -14 -28 L30 -22 Q52 -12 48 10 Q44 30 10 30 L-30 26 Q-44 22 -40 4 Z' fill='#BFE6FF' stroke='#141218' stroke-width='5'/><path d='M-4 -24 Q8 0 -2 28' stroke='#8FC3E8' stroke-width='4' fill='none'/><circle cx='-24' cy='-8' r='22' fill='#141218' stroke='#2A2733' stroke-width='3'/><circle cx='-31' cy='-11' r='3.5' fill='#fff'/><circle cx='-17' cy='-11' r='3.5' fill='#fff'/><path d='M-31 -1 Q-24 6 -17 -1' stroke='#fff' stroke-width='3' fill='none' stroke-linecap='round'/></g>",
+     "front": true
+    },
+    {
+     "id": "mia_hair",
+     "x": 0,
+     "y": 0,
+     "svg": "<path d='M-31 -6 Q-42 -24 -27 -33 Q-22 -48 -6 -42 Q2 -52 13 -42 Q28 -48 30 -32 Q44 -24 31 -6 Q26 -26 0 -30 Q-26 -26 -31 -6 Z' fill='#E6E3EE' stroke='#141218' stroke-width='3'/>",
+     "attach": "mia.head",
+     "scale": 1.1500000000000001,
+     "front": true
+    }
+   ],
+   "start": "So the last thing",
+   "actors": [
+    {
+     "id": "mia",
+     "char": "mia",
+     "x": 270,
+     "y": 830,
+     "scale": 1.25,
+     "pose": "hold",
+     "face": "happy",
+     "look": -0.3,
+     "shadow": false
+    }
+   ]
   }
  ],
- "hud": []
+ "hud": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "until": "You're born eighty",
+   "small": "WHAT IF YOU LIVED YOUR LIFE",
+   "text": "BACKWARDS?",
+   "color": "#9BF6FF",
+   "size": 66,
+   "top": 150
+  },
+  {
+   "type": "title",
+   "at": "You're born eighty",
+   "until": "while the rest",
+   "text": "BORN AT 80",
+   "color": "#C8FF4D",
+   "size": 70,
+   "top": 160,
+   "captions": false,
+   "small": "EVERY BIRTHDAY: ONE YEAR YOUNGER"
+  },
+  {
+   "type": "marker",
+   "at": "Day one",
+   "until": "The nurses stare",
+   "label": "DAY",
+   "text": "1",
+   "sub": "BODY: 80",
+   "color": "#9BF6FF",
+   "size": 80,
+   "top": 140
+  },
+  {
+   "type": "marker",
+   "at": "Age five",
+   "until": "On your first day",
+   "label": "AGE",
+   "text": "5",
+   "sub": "BODY: 75",
+   "color": "#9BF6FF",
+   "size": 80,
+   "top": 140
+  },
+  {
+   "type": "title",
+   "at": "about a centimeter",
+   "until": "You win those",
+   "text": "-1 CM",
+   "color": "#FF9EC4",
+   "size": 100,
+   "top": 160,
+   "captions": true,
+   "small": "EVERY 10 YEARS AFTER 40"
+  },
+  {
+   "type": "marker",
+   "at": "Age twenty",
+   "until": "You look sixty",
+   "label": "AGE",
+   "text": "20",
+   "sub": "BODY: 60",
+   "color": "#9BF6FF",
+   "size": 80,
+   "top": 140
+  },
+  {
+   "type": "marker",
+   "at": "Age forty",
+   "until": "For exactly one year",
+   "label": "AGE",
+   "text": "40",
+   "sub": "BODY: 40",
+   "color": "#C8FF4D",
+   "size": 80,
+   "top": 140
+  },
+  {
+   "type": "marker",
+   "at": "Age fifty",
+   "until": "You look thirty",
+   "label": "AGE",
+   "text": "50",
+   "sub": "BODY: 30",
+   "color": "#9BF6FF",
+   "size": 80,
+   "top": 140
+  },
+  {
+   "type": "marker",
+   "at": "Age sixty.",
+   "until": "Mia retires",
+   "label": "AGE",
+   "text": "60",
+   "sub": "BODY: 20",
+   "color": "#9BF6FF",
+   "size": 80,
+   "top": 140
+  },
+  {
+   "type": "marker",
+   "at": "Age sixty-three",
+   "until": "You look seventeen",
+   "label": "AGE",
+   "text": "63",
+   "sub": "BODY: 17",
+   "color": "#9BF6FF",
+   "size": 80,
+   "top": 140
+  },
+  {
+   "type": "title",
+   "at": "seventeen thousand hertz",
+   "until": "Age sixty-five",
+   "text": "17,000 HZ",
+   "color": "#FF6B6B",
+   "size": 96,
+   "top": 160,
+   "captions": true,
+   "small": "MANY TEENS CAN HEAR IT"
+  },
+  {
+   "type": "marker",
+   "at": "Age sixty-five",
+   "until": "You're the only person",
+   "label": "AGE",
+   "text": "65",
+   "sub": "BODY: 15",
+   "color": "#9BF6FF",
+   "size": 80,
+   "top": 140
+  },
+  {
+   "type": "marker",
+   "at": "Age seventy-five",
+   "until": "Mia walks you",
+   "label": "AGE",
+   "text": "75",
+   "sub": "BODY: 5",
+   "color": "#9BF6FF",
+   "size": 80,
+   "top": 140
+  },
+  {
+   "type": "title",
+   "at": "nearly three hundred",
+   "until": "Age eighty",
+   "text": "300 BONES",
+   "color": "#FFD27A",
+   "size": 96,
+   "top": 160,
+   "captions": true,
+   "small": "AT BIRTH",
+   "sub": "206 BY ADULTHOOD"
+  },
+  {
+   "type": "marker",
+   "at": "Age eighty",
+   "until": "Mia, now an old woman",
+   "label": "AGE",
+   "text": "80",
+   "sub": "BODY: 0",
+   "color": "#FFD27A",
+   "size": 80,
+   "top": 140
+  },
+  {
+   "type": "title",
+   "at": "thirty centimeters",
+   "until": "So the last thing",
+   "text": "30 CM",
+   "color": "#FF9EC4",
+   "size": 100,
+   "top": 160,
+   "captions": true,
+   "small": "HOW FAR A NEWBORN SEES"
+  }
+ ],
+ "accent": "#9BF6FF",
+ "show_ep": false,
+ "thumbnail": "a tiny cane+0.5",
+ "highlights": {
+  "backwards": "green",
+  "eighty years old": "amber",
+  "one year younger": "green",
+  "getting taller": "green",
+  "match perfectly": "green",
+  "seventeen thousand hertz": "amber",
+  "three hundred": "amber",
+  "thirty centimeters": "amber",
+  "smiling down at you": "green"
+ },
+ "music": [
+  {
+   "track": "music/syntheticity.mp3",
+   "at": 0
+  },
+  {
+   "track": "music/a-memory-away.mp3",
+   "at": "It's the best year"
+  },
+  {
+   "track": "music/remember.mp3",
+   "at": "Age seventy-five"
+  }
+ ],
+ "music_db_below_voice": 20,
+ "shakes": [
+  {
+   "at": "you're getting taller",
+   "amp": 10,
+   "dur": 0.4
+  }
+ ],
+ "flashes": [
+  {
+   "at": "Someone smiling",
+   "dur": 0.2,
+   "color": "#fff"
+  }
+ ]
 }
