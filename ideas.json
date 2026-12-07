@@ -1322,12 +1322,13 @@
  {
   "id": 77,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Lived Your Life Backwards?",
   "lane": "TIME",
   "premise": "You're born old and wise and grow younger every year.",
   "science": "Your memories are tied to what's happened; living backwards you'd forget everything as you go.",
-  "twist": "At the end, a baby, and nobody remembers who you were."
+  "twist": "At the end, a baby, and nobody remembers who you were.",
+  "ep": 60
  },
  {
   "id": 78,
@@ -1552,5 +1553,105 @@
   "twist": "You already use nearly all of it, just in turns; the quiet is what makes thinking possible.",
   "status": "used",
   "ep": 59
+ },
+ {
+  "id": 99,
+  "v": 2,
+  "status": "planned",
+  "title": "What If You Could Speak Every Language?",
+  "lane": "MIND",
+  "premise": "You wake up fluent in all seven thousand languages on Earth.",
+  "science": "About seven thousand languages are spoken today, and many have only a handful of living speakers.",
+  "twist": "The last speaker of a dying language finally has someone to talk to."
+ },
+ {
+  "id": 100,
+  "v": 2,
+  "status": "planned",
+  "title": "What If You Could Copy Anyone's Skills?",
+  "lane": "MIND",
+  "premise": "Shake someone's hand and you instantly have their skills.",
+  "science": "Skills like playing piano are stored as brain wiring built over thousands of hours of practice, not in your fingers.",
+  "twist": "The most useful skill you ever copy comes from a toddler."
+ },
+ {
+  "id": 101,
+  "v": 2,
+  "status": "planned",
+  "title": "What If You Could See Through Walls?",
+  "lane": "BODY",
+  "premise": "Your eyes work like an X-ray machine.",
+  "science": "X-rays pass through skin and walls but are stopped by bone and metal, which is why skeletons glow on scans.",
+  "twist": "You can see everyone's skeleton, all the time, and so can your little brother's dog."
+ },
+ {
+  "id": 102,
+  "v": 2,
+  "status": "planned",
+  "title": "What If You Could Survive in Space?",
+  "lane": "BODY",
+  "premise": "You step out of a spaceship with no suit and you're fine.",
+  "science": "Without protection a person passes out in about fifteen seconds in space; your blood wouldn't instantly boil because your skin holds it in.",
+  "twist": "You walk to the Moon, and the problem is getting a ride home."
+ },
+ {
+  "id": 103,
+  "v": 2,
+  "status": "planned",
+  "title": "What If Every Day Was 100 Hours Long?",
+  "lane": "TIME",
+  "premise": "Earth slows down and a day lasts a hundred hours.",
+  "science": "Your body clock runs on roughly twenty-four hours; long days mean scorching afternoons and freezing nights.",
+  "twist": "Humans start sleeping twice a day, and nobody remembers why we ever didn't."
+ },
+ {
+  "id": 104,
+  "v": 2,
+  "status": "planned",
+  "title": "What If You Could Pause the World for an Hour a Day?",
+  "lane": "TIME",
+  "premise": "Every day you get one secret hour where everything stops.",
+  "science": "With everything stopped, air molecules wouldn't move either, so even breathing and sound get strange.",
+  "twist": "Over a lifetime you age three extra years nobody else lived."
+ },
+ {
+  "id": 105,
+  "v": 2,
+  "status": "planned",
+  "title": "What If You Could Meet Your Future Self?",
+  "lane": "TIME",
+  "premise": "For one minute you meet yourself at eighty.",
+  "science": "Your body constantly replaces its cells, so your future self is made of mostly different atoms.",
+  "twist": "Your future self came back to ask you for advice."
+ },
+ {
+  "id": 106,
+  "v": 2,
+  "status": "planned",
+  "title": "What If Earth Had Two Suns?",
+  "lane": "WORLD",
+  "premise": "A second sun rises next to ours.",
+  "science": "Many star systems have two or more stars, and planets orbiting two suns have been found.",
+  "twist": "Nights almost disappear, and people forget what stars look like."
+ },
+ {
+  "id": 107,
+  "v": 2,
+  "status": "planned",
+  "title": "What If a Volcano Grew in Your Backyard?",
+  "lane": "WORLD",
+  "premise": "A new volcano grows out of your garden.",
+  "science": "In 1943 a volcano called Paricutin really grew out of a farmer's cornfield in Mexico and passed three hundred meters within a year.",
+  "twist": "Your house becomes the most famous address on Earth."
+ },
+ {
+  "id": 108,
+  "v": 2,
+  "status": "planned",
+  "title": "What If Every Insect Disappeared?",
+  "lane": "WORLD",
+  "premise": "Tonight every insect on Earth vanishes.",
+  "science": "Insects pollinate a big share of the crops we eat and break down dead plants and animals.",
+  "twist": "The first thing you'd notice is the silence; the last is your empty plate."
  }
 ]
