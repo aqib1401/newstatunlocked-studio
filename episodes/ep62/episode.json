@@ -4,8 +4,1382 @@
  "voiceover": "voiceover.wav",
  "scenes": [
   {
-   "bg": "void"
+   "bg": "earth_orbit",
+   "camera": "static",
+   "cam_start": {
+    "zoom": 1.25,
+    "cx": 270,
+    "cy": 560
+   },
+   "cam": [
+    {
+     "at": 0,
+     "zoom": 1.0,
+     "cx": 270,
+     "cy": 520,
+     "dur": 3.5,
+     "ease": "out"
+    }
+   ],
+   "fx": [
+    {
+     "type": "stars",
+     "n": 50,
+     "speed": 0.6
+    }
+   ],
+   "objects": [
+    {
+     "id": "st1",
+     "x": 400,
+     "y": 470,
+     "scale": 0.7,
+     "svg": "<g stroke='#141218' stroke-width='5' stroke-linejoin='round'><rect x='-110' y='-34' width='70' height='68' fill='#2E5BBA'/><rect x='40' y='-34' width='70' height='68' fill='#2E5BBA'/><path d='M-110 -12 L-40 -12 M-110 12 L-40 12 M40 -12 L110 -12 M40 12 L110 12' stroke-width='3'/><rect x='-40' y='-8' width='80' height='16' fill='#C9C4D9'/><rect x='-22' y='-24' width='44' height='48' rx='10' fill='#F4F1FF'/></g>",
+     "anim": {
+      "bob": 6,
+      "period": 3,
+      "sway": 2
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 230,
+     "y": 690,
+     "scale": 1.1,
+     "shadow": false,
+     "pose": "cheer",
+     "face": "happy",
+     "rot": -8,
+     "keys": [
+      {
+       "at": 0.2,
+       "rot": 8,
+       "lift": 20,
+       "dur": 2.0,
+       "ease": "inout"
+      },
+      {
+       "at": "The rule",
+       "pose": "shrug",
+       "face": "smug",
+       "rot": -4,
+       "dur": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "So you open the hatch",
+   "bg": "space",
+   "camera": "push",
+   "transition": "cut",
+   "props": "<g stroke='#141218' stroke-width='7' stroke-linejoin='round'><path d='M-40 180 L250 180 Q300 180 300 230 L300 900 L-40 900 Z' fill='#C9C4D9'/><path d='M-40 330 L300 330 M-40 520 L300 520 M-40 720 L300 720' stroke='#8E88A6' stroke-width='5'/><circle cx='30' cy='350' r='5' fill='#8E88A6' stroke='none'/><circle cx='30' cy='540' r='5' fill='#8E88A6' stroke='none'/><circle cx='30' cy='740' r='5' fill='#8E88A6' stroke='none'/><circle cx='130' cy='350' r='5' fill='#8E88A6' stroke='none'/><circle cx='130' cy='540' r='5' fill='#8E88A6' stroke='none'/><circle cx='130' cy='740' r='5' fill='#8E88A6' stroke='none'/><circle cx='230' cy='350' r='5' fill='#8E88A6' stroke='none'/><circle cx='230' cy='540' r='5' fill='#8E88A6' stroke='none'/><circle cx='230' cy='740' r='5' fill='#8E88A6' stroke='none'/><circle cx='160' cy='620' r='92' fill='#1E2340'/><circle cx='160' cy='620' r='92' fill='none' stroke='#8E88A6' stroke-width='14'/><circle cx='160' cy='620' r='100' fill='none'/><path d='M300 420 L340 420 L340 560 L300 560' fill='none' stroke='#FFD27A' stroke-width='12' stroke-linecap='round'/></g>",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 40,
+     "speed": 0.8
+    }
+   ],
+   "objects": [
+    {
+     "id": "door",
+     "x": 160,
+     "y": 620,
+     "svg": "<g stroke='#141218' stroke-width='6'><circle r='86' fill='#C9C4D9'/><circle r='56' fill='none' stroke='#8E88A6' stroke-width='6'/><rect x='-10' y='-40' width='20' height='80' rx='6' fill='#8E88A6'/></g>",
+     "keys": [
+      {
+       "at": "So you open the hatch+0.3",
+       "x": 40,
+       "y": 520,
+       "rot": -70,
+       "scale": 0.7,
+       "dur": 0.6,
+       "ease": "out",
+       "sfx": "click"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 160,
+     "y": 700,
+     "scale": 0.6,
+     "shadow": false,
+     "pose": "idle",
+     "face": "neutral",
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "and step outside",
+       "opacity": 1,
+       "dur": 0.2
+      },
+      {
+       "at": "and step outside+0.1",
+       "x": 400,
+       "y": 640,
+       "scale": 0.95,
+       "dur": 1.2,
+       "pose": "jump",
+       "face": "happy",
+       "ease": "out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Anyone else",
+   "bg": "cool_interior",
+   "camera": "zoom_in",
+   "zoom": 1.2,
+   "cx": 270,
+   "cy": 600,
+   "transition": "whip",
+   "whip_dir": "left",
+   "props": "<g stroke='#141218' stroke-width='7' stroke-linejoin='round'><rect x='40' y='380' width='460' height='430' rx='60' fill='#7D8698'/><path d='M40 470 L500 470 M40 720 L500 720' stroke='#5E6678' stroke-width='6'/><circle cx='70' cy='420' r='6' fill='#5E6678' stroke='none'/><circle cx='70' cy='760' r='6' fill='#5E6678' stroke='none'/><circle cx='110' cy='420' r='6' fill='#5E6678' stroke='none'/><circle cx='110' cy='760' r='6' fill='#5E6678' stroke='none'/><circle cx='150' cy='420' r='6' fill='#5E6678' stroke='none'/><circle cx='150' cy='760' r='6' fill='#5E6678' stroke='none'/><circle cx='190' cy='420' r='6' fill='#5E6678' stroke='none'/><circle cx='190' cy='760' r='6' fill='#5E6678' stroke='none'/><circle cx='230' cy='420' r='6' fill='#5E6678' stroke='none'/><circle cx='230' cy='760' r='6' fill='#5E6678' stroke='none'/><circle cx='270' cy='420' r='6' fill='#5E6678' stroke='none'/><circle cx='270' cy='760' r='6' fill='#5E6678' stroke='none'/><circle cx='310' cy='420' r='6' fill='#5E6678' stroke='none'/><circle cx='310' cy='760' r='6' fill='#5E6678' stroke='none'/><circle cx='350' cy='420' r='6' fill='#5E6678' stroke='none'/><circle cx='350' cy='760' r='6' fill='#5E6678' stroke='none'/><circle cx='390' cy='420' r='6' fill='#5E6678' stroke='none'/><circle cx='390' cy='760' r='6' fill='#5E6678' stroke='none'/><circle cx='430' cy='420' r='6' fill='#5E6678' stroke='none'/><circle cx='430' cy='760' r='6' fill='#5E6678' stroke='none'/><circle cx='470' cy='420' r='6' fill='#5E6678' stroke='none'/><circle cx='470' cy='760' r='6' fill='#5E6678' stroke='none'/><circle cx='270' cy='595' r='118' fill='#1E2340'/><circle cx='270' cy='595' r='118' fill='none' stroke='#B8BFCC' stroke-width='18'/><rect x='450' y='520' width='60' height='150' fill='#5E6678'/><text x='270' y='365' text-anchor='middle' font-size='30' font-weight='900' fill='#FFD27A' stroke='none' font-family='Inter'>VACUUM CHAMBER · 1966</text></g>",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 595,
+     "r": 70,
+     "period": 1.2,
+     "color": "#FF6B6B"
+    }
+   ],
+   "objects": [
+    {
+     "id": "brain",
+     "x": 270,
+     "y": 595,
+     "scale": 0.8,
+     "svg": "<g stroke='#141218' stroke-width='7' stroke-linejoin='round'><path d='M-90 10 Q-110 -60 -50 -80 Q-20 -120 30 -95 Q90 -100 95 -40 Q120 10 80 45 Q60 85 0 70 Q-60 90 -80 50 Q-110 40 -90 10 Z' fill='#FF9EC4'/><path d='M-50 -40 Q-20 -20 -40 10 M10 -70 Q0 -30 30 -10 M50 -40 Q70 0 40 30 M-20 30 Q10 50 30 40' fill='none' stroke-width='5'/></g>",
+     "anim": {
+      "pulse": 0.06,
+      "period": 0.7
+     },
+     "keys": [
+      {
+       "at": "black out",
+       "opacity": 0.25,
+       "dur": 1.2,
+       "ease": "in"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "In 1966",
+   "bg": "cool_interior",
+   "camera": "pan_right",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "alarm",
+     "period": 0.9
+    }
+   ],
+   "objects": [
+    {
+     "id": "gauge",
+     "x": 410,
+     "y": 520,
+     "svg": "<g stroke='#141218' stroke-width='5'><circle r='46' fill='#F4F1FF'/><path d='M-30 10 A32 32 0 0 1 30 10' fill='none' stroke='#FF6B6B' stroke-width='6'/></g>"
+    },
+    {
+     "id": "needle",
+     "x": 410,
+     "y": 530,
+     "rot": 60,
+     "front": true,
+     "svg": "<path d='M0 0 L0 -36' stroke='#141218' stroke-width='6' stroke-linecap='round'/><circle r='6' fill='#141218'/>",
+     "keys": [
+      {
+       "at": "leaked",
+       "rot": -60,
+       "dur": 0.8,
+       "ease": "in",
+       "sfx": "buzz"
+      }
+     ]
+    },
+    {
+     "id": "helm4",
+     "x": 200,
+     "y": 622,
+     "front": true,
+     "svg": "<g stroke='#141218' stroke-width='6'><circle r='60' fill='#9BD6FF' fill-opacity='0.25'/><path d='M-40 -30 Q-20 -50 10 -48' stroke='#fff' stroke-width='8' fill='none' opacity='0.7' stroke-linecap='round'/></g>"
+    }
+   ],
+   "actors": [
+    {
+     "id": "tester",
+     "char": "extra",
+     "shirt": "#E8E4F0",
+     "x": 200,
+     "y": 810,
+     "scale": 1.2,
+     "pose": "idle",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "leaked",
+       "face": "worried",
+       "pose": "catch",
+       "dur": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "He stayed awake",
+   "bg": "cool_interior",
+   "camera": "closeup",
+   "focus": "tester",
+   "zoom": 2.4,
+   "transition": "none",
+   "fx": [
+    {
+     "type": "bubbles",
+     "n": 26,
+     "speed": 1.4
+    },
+    {
+     "type": "alarm",
+     "period": 0.9
+    }
+   ],
+   "actors": [
+    {
+     "id": "tester",
+     "char": "extra",
+     "shirt": "#E8E4F0",
+     "x": 200,
+     "y": 810,
+     "scale": 1.2,
+     "pose": "catch",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "his last memory",
+       "face": "shocked",
+       "dur": 0.15
+      },
+      {
+       "at": "starting to boil+0.4",
+       "pose": "slump",
+       "face": "sad",
+       "dur": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "You? You yawn",
+   "bg": "earth_orbit",
+   "camera": "static",
+   "transition": "flash",
+   "cam_start": {
+    "zoom": 1.8,
+    "cx": 270,
+    "cy": 450
+   },
+   "cam": [
+    {
+     "at": "Below you",
+     "zoom": 1.0,
+     "cx": 270,
+     "cy": 520,
+     "dur": 1.6,
+     "ease": "inout"
+    }
+   ],
+   "fx": [
+    {
+     "type": "stars",
+     "n": 50,
+     "speed": 0.5
+    },
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 730,
+     "spin": 8,
+     "opacity": 0.18,
+     "color": "#FFB547"
+    }
+   ],
+   "objects": [
+    {
+     "id": "sun6",
+     "x": 270,
+     "y": 820,
+     "scale": 1.2,
+     "svg": "<g stroke='#141218' stroke-width='6'><circle r='58' fill='#FFB547'/><circle r='34' fill='#FFE9A8' stroke='none'/></g>",
+     "anim": {
+      "pulse": 0.05,
+      "period": 1
+     },
+     "keys": [
+      {
+       "at": "the sun rises",
+       "y": 700,
+       "dur": 2.2,
+       "ease": "out"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 560,
+     "scale": 1.1,
+     "shadow": false,
+     "pose": "shrug",
+     "face": "bored",
+     "rot": -5,
+     "keys": [
+      {
+       "at": "You yawn",
+       "pose": "tired",
+       "face": "bored",
+       "dur": 0.3
+      },
+      {
+       "at": "Below you",
+       "pose": "idle",
+       "face": "happy",
+       "look": 0.5,
+       "dur": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "You and the station",
+   "bg": "void",
+   "camera": "pull",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 30,
+     "speed": 1.5
+    }
+   ],
+   "objects": [
+    {
+     "id": "g7",
+     "x": 270,
+     "y": 630,
+     "scale": 1.0,
+     "svg": "<g stroke='#141218' stroke-linejoin='round'><circle r='150' fill='#3F8FD2' stroke-width='8'/><path d='M-90 -70 Q-60 -110 -20 -95 Q10 -80 -10 -45 Q-30 -20 -60 -30 Q-100 -35 -90 -70 Z M30 -40 Q70 -60 100 -30 Q120 10 90 40 Q60 70 40 40 Q20 10 30 -40 Z M-80 30 Q-50 20 -40 50 Q-35 90 -70 100 Q-100 80 -80 30 Z' fill='#6CC46A' stroke-width='5'/><path d='M0 -150 A150 150 0 0 1 0 150 A70 150 0 0 0 0 -150 Z' fill='#0B1030' opacity='0.55' stroke='none'/></g>",
+     "anim": {
+      "spin": 20
+     }
+    },
+    {
+     "id": "ring7",
+     "x": 270,
+     "y": 630,
+     "svg": "<ellipse cx='0' cy='0' rx='215' ry='70' fill='none' stroke='#9BF6FF' stroke-width='5' stroke-dasharray='14 12' opacity='0.8'/>"
+    },
+    {
+     "id": "st7",
+     "x": 60,
+     "y": 630,
+     "scale": 0.35,
+     "front": true,
+     "svg": "<g stroke='#141218' stroke-width='5' stroke-linejoin='round'><rect x='-110' y='-34' width='70' height='68' fill='#2E5BBA'/><rect x='40' y='-34' width='70' height='68' fill='#2E5BBA'/><path d='M-110 -12 L-40 -12 M-110 12 L-40 12 M40 -12 L110 -12 M40 12 L110 12' stroke-width='3'/><rect x='-40' y='-8' width='80' height='16' fill='#C9C4D9'/><rect x='-22' y='-24' width='44' height='48' rx='10' fill='#F4F1FF'/></g>",
+     "keys": [
+      {
+       "at": "You and the station+0.3",
+       "x": 480,
+       "y": 670,
+       "dur": 1.4,
+       "ease": "linear"
+      },
+      {
+       "at": "twenty-eight thousand",
+       "x": 60,
+       "y": 590,
+       "dur": 1.4,
+       "ease": "linear"
+      },
+      {
+       "at": "so you get",
+       "x": 480,
+       "y": 670,
+       "dur": 1.2,
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "id": "s7_0",
+     "x": 60,
+     "y": 830,
+     "scale": 0,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='20' fill='#FFB547'/></g>",
+     "keys": [
+      {
+       "at": "sixteen sunrises+0.00",
+       "scale": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s7_1",
+     "x": 120,
+     "y": 830,
+     "scale": 0,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='20' fill='#FFB547'/></g>",
+     "keys": [
+      {
+       "at": "sixteen sunrises+0.08",
+       "scale": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s7_2",
+     "x": 180,
+     "y": 830,
+     "scale": 0,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='20' fill='#FFB547'/></g>",
+     "keys": [
+      {
+       "at": "sixteen sunrises+0.16",
+       "scale": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s7_3",
+     "x": 240,
+     "y": 830,
+     "scale": 0,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='20' fill='#FFB547'/></g>",
+     "keys": [
+      {
+       "at": "sixteen sunrises+0.24",
+       "scale": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s7_4",
+     "x": 300,
+     "y": 830,
+     "scale": 0,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='20' fill='#FFB547'/></g>",
+     "keys": [
+      {
+       "at": "sixteen sunrises+0.32",
+       "scale": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s7_5",
+     "x": 360,
+     "y": 830,
+     "scale": 0,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='20' fill='#FFB547'/></g>",
+     "keys": [
+      {
+       "at": "sixteen sunrises+0.40",
+       "scale": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s7_6",
+     "x": 420,
+     "y": 830,
+     "scale": 0,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='20' fill='#FFB547'/></g>",
+     "keys": [
+      {
+       "at": "sixteen sunrises+0.48",
+       "scale": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s7_7",
+     "x": 480,
+     "y": 830,
+     "scale": 0,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='20' fill='#FFB547'/></g>",
+     "keys": [
+      {
+       "at": "sixteen sunrises+0.56",
+       "scale": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s7_8",
+     "x": 60,
+     "y": 880,
+     "scale": 0,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='20' fill='#FFB547'/></g>",
+     "keys": [
+      {
+       "at": "sixteen sunrises+0.64",
+       "scale": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s7_9",
+     "x": 120,
+     "y": 880,
+     "scale": 0,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='20' fill='#FFB547'/></g>",
+     "keys": [
+      {
+       "at": "sixteen sunrises+0.72",
+       "scale": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s7_10",
+     "x": 180,
+     "y": 880,
+     "scale": 0,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='20' fill='#FFB547'/></g>",
+     "keys": [
+      {
+       "at": "sixteen sunrises+0.80",
+       "scale": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s7_11",
+     "x": 240,
+     "y": 880,
+     "scale": 0,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='20' fill='#FFB547'/></g>",
+     "keys": [
+      {
+       "at": "sixteen sunrises+0.88",
+       "scale": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s7_12",
+     "x": 300,
+     "y": 880,
+     "scale": 0,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='20' fill='#FFB547'/></g>",
+     "keys": [
+      {
+       "at": "sixteen sunrises+0.96",
+       "scale": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s7_13",
+     "x": 360,
+     "y": 880,
+     "scale": 0,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='20' fill='#FFB547'/></g>",
+     "keys": [
+      {
+       "at": "sixteen sunrises+1.04",
+       "scale": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s7_14",
+     "x": 420,
+     "y": 880,
+     "scale": 0,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='20' fill='#FFB547'/></g>",
+     "keys": [
+      {
+       "at": "sixteen sunrises+1.12",
+       "scale": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s7_15",
+     "x": 480,
+     "y": 880,
+     "scale": 0,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='20' fill='#FFB547'/></g>",
+     "keys": [
+      {
+       "at": "sixteen sunrises+1.20",
+       "scale": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Forty-five minutes later",
+   "bg": "space",
+   "camera": "tilt_down",
+   "from_y": 420,
+   "to_y": 640,
+   "zoom": 1.3,
+   "transition": "cut",
+   "props": "<circle cx='270' cy='1500' r='860' fill='#0D1430' stroke='#141218' stroke-width='6'/><circle cx='270' cy='1500' r='875' fill='none' stroke='#3A5BA8' stroke-width='10' opacity='0.6'/>",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 50,
+     "speed": 0.4
+    }
+   ],
+   "objects": [
+    {
+     "id": "lights",
+     "x": 0,
+     "y": 0,
+     "svg": "<circle cx='60' cy='760' r='6' fill='#FFD27A' opacity='0.9'/><circle cx='80' cy='775' r='4' fill='#FFD27A' opacity='0.8'/><circle cx='100' cy='768' r='5' fill='#FFD27A' opacity='0.9'/><circle cx='140' cy='790' r='7' fill='#FFD27A' opacity='1'/><circle cx='160' cy='805' r='4' fill='#FFD27A' opacity='0.7'/><circle cx='210' cy='742' r='5' fill='#FFD27A' opacity='0.8'/><circle cx='235' cy='755' r='8' fill='#FFD27A' opacity='1'/><circle cx='260' cy='770' r='5' fill='#FFD27A' opacity='0.9'/><circle cx='300' cy='748' r='6' fill='#FFD27A' opacity='0.9'/><circle cx='330' cy='790' r='9' fill='#FFD27A' opacity='1'/><circle cx='360' cy='775' r='4' fill='#FFD27A' opacity='0.7'/><circle cx='395' cy='760' r='6' fill='#FFD27A' opacity='0.9'/><circle cx='420' cy='800' r='5' fill='#FFD27A' opacity='0.8'/><circle cx='455' cy='780' r='7' fill='#FFD27A' opacity='1'/><circle cx='490' cy='820' r='4' fill='#FFD27A' opacity='0.7'/><circle cx='120' cy='860' r='6' fill='#FFD27A' opacity='0.9'/><circle cx='200' cy='880' r='5' fill='#FFD27A' opacity='0.8'/><circle cx='280' cy='850' r='8' fill='#FFD27A' opacity='1'/><circle cx='350' cy='870' r='5' fill='#FFD27A' opacity='0.8'/><circle cx='430' cy='890' r='6' fill='#FFD27A' opacity='0.9'/><circle cx='180' cy='830' r='3' fill='#FFD27A' opacity='0.7'/><circle cx='310' cy='820' r='3' fill='#FFD27A' opacity='0.7'/><circle cx='240' cy='900' r='4' fill='#FFD27A' opacity='0.8'/><circle cx='380' cy='920' r='4' fill='#FFD27A' opacity='0.8'/>",
+     "anim": {
+      "flicker": 0.35,
+      "period": 0.5
+     }
+    },
+    {
+     "id": "st8",
+     "x": 40,
+     "y": 450,
+     "scale": 0.3,
+     "svg": "<g stroke='#141218' stroke-width='5' stroke-linejoin='round'><rect x='-110' y='-34' width='70' height='68' fill='#2E5BBA'/><rect x='40' y='-34' width='70' height='68' fill='#2E5BBA'/><path d='M-110 -12 L-40 -12 M-110 12 L-40 12 M40 -12 L110 -12 M40 12 L110 12' stroke-width='3'/><rect x='-40' y='-8' width='80' height='16' fill='#C9C4D9'/><rect x='-22' y='-24' width='44' height='48' rx='10' fill='#F4F1FF'/></g>",
+     "keys": [
+      {
+       "at": "Forty-five minutes later",
+       "x": 500,
+       "y": 420,
+       "dur": 6.0,
+       "ease": "linear"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Your sunny side",
+   "bg": "lab",
+   "camera": "drift",
+   "transition": "whip",
+   "whip_dir": "right",
+   "props": "<rect x='0' y='0' width='270' height='960' fill='#FFB547' opacity='0.22'/><rect x='270' y='0' width='270' height='960' fill='#9BF6FF' opacity='0.22'/>",
+   "fx": [
+    {
+     "type": "embers",
+     "n": 18,
+     "color": "#FFB547"
+    },
+    {
+     "type": "snow",
+     "n": 30,
+     "speed": 0.8
+    }
+   ],
+   "objects": [
+    {
+     "id": "th_h",
+     "x": 90,
+     "y": 600,
+     "svg": "<g stroke='#141218' stroke-width='6'><rect x='-16' y='-110' width='32' height='190' rx='16' fill='#F4F1FF'/><circle cx='0' cy='95' r='30' fill='#FF6B6B'/><rect x='-8' y='-95' width='16' height='180' fill='#FF6B6B' stroke='none'/></g>",
+     "anim": {
+      "sway": 3,
+      "period": 1.2
+     }
+    },
+    {
+     "id": "th_c",
+     "x": 450,
+     "y": 600,
+     "svg": "<g stroke='#141218' stroke-width='6'><rect x='-16' y='-110' width='32' height='190' rx='16' fill='#F4F1FF'/><circle cx='0' cy='95' r='30' fill='#9BF6FF'/><rect x='-8' y='60' width='16' height='30' fill='#9BF6FF' stroke='none'/></g>",
+     "anim": {
+      "sway": 3,
+      "period": 1.4
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 830,
+     "scale": 1.2,
+     "shadow": false,
+     "pose": "idle",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "bakes",
+       "look": -0.8,
+       "dur": 0.2
+      },
+      {
+       "at": "drops to minus",
+       "look": 0.8,
+       "dur": 0.2
+      },
+      {
+       "at": "you don't even notice",
+       "pose": "shrug",
+       "face": "bored",
+       "look": 0,
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "So you push off",
+   "bg": "space",
+   "camera": "static",
+   "transition": "cut",
+   "cam": [
+    {
+     "at": 0,
+     "zoom": 1.15,
+     "cx": 300,
+     "cy": 520,
+     "dur": 0.1
+    },
+    {
+     "at": "and miss the handrail",
+     "zoom": 1.35,
+     "cx": 330,
+     "cy": 520,
+     "dur": 0.5,
+     "ease": "out"
+    }
+   ],
+   "props": "<g stroke='#141218' stroke-width='7' stroke-linejoin='round'><path d='M-40 180 L250 180 Q300 180 300 230 L300 900 L-40 900 Z' fill='#C9C4D9'/><path d='M-40 330 L300 330 M-40 520 L300 520 M-40 720 L300 720' stroke='#8E88A6' stroke-width='5'/><circle cx='30' cy='350' r='5' fill='#8E88A6' stroke='none'/><circle cx='30' cy='540' r='5' fill='#8E88A6' stroke='none'/><circle cx='30' cy='740' r='5' fill='#8E88A6' stroke='none'/><circle cx='130' cy='350' r='5' fill='#8E88A6' stroke='none'/><circle cx='130' cy='540' r='5' fill='#8E88A6' stroke='none'/><circle cx='130' cy='740' r='5' fill='#8E88A6' stroke='none'/><circle cx='230' cy='350' r='5' fill='#8E88A6' stroke='none'/><circle cx='230' cy='540' r='5' fill='#8E88A6' stroke='none'/><circle cx='230' cy='740' r='5' fill='#8E88A6' stroke='none'/><circle cx='160' cy='620' r='92' fill='#1E2340'/><circle cx='160' cy='620' r='92' fill='none' stroke='#8E88A6' stroke-width='14'/><circle cx='160' cy='620' r='100' fill='none'/><path d='M300 420 L340 420 L340 560 L300 560' fill='none' stroke='#FFD27A' stroke-width='12' stroke-linecap='round'/></g>",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 40,
+     "speed": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 320,
+     "y": 640,
+     "scale": 0.95,
+     "shadow": false,
+     "pose": "crouch",
+     "face": "determined",
+     "flip": false,
+     "keys": [
+      {
+       "at": "So you push off+0.2",
+       "pose": "dive",
+       "x": 350,
+       "y": 580,
+       "rot": 30,
+       "dur": 0.8,
+       "ease": "out",
+       "sfx": "swish"
+      },
+      {
+       "at": "and miss the handrail",
+       "pose": "reach_up",
+       "face": "shocked",
+       "flip": true,
+       "dur": 0.12
+      },
+      {
+       "at": "and miss the handrail+0.3",
+       "x": 370,
+       "y": 550,
+       "rot": 50,
+       "dur": 1.2,
+       "ease": "linear"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Now you're drifting",
+   "bg": "void",
+   "camera": "pull",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 60,
+     "speed": 0.3
+    },
+    {
+     "type": "alarm",
+     "period": 1.2
+    }
+   ],
+   "objects": [
+    {
+     "id": "st11",
+     "x": 150,
+     "y": 420,
+     "scale": 0.8,
+     "svg": "<g stroke='#141218' stroke-width='5' stroke-linejoin='round'><rect x='-110' y='-34' width='70' height='68' fill='#2E5BBA'/><rect x='40' y='-34' width='70' height='68' fill='#2E5BBA'/><path d='M-110 -12 L-40 -12 M-110 12 L-40 12 M40 -12 L110 -12 M40 12 L110 12' stroke-width='3'/><rect x='-40' y='-8' width='80' height='16' fill='#C9C4D9'/><rect x='-22' y='-24' width='44' height='48' rx='10' fill='#F4F1FF'/></g>",
+     "keys": [
+      {
+       "at": "Now you're drifting+0.2",
+       "scale": 0.35,
+       "x": 120,
+       "y": 400,
+       "dur": 4.5,
+       "ease": "out"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 260,
+     "y": 600,
+     "scale": 0.6,
+     "shadow": false,
+     "pose": "reach_up",
+     "face": "worried",
+     "rot": 20,
+     "flip": true,
+     "keys": [
+      {
+       "at": "Now you're drifting+0.2",
+       "x": 380,
+       "y": 680,
+       "rot": 200,
+       "dur": 4.5,
+       "ease": "linear"
+      },
+      {
+       "at": "nothing to push against",
+       "face": "shocked",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "The only thing",
+   "bg": "void",
+   "camera": "zoom_in",
+   "zoom": 1.15,
+   "cx": 270,
+   "cy": 600,
+   "transition": "flash",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 560,
+     "spin": 6,
+     "opacity": 0.12,
+     "color": "#FFD27A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "ball12",
+     "x": 250,
+     "y": 640,
+     "svg": "<circle r='22' fill='#FFD27A' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "Throw something one way",
+       "x": 60,
+       "dur": 1.0,
+       "ease": "out",
+       "sfx": "whoosh"
+      }
+     ]
+    },
+    {
+     "id": "aL",
+     "x": 150,
+     "y": 740,
+     "opacity": 0,
+     "svg": "<path d='M60 0 L-50 0 M-30 -22 L-55 0 L-30 22' fill='none' stroke='#FFD27A' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/>",
+     "keys": [
+      {
+       "at": "Throw something one way",
+       "opacity": 1,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "stick",
+     "x": 300,
+     "y": 660,
+     "scale": 2.0,
+     "svg": "<circle cx='0' cy='-44' r='13' fill='#00B3FF' stroke='#141218' stroke-width='4'/><path d='M0 -31 L0 0 M0 0 L-12 24 M0 0 L12 24 M0 -22 L-16 -8 M0 -22 L16 -8' stroke='#141218' stroke-width='6' stroke-linecap='round'/>",
+     "keys": [
+      {
+       "at": "and you drift the other",
+       "x": 440,
+       "dur": 1.6,
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "id": "aR",
+     "x": 390,
+     "y": 740,
+     "opacity": 0,
+     "svg": "<path d='M-60 0 L50 0 M30 -22 L55 0 L30 22' fill='none' stroke='#9BF6FF' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/>",
+     "keys": [
+      {
+       "at": "and you drift the other",
+       "opacity": 1,
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "So you throw your shoes",
+   "bg": "space",
+   "camera": "pan_left",
+   "transition": "cut",
+   "props": "<g transform='translate(-120 0)' stroke='#141218' stroke-width='7' stroke-linejoin='round'><path d='M-40 180 L250 180 Q300 180 300 230 L300 900 L-40 900 Z' fill='#C9C4D9'/><path d='M-40 330 L300 330 M-40 520 L300 520 M-40 720 L300 720' stroke='#8E88A6' stroke-width='5'/><circle cx='30' cy='350' r='5' fill='#8E88A6' stroke='none'/><circle cx='30' cy='540' r='5' fill='#8E88A6' stroke='none'/><circle cx='30' cy='740' r='5' fill='#8E88A6' stroke='none'/><circle cx='130' cy='350' r='5' fill='#8E88A6' stroke='none'/><circle cx='130' cy='540' r='5' fill='#8E88A6' stroke='none'/><circle cx='130' cy='740' r='5' fill='#8E88A6' stroke='none'/><circle cx='230' cy='350' r='5' fill='#8E88A6' stroke='none'/><circle cx='230' cy='540' r='5' fill='#8E88A6' stroke='none'/><circle cx='230' cy='740' r='5' fill='#8E88A6' stroke='none'/><circle cx='160' cy='620' r='92' fill='#1E2340'/><circle cx='160' cy='620' r='92' fill='none' stroke='#8E88A6' stroke-width='14'/><circle cx='160' cy='620' r='100' fill='none'/><path d='M300 420 L340 420 L340 560 L300 560' fill='none' stroke='#FFD27A' stroke-width='12' stroke-linecap='round'/></g>",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 40,
+     "speed": 0.6
+    }
+   ],
+   "objects": [
+    {
+     "id": "shoe1",
+     "x": 400,
+     "y": 600,
+     "opacity": 0,
+     "front": true,
+     "svg": "<g stroke='#141218' stroke-width='4' stroke-linejoin='round'><path d='M-26 -8 L4 -8 L10 2 L26 6 Q30 14 24 16 L-26 16 Z' fill='#FF6B6B'/><path d='M-26 12 L26 12' stroke='#F4F1FF' stroke-width='4'/></g>",
+     "keys": [
+      {
+       "at": "So you throw your shoes",
+       "opacity": 1,
+       "dur": 0.05
+      },
+      {
+       "at": "So you throw your shoes+0.1",
+       "x": 620,
+       "y": 520,
+       "rot": 400,
+       "dur": 1.4,
+       "ease": "out",
+       "sfx": "swish"
+      }
+     ]
+    },
+    {
+     "id": "shoe2",
+     "x": 400,
+     "y": 620,
+     "opacity": 0,
+     "front": true,
+     "svg": "<g stroke='#141218' stroke-width='4' stroke-linejoin='round'><path d='M-26 -8 L4 -8 L10 2 L26 6 Q30 14 24 16 L-26 16 Z' fill='#FF6B6B'/><path d='M-26 12 L26 12' stroke='#F4F1FF' stroke-width='4'/></g>",
+     "keys": [
+      {
+       "at": "So you throw your shoes+0.5",
+       "opacity": 1,
+       "dur": 0.05
+      },
+      {
+       "at": "So you throw your shoes+0.6",
+       "x": 640,
+       "y": 700,
+       "rot": -380,
+       "dur": 1.4,
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "id": "sock1",
+     "x": 400,
+     "y": 610,
+     "opacity": 0,
+     "front": true,
+     "svg": "<g stroke='#141218' stroke-width='4' stroke-linejoin='round'><path d='M-8 -24 L8 -24 L8 6 L22 10 Q26 20 16 22 L-8 22 Z' fill='#F4F1FF'/><path d='M-8 -16 L8 -16' stroke='#C8FF4D' stroke-width='5'/></g>",
+     "keys": [
+      {
+       "at": "then your socks",
+       "opacity": 1,
+       "dur": 0.05
+      },
+      {
+       "at": "then your socks+0.1",
+       "x": 620,
+       "y": 470,
+       "rot": 300,
+       "dur": 1.6,
+       "ease": "out",
+       "sfx": "swish"
+      }
+     ]
+    },
+    {
+     "id": "sock2",
+     "x": 400,
+     "y": 610,
+     "opacity": 0,
+     "front": true,
+     "svg": "<g stroke='#141218' stroke-width='4' stroke-linejoin='round'><path d='M-8 -24 L8 -24 L8 6 L22 10 Q26 20 16 22 L-8 22 Z' fill='#F4F1FF'/><path d='M-8 -16 L8 -16' stroke='#C8FF4D' stroke-width='5'/></g>",
+     "keys": [
+      {
+       "at": "then your socks+0.4",
+       "opacity": 1,
+       "dur": 0.05
+      },
+      {
+       "at": "then your socks+0.5",
+       "x": 630,
+       "y": 760,
+       "rot": -300,
+       "dur": 1.6,
+       "ease": "out"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 400,
+     "y": 680,
+     "scale": 1.0,
+     "shadow": false,
+     "pose": "throw_back",
+     "face": "determined",
+     "flip": false,
+     "keys": [
+      {
+       "at": "So you throw your shoes",
+       "pose": "throw",
+       "dur": 0.12
+      },
+      {
+       "at": "then your socks",
+       "pose": "throw_back",
+       "dur": 0.1
+      },
+      {
+       "at": "then your socks+0.1",
+       "pose": "throw",
+       "dur": 0.12
+      },
+      {
+       "at": "and very slowly",
+       "pose": "idle",
+       "face": "happy",
+       "x": 180,
+       "y": 640,
+       "dur": 3.5,
+       "ease": "inout"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "The toughest human",
+   "bg": "earth_orbit",
+   "camera": "static",
+   "transition": "cut",
+   "cam": [
+    {
+     "at": 0,
+     "zoom": 1.0,
+     "cx": 270,
+     "cy": 520,
+     "dur": 0.1
+    },
+    {
+     "at": "The T-shirt",
+     "zoom": 1.25,
+     "cx": 270,
+     "cy": 560,
+     "dur": 2.0,
+     "ease": "inout"
+    }
+   ],
+   "fx": [
+    {
+     "type": "stars",
+     "n": 50,
+     "speed": 0.6
+    }
+   ],
+   "objects": [
+    {
+     "id": "st14",
+     "x": 400,
+     "y": 470,
+     "scale": 0.7,
+     "svg": "<g stroke='#141218' stroke-width='5' stroke-linejoin='round'><rect x='-110' y='-34' width='70' height='68' fill='#2E5BBA'/><rect x='40' y='-34' width='70' height='68' fill='#2E5BBA'/><path d='M-110 -12 L-40 -12 M-110 12 L-40 12 M40 -12 L110 -12 M40 12 L110 12' stroke-width='3'/><rect x='-40' y='-8' width='80' height='16' fill='#C9C4D9'/><rect x='-22' y='-24' width='44' height='48' rx='10' fill='#F4F1FF'/></g>",
+     "anim": {
+      "bob": 6,
+      "period": 3,
+      "sway": 2
+     }
+    },
+    {
+     "id": "shirt",
+     "x": -80,
+     "y": 520,
+     "rot": -12,
+     "scale": 1.3,
+     "front": true,
+     "svg": "<g stroke='#141218' stroke-width='6' stroke-linejoin='round'><path d='M-30 -50 Q0 -36 30 -50 L66 -30 L50 0 L36 -8 L36 56 L-36 56 L-36 -8 L-50 0 L-66 -30 Z' fill='#00B3FF'/><path d='M-14 -46 Q0 -34 14 -46' fill='none' stroke-width='4'/></g>",
+     "anim": {
+      "sway": 10,
+      "period": 2.2,
+      "bob": 6
+     },
+     "keys": [
+      {
+       "at": "The T-shirt",
+       "x": 260,
+       "y": 600,
+       "dur": 1.6,
+       "ease": "out"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 400,
+     "y": 540,
+     "scale": 0.45,
+     "shadow": false,
+     "pose": "cheer",
+     "face": "happy",
+     "rot": 0
+    }
+   ]
   }
  ],
- "hud": []
+ "hud": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "until": "The rule",
+   "small": "WHAT IF YOU COULD",
+   "text": "SURVIVE IN SPACE?",
+   "sub": "IN JUST A T-SHIRT",
+   "color": "#9BF6FF",
+   "size": 64,
+   "top": 150
+  },
+  {
+   "type": "note",
+   "at": "The rule",
+   "until": "So you open the hatch",
+   "label": "THE RULE",
+   "text": "Your body ignores space."
+  },
+  {
+   "type": "title",
+   "at": "fifteen seconds",
+   "until": "In 1966",
+   "text": "15 SECONDS",
+   "color": "#FF6B6B",
+   "size": 96,
+   "top": 160,
+   "captions": true,
+   "small": "UNTIL A NORMAL PERSON BLACKS OUT"
+  },
+  {
+   "type": "title",
+   "at": "starting to boil",
+   "until": "You? You yawn",
+   "text": "BOILING",
+   "color": "#9BF6FF",
+   "size": 96,
+   "top": 160,
+   "captions": true,
+   "small": "THE WATER ON HIS TONGUE"
+  },
+  {
+   "type": "title",
+   "at": "twenty-eight thousand",
+   "until": "so you get",
+   "text": "28,000 KM/H",
+   "color": "#FFD27A",
+   "size": 86,
+   "top": 160,
+   "captions": true,
+   "small": "YOUR SPEED AROUND EARTH"
+  },
+  {
+   "type": "title",
+   "at": "sixteen sunrises",
+   "until": "Forty-five minutes",
+   "text": "16 SUNRISES",
+   "color": "#FFB547",
+   "size": 96,
+   "top": 160,
+   "captions": true,
+   "small": "EVERY SINGLE DAY"
+  },
+  {
+   "type": "title",
+   "at": "one hundred and twenty",
+   "until": "drops to minus",
+   "text": "+120°C",
+   "color": "#FF6B6B",
+   "size": 110,
+   "top": 160,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "minus one hundred",
+   "until": "and you don't even",
+   "text": "−150°C",
+   "color": "#9BF6FF",
+   "size": 110,
+   "top": 160,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Newton's third law",
+   "until": "and you drift the other+1.0",
+   "text": "NEWTON'S 3RD LAW",
+   "color": "#C8FF4D",
+   "size": 72,
+   "top": 160,
+   "captions": true,
+   "small": "THE ONLY WAY HOME"
+  }
+ ],
+ "accent": "#9BF6FF",
+ "show_ep": false,
+ "thumbnail": "in just a T-shirt+0.3",
+ "highlights": {
+  "T-shirt": "green",
+  "fifteen seconds": "amber",
+  "fourteen seconds": "amber",
+  "starting to boil": "amber",
+  "twenty-eight thousand kilometers": "amber",
+  "sixteen sunrises": "green",
+  "city lights": "green",
+  "one hundred and twenty degrees": "amber",
+  "minus one hundred and fifty": "amber",
+  "miss the handrail": "amber",
+  "Newton's third law": "green",
+  "didn't make it": "green"
+ },
+ "music": [
+  {
+   "track": "music/daybreak.mp3",
+   "at": 0
+  },
+  {
+   "track": "music/surreptitious.mp3",
+   "at": "So you push off"
+  },
+  {
+   "track": "music/find-you.mp3",
+   "at": "So you throw your shoes"
+  }
+ ],
+ "music_db_below_voice": 20,
+ "shakes": [
+  {
+   "at": "leaked",
+   "amp": 10,
+   "dur": 0.4
+  },
+  {
+   "at": "and miss the handrail",
+   "amp": 14,
+   "dur": 0.4
+  }
+ ],
+ "flashes": [
+  {
+   "at": "sixteen sunrises",
+   "dur": 0.12,
+   "color": "#FFE9A8"
+  }
+ ]
 }

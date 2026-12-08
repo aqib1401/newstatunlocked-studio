@@ -2573,9 +2573,26 @@
    "facebook": {
     "at": "2026-12-08T22:27:00Z",
     "zernio_post": "6b1883fd8de993a9bc53e69f",
-    "first_comment": null
+    "first_comment": "122118565587534040_1726827415575834"
    }
   },
   "length_bucket": "60-99 s"
+ },
+ {
+  "ep": 62,
+  "v": 2,
+  "title": "What If You Could Survive in Space?",
+  "lane": "BODY",
+  "shape": "D twist",
+  "ending": "punchline",
+  "duration_s": 59.3,
+  "status": "rendered",
+  "video": "videos/ep62.mp4",
+  "rendered_at": "2026-12-08T22:49:23Z",
+  "critic": "REVISE (avg 6.7), revised once",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  }
  }
 ]
