@@ -1,0 +1,11 @@
+{
+ "ep": 61,
+ "script": "What if every ocean on Earth vanished overnight? Every last drop. You wake up, walk down to the beach, and the sand just keeps sloping down... and down... until it drops off a cliff into a valley about four kilometers deep, because that's how deep the ocean is on average. Boats lie tipped over in the mud, and about seventy percent of the planet is suddenly dry land. So you climb down, and start walking across the Atlantic. Halfway there, you hit a wall of mountains. A range that winds around the whole planet like the seam on a baseball. It's about sixty-five thousand kilometers long, the longest on Earth, and it was hiding underwater the whole time. Then you hike all the way to the Pacific, to the Mariana Trench. It's eleven kilometers deep, so if you dropped Mount Everest in, its peak would still be two kilometers below the rim. But back home, the sky is changing. A lot of the rain that falls on land started as ocean water, so the clouds thin out... and the rain stops. And without all that water soaking up the Sun's heat, the afternoons scorch and the nights freeze. Fields turn to dust, and slowly, Earth starts to look like Mars. And here.s the strange part. Scientists think Mars once had rivers, lakes, maybe even a whole ocean... and lost it. So somewhere out there, a planet already woke up to an empty beach.",
+ "voiceover": "voiceover.wav",
+ "scenes": [
+  {
+   "bg": "void"
+  }
+ ],
+ "hud": []
+}
