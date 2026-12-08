@@ -1588,12 +1588,13 @@
  {
   "id": 102,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Could Survive in Space?",
   "lane": "BODY",
   "premise": "You step out of a spaceship with no suit and you're fine.",
   "science": "Without protection a person passes out in about fifteen seconds in space; your blood wouldn't instantly boil because your skin holds it in.",
-  "twist": "You walk to the Moon, and the problem is getting a ride home."
+  "twist": "You walk to the Moon, and the problem is getting a ride home.",
+  "ep": 62
  },
  {
   "id": 103,
