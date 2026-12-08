@@ -2514,13 +2514,21 @@
   "shape": "B timeline",
   "ending": "twist",
   "duration_s": 110.0,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep60.mp4",
   "rendered_at": "2026-12-07T23:16:15Z",
   "critic": "REVISE 6.5 (premise 6, hook 8, momentum 6, surprise 7, clarity 6, visual 6, ending 8, freshness 6, accuracy 7, length 5); revised once",
   "posted": {
-   "youtube": null,
-   "facebook": null
+   "youtube": {
+    "at": "2026-12-08T18:08:02+00:00",
+    "zernio_post": "6b18475f98aa90849cd01d2f",
+    "first_comment": "Ugw1bKm1ueOU2C4Iz_V4AaABAg"
+   },
+   "facebook": {
+    "at": "2026-12-08T18:08:02+00:00",
+    "zernio_post": "6b1847685361be5f9635a085",
+    "first_comment": null
+   }
   },
   "length_bucket": "100 s+"
  },
