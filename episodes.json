@@ -2812,6 +2812,13 @@
    "youtube": null,
    "facebook": null
   },
-  "batch": true
+  "batch": true,
+  "drive": {
+   "at": "2026-12-09T23:54:39Z",
+   "video_id": "1iwZrb7yvv2mNztUHhcUxWXdFD1EZ0dER",
+   "video_link": "https://drive.google.com/file/d/1iwZrb7yvv2mNztUHhcUxWXdFD1EZ0dER/view?usp=drivesdk",
+   "doc_id": "1F7LMNnQxM_dRHXr_hHgjjApG2P89x4zkvduwN1_S-iM",
+   "doc_link": "https://docs.google.com/document/d/1F7LMNnQxM_dRHXr_hHgjjApG2P89x4zkvduwN1_S-iM/edit"
+  }
  }
 ]
