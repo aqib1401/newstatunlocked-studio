@@ -1613,12 +1613,14 @@
  {
   "id": 104,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Could Pause the World for an Hour a Day?",
   "lane": "TIME",
   "premise": "Every day you get one secret hour where everything stops.",
   "science": "With everything stopped, air molecules wouldn't move either, so even breathing and sound get strange.",
-  "twist": "Over a lifetime you age three extra years nobody else lived."
+  "twist": "Over a lifetime you age three extra years nobody else lived.",
+  "ep": 68,
+  "title_used": "What If Time Froze Every Night?"
  },
  {
   "id": 105,
