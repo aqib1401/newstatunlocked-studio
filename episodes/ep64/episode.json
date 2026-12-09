@@ -4,8 +4,2361 @@
  "voiceover": "voiceover.wav",
  "scenes": [
   {
-   "bg": "void"
+   "bg": "void",
+   "camera": "push",
+   "transition": "none",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 600,
+     "spin": 12,
+     "opacity": 0.16,
+     "color": "#FFD27A"
+    },
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 600,
+     "r": 70,
+     "period": 1.0,
+     "color": "#C8FF4D"
+    },
+    "stars"
+   ],
+   "objects": [
+    {
+     "id": "s1g",
+     "x": 270,
+     "y": 600,
+     "svg": "<circle r='120' fill='#FFD27A' opacity='.22'/><circle r='70' fill='#FFE9A8' opacity='.3'/>",
+     "anim": {
+      "pulse": 0.15,
+      "period": 0.8
+     }
+    },
+    {
+     "id": "s1h",
+     "x": 270,
+     "y": 600,
+     "svg": "<g stroke='#141218' stroke-width='7' stroke-linejoin='round'><rect x='-250' y='-34' width='190' height='68' rx='18' fill='#5B9BFF'/><rect x='60' y='-34' width='190' height='68' rx='18' fill='#FFB547'/><path d='M-70 -40 Q0 -70 70 -40 L70 40 Q0 66 -70 40 Z' fill='#F4F1FF'/><path d='M-36 -46 L-36 44 M-6 -52 L-6 52 M24 -48 L24 48' stroke-width='5' fill='none'/><path d='M-70 -40 Q-20 -10 30 -30' stroke-width='5' fill='none'/></g>",
+     "scale": 1.0,
+     "anim": {
+      "bob": 14,
+      "period": 0.45
+     }
+    }
+   ]
+  },
+  {
+   "start": "One handshake, one second",
+   "bg": "day_park",
+   "camera": "push",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 0.8,
+     "opacity": 0.6,
+     "y0": 120
+    }
+   ],
+   "objects": [
+    {
+     "id": "s2o",
+     "x": 360,
+     "y": 560,
+     "svg": "<circle r='16' fill='#C8FF4D' stroke='#141218' stroke-width='4'/><circle r='30' fill='#C8FF4D' opacity='.3'/>",
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "one second",
+       "opacity": 1,
+       "dur": 0.1
+      },
+      {
+       "at": "whatever they can do",
+       "x": 175,
+       "y": 520,
+       "arc": 90,
+       "dur": 0.6,
+       "ease": "inout"
+      },
+      {
+       "at": "now you can do too",
+       "opacity": 0,
+       "scale": 2.5,
+       "dur": 0.3,
+       "sfx": "chime"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 170,
+     "y": 815,
+     "scale": 1.2,
+     "pose": "hold",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "now you can do too",
+       "pose": "cheer",
+       "face": "happy",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "s2x",
+     "char": "extra",
+     "shirt": "#FFB547",
+     "x": 370,
+     "y": 815,
+     "scale": 1.2,
+     "flip": true,
+     "pose": "hold",
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "start": "And the most powerful",
+   "bg": "dusk",
+   "camera": "pan_right",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "embers",
+     "n": 14,
+     "color": "#FFE9A8"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s3h0",
+     "x": 80,
+     "y": 640,
+     "svg": "<g stroke='#141218' stroke-width='5' stroke-linejoin='round'><rect x='-22' y='30' width='44' height='70' rx='10' fill='#FFB547'/><path d='M-30 30 L-30 -20 Q-30 -34 -18 -34 L-18 -60 Q-18 -72 -8 -72 Q2 -72 2 -60 L2 -66 Q2 -78 12 -78 Q22 -78 22 -66 L22 -56 Q22 -66 32 -64 Q40 -62 40 -50 L40 20 Q40 34 28 34 L-22 34 Z' fill='#F4F1FF'/></g>",
+     "scale": 0.9,
+     "anim": {
+      "bob": 10,
+      "period": 0.8
+     }
+    },
+    {
+     "id": "s3h1",
+     "x": 175,
+     "y": 640,
+     "svg": "<g stroke='#141218' stroke-width='5' stroke-linejoin='round'><rect x='-22' y='30' width='44' height='70' rx='10' fill='#B388FF'/><path d='M-30 30 L-30 -20 Q-30 -34 -18 -34 L-18 -60 Q-18 -72 -8 -72 Q2 -72 2 -60 L2 -66 Q2 -78 12 -78 Q22 -78 22 -66 L22 -56 Q22 -66 32 -64 Q40 -62 40 -50 L40 20 Q40 34 28 34 L-22 34 Z' fill='#F4F1FF'/></g>",
+     "scale": 0.9,
+     "anim": {
+      "bob": 10,
+      "period": 0.92
+     }
+    },
+    {
+     "id": "s3h2",
+     "x": 270,
+     "y": 640,
+     "svg": "<g stroke='#141218' stroke-width='5' stroke-linejoin='round'><rect x='-22' y='30' width='44' height='70' rx='10' fill='#9BF6FF'/><path d='M-30 30 L-30 -20 Q-30 -34 -18 -34 L-18 -60 Q-18 -72 -8 -72 Q2 -72 2 -60 L2 -66 Q2 -78 12 -78 Q22 -78 22 -66 L22 -56 Q22 -66 32 -64 Q40 -62 40 -50 L40 20 Q40 34 28 34 L-22 34 Z' fill='#F4F1FF'/></g>",
+     "scale": 0.9,
+     "anim": {
+      "bob": 10,
+      "period": 1.04
+     }
+    },
+    {
+     "id": "s3h3",
+     "x": 365,
+     "y": 640,
+     "svg": "<g stroke='#141218' stroke-width='5' stroke-linejoin='round'><rect x='-22' y='30' width='44' height='70' rx='10' fill='#3FAE6A'/><path d='M-30 30 L-30 -20 Q-30 -34 -18 -34 L-18 -60 Q-18 -72 -8 -72 Q2 -72 2 -60 L2 -66 Q2 -78 12 -78 Q22 -78 22 -66 L22 -56 Q22 -66 32 -64 Q40 -62 40 -50 L40 20 Q40 34 28 34 L-22 34 Z' fill='#F4F1FF'/></g>",
+     "scale": 0.9,
+     "anim": {
+      "bob": 10,
+      "period": 1.1600000000000001
+     }
+    },
+    {
+     "id": "s3q",
+     "x": 460,
+     "y": 600,
+     "svg": "<text x='0' y='0' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='90' fill='#FFD27A' stroke='#141218' stroke-width='4'>?</text>",
+     "scale": 1.2,
+     "anim": {
+      "pulse": 0.15,
+      "period": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "start": "You start with your piano",
+   "bg": "warm_interior",
+   "camera": "pan_left",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 12,
+     "color": "#FFE9A8"
+    }
+   ],
+   "props": "<g transform='translate(400 660)'><g stroke='#141218' stroke-width='6' stroke-linejoin='round'><rect x='-150' y='-120' width='300' height='150' rx='10' fill='#3A2E44'/><rect x='-140' y='0' width='280' height='40' fill='#F4F1FF'/><path d='M-112 0 L-112 40' stroke-width='3'/><path d='M-84 0 L-84 40' stroke-width='3'/><path d='M-56 0 L-56 40' stroke-width='3'/><path d='M-28 0 L-28 40' stroke-width='3'/><path d='M0 0 L0 40' stroke-width='3'/><path d='M28 0 L28 40' stroke-width='3'/><path d='M56 0 L56 40' stroke-width='3'/><path d='M84 0 L84 40' stroke-width='3'/><path d='M112 0 L112 40' stroke-width='3'/><rect x='-122' y='0' width='14' height='24' fill='#141218' stroke-width='2'/><rect x='-94' y='0' width='14' height='24' fill='#141218' stroke-width='2'/><rect x='-38' y='0' width='14' height='24' fill='#141218' stroke-width='2'/><rect x='-10' y='0' width='14' height='24' fill='#141218' stroke-width='2'/><rect x='18' y='0' width='14' height='24' fill='#141218' stroke-width='2'/><rect x='74' y='0' width='14' height='24' fill='#141218' stroke-width='2'/><rect x='102' y='0' width='14' height='24' fill='#141218' stroke-width='2'/><rect x='-140' y='40' width='16' height='110' fill='#3A2E44'/><rect x='124' y='40' width='16' height='110' fill='#3A2E44'/></g></g>",
+   "actors": [
+    {
+     "id": "s4t",
+     "char": "mom",
+     "x": 300,
+     "y": 812,
+     "scale": 1.15,
+     "flip": true,
+     "pose": "hold",
+     "face": "happy"
+    },
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 130,
+     "y": 812,
+     "scale": 1.15,
+     "pose": "walk_a",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "You start with",
+       "x": 190,
+       "dur": 0.8,
+       "cycle": "walk"
+      },
+      {
+       "at": "piano teacher",
+       "cycle": null,
+       "pose": "hold",
+       "dur": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "One shake, you sit down",
+   "bg": "warm_interior",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 1.8,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 300,
+     "y": 560,
+     "spin": 10,
+     "opacity": 0.15,
+     "color": "#FFD27A"
+    }
+   ],
+   "props": "<g transform='translate(330 660)'><g stroke='#141218' stroke-width='6' stroke-linejoin='round'><rect x='-150' y='-120' width='300' height='150' rx='10' fill='#3A2E44'/><rect x='-140' y='0' width='280' height='40' fill='#F4F1FF'/><path d='M-112 0 L-112 40' stroke-width='3'/><path d='M-84 0 L-84 40' stroke-width='3'/><path d='M-56 0 L-56 40' stroke-width='3'/><path d='M-28 0 L-28 40' stroke-width='3'/><path d='M0 0 L0 40' stroke-width='3'/><path d='M28 0 L28 40' stroke-width='3'/><path d='M56 0 L56 40' stroke-width='3'/><path d='M84 0 L84 40' stroke-width='3'/><path d='M112 0 L112 40' stroke-width='3'/><rect x='-122' y='0' width='14' height='24' fill='#141218' stroke-width='2'/><rect x='-94' y='0' width='14' height='24' fill='#141218' stroke-width='2'/><rect x='-38' y='0' width='14' height='24' fill='#141218' stroke-width='2'/><rect x='-10' y='0' width='14' height='24' fill='#141218' stroke-width='2'/><rect x='18' y='0' width='14' height='24' fill='#141218' stroke-width='2'/><rect x='74' y='0' width='14' height='24' fill='#141218' stroke-width='2'/><rect x='102' y='0' width='14' height='24' fill='#141218' stroke-width='2'/><rect x='-140' y='40' width='16' height='110' fill='#3A2E44'/><rect x='124' y='40' width='16' height='110' fill='#3A2E44'/></g></g>",
+   "objects": [
+    {
+     "id": "s5n0",
+     "x": 300,
+     "y": 600,
+     "svg": "<g stroke='#141218' stroke-width='4'><ellipse cx='-8' cy='14' rx='13' ry='10' fill='#FFD27A'/><path d='M4 12 L4 -30 L22 -22' fill='none' stroke-width='5'/></g>",
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": "your fingers fly+0.00",
+       "opacity": 1,
+       "x": 200,
+       "y": 380,
+       "dur": 1.2,
+       "ease": "out"
+      },
+      {
+       "at": "your fingers fly+1.30",
+       "opacity": 0,
+       "dur": 0.4
+      }
+     ],
+     "anim": {
+      "sway": 14,
+      "period": 0.5
+     }
+    },
+    {
+     "id": "s5n1",
+     "x": 340,
+     "y": 600,
+     "svg": "<g stroke='#141218' stroke-width='4'><ellipse cx='-8' cy='14' rx='13' ry='10' fill='#FFD27A'/><path d='M4 12 L4 -30 L22 -22' fill='none' stroke-width='5'/></g>",
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": "your fingers fly+0.35",
+       "opacity": 1,
+       "x": 270,
+       "y": 360,
+       "dur": 1.2,
+       "ease": "out"
+      },
+      {
+       "at": "your fingers fly+1.65",
+       "opacity": 0,
+       "dur": 0.4
+      }
+     ],
+     "anim": {
+      "sway": 14,
+      "period": 0.5
+     }
+    },
+    {
+     "id": "s5n2",
+     "x": 380,
+     "y": 600,
+     "svg": "<g stroke='#141218' stroke-width='4'><ellipse cx='-8' cy='14' rx='13' ry='10' fill='#FFD27A'/><path d='M4 12 L4 -30 L22 -22' fill='none' stroke-width='5'/></g>",
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": "your fingers fly+0.70",
+       "opacity": 1,
+       "x": 340,
+       "y": 380,
+       "dur": 1.2,
+       "ease": "out"
+      },
+      {
+       "at": "your fingers fly+2.00",
+       "opacity": 0,
+       "dur": 0.4
+      }
+     ],
+     "anim": {
+      "sway": 14,
+      "period": 0.5
+     }
+    },
+    {
+     "id": "s5n3",
+     "x": 300,
+     "y": 600,
+     "svg": "<g stroke='#141218' stroke-width='4'><ellipse cx='-8' cy='14' rx='13' ry='10' fill='#FFD27A'/><path d='M4 12 L4 -30 L22 -22' fill='none' stroke-width='5'/></g>",
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": "your fingers fly+1.05",
+       "opacity": 1,
+       "x": 410,
+       "y": 360,
+       "dur": 1.2,
+       "ease": "out"
+      },
+      {
+       "at": "your fingers fly+2.35",
+       "opacity": 0,
+       "dur": 0.4
+      }
+     ],
+     "anim": {
+      "sway": 14,
+      "period": 0.5
+     }
+    },
+    {
+     "id": "s5n4",
+     "x": 340,
+     "y": 600,
+     "svg": "<g stroke='#141218' stroke-width='4'><ellipse cx='-8' cy='14' rx='13' ry='10' fill='#FFD27A'/><path d='M4 12 L4 -30 L22 -22' fill='none' stroke-width='5'/></g>",
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": "your fingers fly+1.40",
+       "opacity": 1,
+       "x": 480,
+       "y": 380,
+       "dur": 1.2,
+       "ease": "out"
+      },
+      {
+       "at": "your fingers fly+2.70",
+       "opacity": 0,
+       "dur": 0.4
+      }
+     ],
+     "anim": {
+      "sway": 14,
+      "period": 0.5
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 250,
+     "y": 812,
+     "scale": 1.15,
+     "pose": "sit",
+     "face": "focused",
+     "keys": [
+      {
+       "at": "your fingers fly",
+       "face": "happy",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Because a skill isn't",
+   "bg": "void",
+   "camera": "reveal",
+   "cx": 270,
+   "cy": 560,
+   "zoom": 2.0,
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 560,
+     "r": 120,
+     "period": 1.2,
+     "color": "#FF9EC4"
+    },
+    {
+     "type": "dust",
+     "n": 12
+    }
+   ],
+   "objects": [
+    {
+     "id": "s6b",
+     "x": 270,
+     "y": 560,
+     "svg": "<g stroke='#141218' stroke-width='7' stroke-linejoin='round'><path d='M-150 20 Q-170 -70 -100 -110 Q-60 -160 0 -130 Q60 -165 110 -110 Q175 -70 150 20 Q150 90 70 100 Q0 125 -70 100 Q-150 90 -150 20 Z' fill='#FF9EC4'/><path d='M0 -130 L0 110' stroke-width='5' fill='none'/><path d='M-110 -60 Q-70 -40 -90 0 M-60 40 Q-20 20 -40 -30 M60 -70 Q100 -40 70 0 M110 40 Q70 30 90 70' stroke-width='5' fill='none'/></g>",
+     "scale": 1.3,
+     "anim": {
+      "pulse": 0.04,
+      "period": 1.0
+     }
+    },
+    {
+     "id": "s6p",
+     "x": 270,
+     "y": 560,
+     "svg": "<path d='M0 0 Q17 67 42 56' stroke='#C8FF4D' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='42' cy='56' r='8' fill='#C8FF4D'/><path d='M0 0 Q-43 -31 -107 -26' stroke='#C8FF4D' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='-107' cy='-26' r='8' fill='#C8FF4D'/><path d='M0 0 Q50 -46 124 -39' stroke='#C8FF4D' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='124' cy='-39' r='8' fill='#C8FF4D'/><path d='M0 0 Q-17 84 -43 70' stroke='#C8FF4D' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='-43' cy='70' r='8' fill='#C8FF4D'/><path d='M0 0 Q-18 -104 -45 -87' stroke='#C8FF4D' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='-45' cy='-87' r='8' fill='#C8FF4D'/><path d='M0 0 Q37 40 94 33' stroke='#C8FF4D' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='94' cy='33' r='8' fill='#C8FF4D'/><path d='M0 0 Q-49 30 -123 25' stroke='#C8FF4D' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='-123' cy='25' r='8' fill='#C8FF4D'/>",
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": "as pathways",
+       "opacity": 1,
+       "dur": 0.4
+      }
+     ],
+     "anim": {
+      "flicker": 0.3,
+      "period": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "start": "Every time you practice",
+   "bg": "lab",
+   "camera": "pan_right",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 10,
+     "color": "#9BF6FF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s7w",
+     "x": 270,
+     "y": 600,
+     "svg": "<path d='M-230 0 L230 0' stroke='#F4F1FF' stroke-width='10' stroke-linecap='round'/>"
+    },
+    {
+     "id": "s7c",
+     "x": 270,
+     "y": 600,
+     "svg": "<rect x='-220' y='-22' width='44' height='44' rx='20' fill='#FFE9A8' stroke='#141218' stroke-width='5'/><rect x='-164' y='-22' width='44' height='44' rx='20' fill='#FFE9A8' stroke='#141218' stroke-width='5'/><rect x='-108' y='-22' width='44' height='44' rx='20' fill='#FFE9A8' stroke='#141218' stroke-width='5'/><rect x='-52' y='-22' width='44' height='44' rx='20' fill='#FFE9A8' stroke='#141218' stroke-width='5'/><rect x='4' y='-22' width='44' height='44' rx='20' fill='#FFE9A8' stroke='#141218' stroke-width='5'/><rect x='60' y='-22' width='44' height='44' rx='20' fill='#FFE9A8' stroke='#141218' stroke-width='5'/><rect x='116' y='-22' width='44' height='44' rx='20' fill='#FFE9A8' stroke='#141218' stroke-width='5'/><rect x='172' y='-22' width='44' height='44' rx='20' fill='#FFE9A8' stroke='#141218' stroke-width='5'/>",
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "get a coating",
+       "opacity": 1,
+       "dur": 0.5,
+       "ease": "back",
+       "sfx": "pop"
+      }
+     ]
+    },
+    {
+     "id": "s7s",
+     "x": 40,
+     "y": 600,
+     "svg": "<circle r='12' fill='#C8FF4D'/><circle r='26' fill='#C8FF4D' opacity='.35'/>",
+     "front": true,
+     "anim": {
+      "drift": [
+       220,
+       0
+      ],
+      "flicker": 0.2,
+      "period": 0.2
+     },
+     "keys": [
+      {
+       "at": "fire faster",
+       "stop_anim": true,
+       "x": 500,
+       "dur": 0.4,
+       "ease": "in",
+       "sfx": "swish"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Top musicians spend",
+   "bg": "space",
+   "camera": "zoom_in",
+   "zoom": 1.25,
+   "cx": 270,
+   "cy": 560,
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 50
+    }
+   ],
+   "objects": [
+    {
+     "id": "s8v",
+     "x": 140,
+     "y": 640,
+     "svg": "<g stroke='#141218' stroke-width='5' stroke-linejoin='round'><path d='M0 -70 Q30 -70 30 -40 Q22 -20 32 0 Q44 40 0 70 Q-44 40 -32 0 Q-22 -20 -30 -40 Q-30 -70 0 -70 Z' fill='#C0703D'/><rect x='-6' y='-150' width='12' height='90' fill='#6B4A3A'/></g>",
+     "rot": -20,
+     "anim": {
+      "sway": 6,
+      "period": 1.2
+     }
+    },
+    {
+     "id": "s8c",
+     "x": 330,
+     "y": 560,
+     "svg": "<circle r='80' fill='#F4F1FF' stroke='#141218' stroke-width='7'/><path d='M68 0 L56 0' stroke='#141218' stroke-width='4'/><path d='M59 34 L48 28' stroke='#141218' stroke-width='4'/><path d='M34 59 L28 48' stroke='#141218' stroke-width='4'/><path d='M0 68 L0 56' stroke='#141218' stroke-width='4'/><path d='M-34 59 L-28 48' stroke='#141218' stroke-width='4'/><path d='M-59 34 L-48 28' stroke='#141218' stroke-width='4'/><path d='M-68 0 L-56 0' stroke='#141218' stroke-width='4'/><path d='M-59 -34 L-48 -28' stroke='#141218' stroke-width='4'/><path d='M-34 -59 L-28 -48' stroke='#141218' stroke-width='4'/><path d='M-0 -68 L-0 -56' stroke='#141218' stroke-width='4'/><path d='M34 -59 L28 -48' stroke='#141218' stroke-width='4'/><path d='M59 -34 L48 -28' stroke='#141218' stroke-width='4'/>",
+     "scale": 1.3
+    },
+    {
+     "id": "s8h",
+     "x": 330,
+     "y": 560,
+     "svg": "<path d='M0 6 L0 -60' stroke='#FF6B6B' stroke-width='7' stroke-linecap='round'/><circle r='8' fill='#141218'/>",
+     "scale": 1.3,
+     "anim": {
+      "spin": 900
+     },
+     "keys": [
+      {
+       "at": "You just skipped",
+       "stop_anim": true,
+       "opacity": 0,
+       "dur": 0.1
+      }
+     ]
+    },
+    {
+     "id": "s8x",
+     "x": 330,
+     "y": 560,
+     "svg": "<path d='M-90 -90 L90 90 M90 -90 L-90 90' stroke='#FF6B6B' stroke-width='18' stroke-linecap='round'/>",
+     "opacity": 0,
+     "scale": 0.4,
+     "front": true,
+     "keys": [
+      {
+       "at": "You just skipped",
+       "opacity": 1,
+       "scale": 1,
+       "dur": 0.2,
+       "ease": "back",
+       "sfx": "thud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "So you get greedy",
+   "bg": "stadium",
+   "camera": "push",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "confetti",
+     "n": 10
+    }
+   ],
+   "props": "<g transform='translate(450 520)'><g stroke='#141218' stroke-width='6'><rect x='-8' y='0' width='16' height='330' fill='#8A8F99'/><rect x='-70' y='-90' width='110' height='80' rx='6' fill='#F4F1FF'/><path d='M-90 -20 L-30 -20' stroke='#FF6B6B' stroke-width='8'/><path d='M-88 -16 L-80 20 L-40 20 L-32 -16' fill='none' stroke='#F4F1FF' stroke-width='4'/></g></g>",
+   "objects": [
+    {
+     "id": "s9b",
+     "x": 0,
+     "y": 0,
+     "svg": "<circle r='18' fill='#FF8A3D' stroke='#141218' stroke-width='4'/><path d='M-18 0 L18 0 M0 -18 L0 18' stroke='#141218' stroke-width='3'/>",
+     "front": true,
+     "keys": [
+      {
+       "at": 0,
+       "attach": "hero.hand",
+       "dx": 0,
+       "dy": -10
+      },
+      {
+       "at": "every shot",
+       "attach": null,
+       "x": 395,
+       "y": 500,
+       "arc": 160,
+       "dur": 0.8,
+       "ease": "linear"
+      },
+      {
+       "at": "swishes",
+       "y": 600,
+       "dur": 0.3,
+       "ease": "in",
+       "sfx": "ding"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "s9c",
+     "char": "extra",
+     "shirt": "#3FAE6A",
+     "x": 80,
+     "y": 812,
+     "scale": 1.0,
+     "pose": "cheer",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "swishes",
+       "pose": "cheer",
+       "face": "shocked",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 210,
+     "y": 812,
+     "scale": 1.15,
+     "pose": "hold",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "every shot",
+       "pose": "throw",
+       "face": "happy",
+       "dur": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Then you try to dunk",
+   "bg": "city_day",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 1.5,
+   "focus_y": 650,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 10
+    }
+   ],
+   "props": "<g transform='translate(430 520)'><g stroke='#141218' stroke-width='6'><rect x='-8' y='0' width='16' height='330' fill='#8A8F99'/><rect x='-70' y='-90' width='110' height='80' rx='6' fill='#F4F1FF'/><path d='M-90 -20 L-30 -20' stroke='#FF6B6B' stroke-width='8'/><path d='M-88 -16 L-80 20 L-40 20 L-32 -16' fill='none' stroke='#F4F1FF' stroke-width='4'/></g></g>",
+   "objects": [
+    {
+     "id": "s10b",
+     "x": 0,
+     "y": 0,
+     "svg": "<circle r='18' fill='#FF8A3D' stroke='#141218' stroke-width='4'/><path d='M-18 0 L18 0 M0 -18 L0 18' stroke='#141218' stroke-width='3'/>",
+     "front": true,
+     "keys": [
+      {
+       "at": 0,
+       "attach": "hero.hand",
+       "dx": 0,
+       "dy": -16
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 300,
+     "y": 815,
+     "scale": 1.2,
+     "pose": "crouch",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "and you barely",
+       "pose": "jump",
+       "lift": 14,
+       "face": "determined",
+       "dur": 0.2
+      },
+      {
+       "at": "leave the ground",
+       "lift": 0,
+       "pose": "slump",
+       "face": "worried",
+       "dur": 0.3
+      },
+      {
+       "at": "not the legs",
+       "pose": "facepalm",
+       "face": "sad",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Still, word spreads",
+   "bg": "night_city",
+   "camera": "pull",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    "stars",
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 700,
+     "r": 100,
+     "period": 0.9,
+     "color": "#C8FF4D"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s11b0",
+     "x": 110,
+     "y": 470,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-110' y='-50' width='220' height='100' rx='26' fill='#F4F1FF'/><path d='M-40 46 L-60 84 L-10 46 Z' fill='#F4F1FF'/></g><text x='0' y='15' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='40' fill='#141218'>DID YOU</text>",
+     "scale": 0.6,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "word spreads+0.00",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 6,
+      "period": 0.8
+     }
+    },
+    {
+     "id": "s11b1",
+     "x": 270,
+     "y": 510,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-110' y='-50' width='220' height='100' rx='26' fill='#F4F1FF'/><path d='M-40 46 L-60 84 L-10 46 Z' fill='#F4F1FF'/></g><text x='0' y='15' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='40' fill='#141218'>HEAR?!</text>",
+     "scale": 0.6,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "word spreads+0.25",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 6,
+      "period": 0.9
+     }
+    },
+    {
+     "id": "s11b2",
+     "x": 430,
+     "y": 470,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-110' y='-50' width='220' height='100' rx='26' fill='#F4F1FF'/><path d='M-40 46 L-60 84 L-10 46 Z' fill='#F4F1FF'/></g><text x='0' y='15' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='40' fill='#141218'>WOW</text>",
+     "scale": 0.6,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "word spreads+0.50",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 6,
+      "period": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "start": "A pilot shakes",
+   "bg": "sky",
+   "camera": "drift",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 2.2,
+     "opacity": 0.8,
+     "y0": 200
+    },
+    {
+     "type": "speedlines",
+     "dir": "left",
+     "speed": 1.4,
+     "n": 14
+    }
+   ],
+   "objects": [
+    {
+     "id": "s12j",
+     "x": 540,
+     "y": 380,
+     "svg": "<g stroke='#141218' stroke-width='6' stroke-linejoin='round'><path d='M-150 0 Q-150 -26 -110 -26 L120 -22 Q170 -14 170 0 Q170 14 120 22 L-110 26 Q-150 26 -150 0 Z' fill='#F4F1FF'/><path d='M-20 -20 L40 -110 L70 -110 L40 -20 Z' fill='#7FB3FF'/><path d='M-20 20 L40 110 L70 110 L40 20 Z' fill='#7FB3FF'/><path d='M-140 -10 L-170 -80 L-140 -80 L-100 -20 Z' fill='#FF6B6B'/><path d='M120 -16 Q150 -12 158 -2 L118 -2 Z' fill='#5B9BFF'/></g>",
+     "scale": 0.9,
+     "rot": 12,
+     "anim": {
+      "sway": 6,
+      "period": 0.7
+     },
+     "keys": [
+      {
+       "at": "an hour later",
+       "x": 270,
+       "y": 560,
+       "rot": 4,
+       "dur": 2.0,
+       "ease": "out"
+      },
+      {
+       "at": "in a crosswind",
+       "rot": -6,
+       "y": 620,
+       "dur": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "A chess champion",
+   "bg": "cool_interior",
+   "camera": "zoom_in",
+   "zoom": 1.3,
+   "cx": 270,
+   "cy": 580,
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 580,
+     "r": 90,
+     "period": 1.1,
+     "color": "#9BF6FF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s13b",
+     "x": 270,
+     "y": 580,
+     "svg": "<g stroke='#141218' stroke-width='6'><rect x='-160' y='-160' width='320' height='320' fill='#F4F1FF'/></g><rect x='-120' y='-160' width='40' height='40' fill='#6B4A3A'/><rect x='-40' y='-160' width='40' height='40' fill='#6B4A3A'/><rect x='40' y='-160' width='40' height='40' fill='#6B4A3A'/><rect x='120' y='-160' width='40' height='40' fill='#6B4A3A'/><rect x='-160' y='-120' width='40' height='40' fill='#6B4A3A'/><rect x='-80' y='-120' width='40' height='40' fill='#6B4A3A'/><rect x='0' y='-120' width='40' height='40' fill='#6B4A3A'/><rect x='80' y='-120' width='40' height='40' fill='#6B4A3A'/><rect x='-120' y='-80' width='40' height='40' fill='#6B4A3A'/><rect x='-40' y='-80' width='40' height='40' fill='#6B4A3A'/><rect x='40' y='-80' width='40' height='40' fill='#6B4A3A'/><rect x='120' y='-80' width='40' height='40' fill='#6B4A3A'/><rect x='-160' y='-40' width='40' height='40' fill='#6B4A3A'/><rect x='-80' y='-40' width='40' height='40' fill='#6B4A3A'/><rect x='0' y='-40' width='40' height='40' fill='#6B4A3A'/><rect x='80' y='-40' width='40' height='40' fill='#6B4A3A'/><rect x='-120' y='0' width='40' height='40' fill='#6B4A3A'/><rect x='-40' y='0' width='40' height='40' fill='#6B4A3A'/><rect x='40' y='0' width='40' height='40' fill='#6B4A3A'/><rect x='120' y='0' width='40' height='40' fill='#6B4A3A'/><rect x='-160' y='40' width='40' height='40' fill='#6B4A3A'/><rect x='-80' y='40' width='40' height='40' fill='#6B4A3A'/><rect x='0' y='40' width='40' height='40' fill='#6B4A3A'/><rect x='80' y='40' width='40' height='40' fill='#6B4A3A'/><rect x='-120' y='80' width='40' height='40' fill='#6B4A3A'/><rect x='-40' y='80' width='40' height='40' fill='#6B4A3A'/><rect x='40' y='80' width='40' height='40' fill='#6B4A3A'/><rect x='120' y='80' width='40' height='40' fill='#6B4A3A'/><rect x='-160' y='120' width='40' height='40' fill='#6B4A3A'/><rect x='-80' y='120' width='40' height='40' fill='#6B4A3A'/><rect x='0' y='120' width='40' height='40' fill='#6B4A3A'/><rect x='80' y='120' width='40' height='40' fill='#6B4A3A'/>",
+     "scale": 0.95
+    },
+    {
+     "id": "s13p0",
+     "x": 170,
+     "y": 680,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='13' fill='#3A2E44'/><rect x='-14' y='10' width='28' height='8' fill='#3A2E44'/></g>",
+     "anim": {
+      "bob": 3,
+      "period": 0.6
+     }
+    },
+    {
+     "id": "s13p1",
+     "x": 250,
+     "y": 600,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='13' fill='#FFD27A'/><rect x='-14' y='10' width='28' height='8' fill='#FFD27A'/></g>",
+     "anim": {
+      "bob": 3,
+      "period": 0.7
+     }
+    },
+    {
+     "id": "s13p2",
+     "x": 330,
+     "y": 640,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='13' fill='#3A2E44'/><rect x='-14' y='10' width='28' height='8' fill='#3A2E44'/></g>",
+     "anim": {
+      "bob": 3,
+      "period": 0.8
+     }
+    },
+    {
+     "id": "s13p3",
+     "x": 370,
+     "y": 520,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='13' fill='#FFD27A'/><rect x='-14' y='10' width='28' height='8' fill='#FFD27A'/></g>",
+     "anim": {
+      "bob": 3,
+      "period": 0.9
+     }
+    },
+    {
+     "id": "s13p4",
+     "x": 210,
+     "y": 480,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='13' fill='#3A2E44'/><rect x='-14' y='10' width='28' height='8' fill='#3A2E44'/></g>",
+     "anim": {
+      "bob": 3,
+      "period": 1.0
+     }
+    },
+    {
+     "id": "s13p5",
+     "x": 290,
+     "y": 440,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='13' fill='#FFD27A'/><rect x='-14' y='10' width='28' height='8' fill='#FFD27A'/></g>",
+     "anim": {
+      "bob": 3,
+      "period": 1.1
+     }
+    },
+    {
+     "id": "s13p6",
+     "x": 410,
+     "y": 600,
+     "svg": "<g stroke='#141218' stroke-width='4'><circle r='13' fill='#3A2E44'/><rect x='-14' y='10' width='28' height='8' fill='#3A2E44'/></g>",
+     "anim": {
+      "bob": 3,
+      "period": 1.2000000000000002
+     }
+    },
+    {
+     "id": "s13l",
+     "x": 270,
+     "y": 580,
+     "svg": "<path d='M-100 100 L-20 20 L60 60 L100 -60 L-60 -100' stroke='#C8FF4D' stroke-width='6' fill='none' stroke-dasharray='14 8'/><path d='M-140 -20 L20 -140 L140 20' stroke='#9BF6FF' stroke-width='6' fill='none' stroke-dasharray='14 8'/>",
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": "in patterns",
+       "opacity": 1,
+       "dur": 0.4
+      }
+     ],
+     "anim": {
+      "flicker": 0.3,
+      "period": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "start": "An astronaut",
+   "bg": "earth_orbit",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    "stars"
+   ],
+   "objects": [
+    {
+     "id": "s14s",
+     "x": 270,
+     "y": 330,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-60' y='-24' width='120' height='48' rx='10' fill='#C9C4D9'/><rect x='-200' y='-60' width='120' height='120' fill='#3A6FD8'/><rect x='80' y='-60' width='120' height='120' fill='#3A6FD8'/><path d='M-80 0 L-60 0 M60 0 L80 0' stroke-width='8'/></g>",
+     "scale": 0.9,
+     "anim": {
+      "sway": 2,
+      "period": 3.0
+     }
+    },
+    {
+     "id": "s14z",
+     "x": 330,
+     "y": 520,
+     "svg": "<text font-family='Chakra Petch' font-weight='700' font-size='44' fill='#9BF6FF'>Z z</text>",
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": "how to sleep",
+       "opacity": 1,
+       "dur": 0.3
+      }
+     ],
+     "anim": {
+      "bob": 10,
+      "period": 1.2
+     }
+    },
+    {
+     "id": "s14b",
+     "x": 250,
+     "y": 560,
+     "svg": "<g stroke='#141218' stroke-width='6' stroke-linejoin='round'><rect x='-38' y='-120' width='76' height='130' rx='30' fill='#FF6B6B'/><path d='M-38 -96 L38 -96' stroke-width='4'/></g>",
+     "front": true,
+     "keys": [
+      {
+       "at": "floating in a",
+       "y": 568,
+       "dur": 1.0
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 250,
+     "y": 540,
+     "scale": 0.75,
+     "pose": "idle",
+     "face": "happy",
+     "shadow": false,
+     "keys": [
+      {
+       "at": "how to sleep",
+       "face": "bored",
+       "dur": 0.3
+      },
+      {
+       "at": "floating in a",
+       "y": 548,
+       "dur": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Soon countries",
+   "bg": "city_day",
+   "camera": "pan_right",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "confetti",
+     "n": 12
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 420,
+     "y": 815,
+     "scale": 0.9,
+     "pose": "wave",
+     "face": "smug",
+     "flip": true
+    },
+    {
+     "id": "s15e0",
+     "char": "extra",
+     "shirt": "#FF6B6B",
+     "x": -30,
+     "y": 815,
+     "scale": 0.85,
+     "pose": "walk_a",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "Soon countries",
+       "x": 380,
+       "dur": 3.6,
+       "cycle": "walk",
+       "ease": "linear"
+      },
+      {
+       "at": "just to meet you",
+       "cycle": null,
+       "pose": "wave",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "s15e1",
+     "char": "extra",
+     "shirt": "#3FAE6A",
+     "x": -100,
+     "y": 815,
+     "scale": 0.85,
+     "pose": "walk_a",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "Soon countries",
+       "x": 310,
+       "dur": 3.6,
+       "cycle": "walk",
+       "ease": "linear"
+      },
+      {
+       "at": "just to meet you",
+       "cycle": null,
+       "pose": "wave",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "s15e2",
+     "char": "extra",
+     "shirt": "#5B9BFF",
+     "x": -170,
+     "y": 815,
+     "scale": 0.85,
+     "pose": "walk_a",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "Soon countries",
+       "x": 240,
+       "dur": 3.6,
+       "cycle": "walk",
+       "ease": "linear"
+      },
+      {
+       "at": "just to meet you",
+       "cycle": null,
+       "pose": "wave",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "s15e3",
+     "char": "extra",
+     "shirt": "#FFD27A",
+     "x": -240,
+     "y": 815,
+     "scale": 0.85,
+     "pose": "walk_a",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "Soon countries",
+       "x": 170,
+       "dur": 3.6,
+       "cycle": "walk",
+       "ease": "linear"
+      },
+      {
+       "at": "just to meet you",
+       "cycle": null,
+       "pose": "wave",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "s15e4",
+     "char": "extra",
+     "shirt": "#B388FF",
+     "x": -310,
+     "y": 815,
+     "scale": 0.85,
+     "pose": "walk_a",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "Soon countries",
+       "x": 100,
+       "dur": 3.6,
+       "cycle": "walk",
+       "ease": "linear"
+      },
+      {
+       "at": "just to meet you",
+       "cycle": null,
+       "pose": "wave",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "id": "s15f0",
+     "x": 0,
+     "y": 0,
+     "svg": "<rect x='-3' y='-70' width='6' height='70' fill='#6B4A3A' stroke='#141218' stroke-width='3'/><g stroke='#141218' stroke-width='4'><rect x='3' y='-70' width='54' height='36' fill='#FF6B6B'/></g><rect x='5' y='-58' width='50' height='12' fill='#F4F1FF'/>",
+     "front": true,
+     "keys": [
+      {
+       "at": 0,
+       "attach": "s15e0.hand",
+       "dx": 0,
+       "dy": 0
+      }
+     ]
+    },
+    {
+     "id": "s15f1",
+     "x": 0,
+     "y": 0,
+     "svg": "<rect x='-3' y='-70' width='6' height='70' fill='#6B4A3A' stroke='#141218' stroke-width='3'/><g stroke='#141218' stroke-width='4'><rect x='3' y='-70' width='54' height='36' fill='#3FAE6A'/></g><rect x='5' y='-58' width='50' height='12' fill='#FFD27A'/>",
+     "front": true,
+     "keys": [
+      {
+       "at": 0,
+       "attach": "s15e1.hand",
+       "dx": 0,
+       "dy": 0
+      }
+     ]
+    },
+    {
+     "id": "s15f2",
+     "x": 0,
+     "y": 0,
+     "svg": "<rect x='-3' y='-70' width='6' height='70' fill='#6B4A3A' stroke='#141218' stroke-width='3'/><g stroke='#141218' stroke-width='4'><rect x='3' y='-70' width='54' height='36' fill='#5B9BFF'/></g><rect x='5' y='-58' width='50' height='12' fill='#F4F1FF'/>",
+     "front": true,
+     "keys": [
+      {
+       "at": 0,
+       "attach": "s15e2.hand",
+       "dx": 0,
+       "dy": 0
+      }
+     ]
+    },
+    {
+     "id": "s15f3",
+     "x": 0,
+     "y": 0,
+     "svg": "<rect x='-3' y='-70' width='6' height='70' fill='#6B4A3A' stroke='#141218' stroke-width='3'/><g stroke='#141218' stroke-width='4'><rect x='3' y='-70' width='54' height='36' fill='#FFD27A'/></g><rect x='5' y='-58' width='50' height='12' fill='#FF6B6B'/>",
+     "front": true,
+     "keys": [
+      {
+       "at": 0,
+       "attach": "s15e3.hand",
+       "dx": 0,
+       "dy": 0
+      }
+     ]
+    },
+    {
+     "id": "s15f4",
+     "x": 0,
+     "y": 0,
+     "svg": "<rect x='-3' y='-70' width='6' height='70' fill='#6B4A3A' stroke='#141218' stroke-width='3'/><g stroke='#141218' stroke-width='4'><rect x='3' y='-70' width='54' height='36' fill='#B388FF'/></g><rect x='5' y='-58' width='50' height='12' fill='#C8FF4D'/>",
+     "front": true,
+     "keys": [
+      {
+       "at": 0,
+       "attach": "s15e4.hand",
+       "dx": 0,
+       "dy": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "You become the most",
+   "bg": "future_city",
+   "camera": "reveal",
+   "focus": "hero",
+   "zoom": 2.2,
+   "transition": "flash",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 560,
+     "spin": 14,
+     "opacity": 0.2,
+     "color": "#FFD27A"
+    },
+    {
+     "type": "confetti",
+     "n": 14
+    }
+   ],
+   "props": "<g transform='translate(270 692)'><g stroke='#141218' stroke-width='6'><rect x='-90' y='0' width='180' height='120' fill='#FFD27A'/></g><text x='0' y='80' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='64' fill='#141218'>1</text></g>",
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 694,
+     "scale": 1.1,
+     "pose": "cheer",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "and somehow",
+       "pose": "slump",
+       "face": "bored",
+       "dur": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Every new skill feels",
+   "bg": "void",
+   "camera": "zoom_in",
+   "zoom": 1.2,
+   "cx": 270,
+   "cy": 580,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 12
+    }
+   ],
+   "objects": [
+    {
+     "id": "s17p",
+     "x": 270,
+     "y": 580,
+     "svg": "<g stroke='#141218' stroke-width='8'><rect x='-160' y='-280' width='320' height='560' rx='40' fill='#2A2533'/></g><rect x='-140' y='-250' width='280' height='500' rx='20' fill='#3A3448'/>"
+    },
+    {
+     "id": "s17a0",
+     "x": 175,
+     "y": 420,
+     "svg": "<rect x='-38' y='-38' width='76' height='76' rx='18' fill='#FF6B6B' stroke='#141218' stroke-width='5'/><text x='0' y='16' text-anchor='middle' font-size='44' fill='#141218'>♪</text>",
+     "opacity": 0,
+     "scale": 0.3,
+     "keys": [
+      {
+       "at": "Every new skill+0.00",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back",
+       "sfx": "pop"
+      },
+      {
+       "at": "never open",
+       "opacity": 0.35,
+       "dur": 0.4
+      }
+     ],
+     "anim": {
+      "bob": 3,
+      "period": 0.7
+     }
+    },
+    {
+     "id": "s17a1",
+     "x": 270,
+     "y": 420,
+     "svg": "<rect x='-38' y='-38' width='76' height='76' rx='18' fill='#5B9BFF' stroke='#141218' stroke-width='5'/><text x='0' y='16' text-anchor='middle' font-size='44' fill='#141218'>✈</text>",
+     "opacity": 0,
+     "scale": 0.3,
+     "keys": [
+      {
+       "at": "Every new skill+0.22",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      },
+      {
+       "at": "never open",
+       "opacity": 0.35,
+       "dur": 0.4
+      }
+     ],
+     "anim": {
+      "bob": 3,
+      "period": 0.7799999999999999
+     }
+    },
+    {
+     "id": "s17a2",
+     "x": 365,
+     "y": 420,
+     "svg": "<rect x='-38' y='-38' width='76' height='76' rx='18' fill='#C8FF4D' stroke='#141218' stroke-width='5'/><text x='0' y='16' text-anchor='middle' font-size='44' fill='#141218'>♞</text>",
+     "opacity": 0,
+     "scale": 0.3,
+     "keys": [
+      {
+       "at": "Every new skill+0.44",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      },
+      {
+       "at": "never open",
+       "opacity": 0.35,
+       "dur": 0.4
+      }
+     ],
+     "anim": {
+      "bob": 3,
+      "period": 0.86
+     }
+    },
+    {
+     "id": "s17a3",
+     "x": 175,
+     "y": 520,
+     "svg": "<rect x='-38' y='-38' width='76' height='76' rx='18' fill='#FFD27A' stroke='#141218' stroke-width='5'/><text x='0' y='16' text-anchor='middle' font-size='44' fill='#141218'>✚</text>",
+     "opacity": 0,
+     "scale": 0.3,
+     "keys": [
+      {
+       "at": "Every new skill+0.66",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      },
+      {
+       "at": "never open",
+       "opacity": 0.35,
+       "dur": 0.4
+      }
+     ],
+     "anim": {
+      "bob": 3,
+      "period": 0.94
+     }
+    },
+    {
+     "id": "s17a4",
+     "x": 270,
+     "y": 520,
+     "svg": "<rect x='-38' y='-38' width='76' height='76' rx='18' fill='#B388FF' stroke='#141218' stroke-width='5'/><text x='0' y='16' text-anchor='middle' font-size='44' fill='#141218'>★</text>",
+     "opacity": 0,
+     "scale": 0.3,
+     "keys": [
+      {
+       "at": "Every new skill+0.88",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      },
+      {
+       "at": "never open",
+       "opacity": 0.35,
+       "dur": 0.4
+      }
+     ],
+     "anim": {
+      "bob": 3,
+      "period": 1.02
+     }
+    },
+    {
+     "id": "s17a5",
+     "x": 365,
+     "y": 520,
+     "svg": "<rect x='-38' y='-38' width='76' height='76' rx='18' fill='#9BF6FF' stroke='#141218' stroke-width='5'/><text x='0' y='16' text-anchor='middle' font-size='44' fill='#141218'>⚽</text>",
+     "opacity": 0,
+     "scale": 0.3,
+     "keys": [
+      {
+       "at": "Every new skill+1.10",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      },
+      {
+       "at": "never open",
+       "opacity": 0.35,
+       "dur": 0.4
+      }
+     ],
+     "anim": {
+      "bob": 3,
+      "period": 1.1
+     }
+    },
+    {
+     "id": "s17a6",
+     "x": 175,
+     "y": 620,
+     "svg": "<rect x='-38' y='-38' width='76' height='76' rx='18' fill='#FFB547' stroke='#141218' stroke-width='5'/><text x='0' y='16' text-anchor='middle' font-size='44' fill='#141218'>☕</text>",
+     "opacity": 0,
+     "scale": 0.3,
+     "keys": [
+      {
+       "at": "Every new skill+1.32",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      },
+      {
+       "at": "never open",
+       "opacity": 0.35,
+       "dur": 0.4
+      }
+     ],
+     "anim": {
+      "bob": 3,
+      "period": 1.18
+     }
+    },
+    {
+     "id": "s17a7",
+     "x": 270,
+     "y": 620,
+     "svg": "<rect x='-38' y='-38' width='76' height='76' rx='18' fill='#3FAE6A' stroke='#141218' stroke-width='5'/><text x='0' y='16' text-anchor='middle' font-size='44' fill='#141218'>✎</text>",
+     "opacity": 0,
+     "scale": 0.3,
+     "keys": [
+      {
+       "at": "Every new skill+1.54",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      },
+      {
+       "at": "never open",
+       "opacity": 0.35,
+       "dur": 0.4
+      }
+     ],
+     "anim": {
+      "bob": 3,
+      "period": 1.26
+     }
+    },
+    {
+     "id": "s17a8",
+     "x": 365,
+     "y": 620,
+     "svg": "<rect x='-38' y='-38' width='76' height='76' rx='18' fill='#FF9EC4' stroke='#141218' stroke-width='5'/><text x='0' y='16' text-anchor='middle' font-size='44' fill='#141218'>⚙</text>",
+     "opacity": 0,
+     "scale": 0.3,
+     "keys": [
+      {
+       "at": "Every new skill+1.76",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      },
+      {
+       "at": "never open",
+       "opacity": 0.35,
+       "dur": 0.4
+      }
+     ],
+     "anim": {
+      "bob": 3,
+      "period": 1.3399999999999999
+     }
+    }
+   ]
+  },
+  {
+   "start": "Then, at a family party",
+   "bg": "warm_interior",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "confetti",
+     "n": 14
+    }
+   ],
+   "props": "<g transform='translate(400 700)'><g stroke='#141218' stroke-width='6'><rect x='-120' y='-8' width='240' height='16' rx='6' fill='#6B4A3A'/><rect x='-110' y='8' width='14' height='100' fill='#6B4A3A'/><rect x='96' y='8' width='14' height='100' fill='#6B4A3A'/></g></g><g transform='translate(400 692)'><g stroke='#141218' stroke-width='5'><rect x='-50' y='-30' width='100' height='50' rx='6' fill='#FF9EC4'/><rect x='-50' y='-30' width='100' height='14' fill='#F4F1FF'/><rect x='-4' y='-56' width='8' height='26' fill='#C8FF4D'/></g><circle cx='0' cy='-64' r='7' fill='#FFD27A'/></g>",
+   "objects": [
+    {
+     "id": "s18b0",
+     "x": 70,
+     "y": 420,
+     "svg": "<path d='M0 40 Q6 80 -4 120' stroke='#141218' stroke-width='3' fill='none'/><ellipse cx='0' cy='0' rx='30' ry='38' stroke='#141218' stroke-width='5' fill='#FF6B6B'/>",
+     "anim": {
+      "bob": 10,
+      "sway": 5,
+      "period": 1.4
+     }
+    },
+    {
+     "id": "s18b1",
+     "x": 130,
+     "y": 420,
+     "svg": "<path d='M0 40 Q6 80 -4 120' stroke='#141218' stroke-width='3' fill='none'/><ellipse cx='0' cy='0' rx='30' ry='38' stroke='#141218' stroke-width='5' fill='#5B9BFF'/>",
+     "anim": {
+      "bob": 10,
+      "sway": 5,
+      "period": 1.5999999999999999
+     }
+    },
+    {
+     "id": "s18b2",
+     "x": 470,
+     "y": 420,
+     "svg": "<path d='M0 40 Q6 80 -4 120' stroke='#141218' stroke-width='3' fill='none'/><ellipse cx='0' cy='0' rx='30' ry='38' stroke='#141218' stroke-width='5' fill='#FFD27A'/>",
+     "anim": {
+      "bob": 10,
+      "sway": 5,
+      "period": 1.7999999999999998
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 160,
+     "y": 812,
+     "scale": 1.2,
+     "pose": "idle",
+     "face": "bored",
+     "keys": [
+      {
+       "at": "You shake it",
+       "pose": "hold",
+       "face": "smug",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "s18k",
+     "char": "sam",
+     "x": 300,
+     "y": 812,
+     "scale": 0.8,
+     "flip": true,
+     "pose": "idle",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "holds out",
+       "pose": "hold",
+       "face": "happy",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "And everything changes",
+   "bg": "void",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 2.4,
+   "transition": "flash",
+   "fx": [
+    {
+     "type": "warp",
+     "x": 270,
+     "y": 560,
+     "n": 60,
+     "speed": 2.0,
+     "color": "#C8FF4D"
+    },
+    "glitch"
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 800,
+     "scale": 1.2,
+     "pose": "idle",
+     "face": "shocked",
+     "shadow": false
+    }
+   ]
+  },
+  {
+   "start": "Suddenly you can hear",
+   "bg": "dusk",
+   "camera": "pull",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 560,
+     "r": 80,
+     "period": 0.9,
+     "color": "#9BF6FF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s20b0",
+     "x": 110,
+     "y": 430,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-110' y='-50' width='220' height='100' rx='26' fill='#F4F1FF'/><path d='M-40 46 L-60 84 L-10 46 Z' fill='#F4F1FF'/></g><text x='0' y='15' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='40' fill='#141218'>HOLA</text>",
+     "scale": 0.45,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "every language+0.00",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 0.8
+     }
+    },
+    {
+     "id": "s20b1",
+     "x": 220,
+     "y": 430,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-110' y='-50' width='220' height='100' rx='26' fill='#F4F1FF'/><path d='M-40 46 L-60 84 L-10 46 Z' fill='#F4F1FF'/></g><text x='0' y='15' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='40' fill='#141218'>你好</text>",
+     "scale": 0.45,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "every language+0.18",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 0.9
+     }
+    },
+    {
+     "id": "s20b2",
+     "x": 330,
+     "y": 430,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-110' y='-50' width='220' height='100' rx='26' fill='#F4F1FF'/><path d='M-40 46 L-60 84 L-10 46 Z' fill='#F4F1FF'/></g><text x='0' y='15' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='40' fill='#141218'>ПРИВЕТ</text>",
+     "scale": 0.45,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "every language+0.36",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.0
+     }
+    },
+    {
+     "id": "s20b3",
+     "x": 440,
+     "y": 430,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-110' y='-50' width='220' height='100' rx='26' fill='#F4F1FF'/><path d='M-40 46 L-60 84 L-10 46 Z' fill='#F4F1FF'/></g><text x='0' y='15' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='40' fill='#141218'>JAMBO</text>",
+     "scale": 0.45,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "every language+0.54",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.1
+     }
+    },
+    {
+     "id": "s20b4",
+     "x": 110,
+     "y": 520,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-110' y='-50' width='220' height='100' rx='26' fill='#F4F1FF'/><path d='M-40 46 L-60 84 L-10 46 Z' fill='#F4F1FF'/></g><text x='0' y='15' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='40' fill='#141218'>سلام</text>",
+     "scale": 0.45,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "every language+0.72",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.2000000000000002
+     }
+    },
+    {
+     "id": "s20b5",
+     "x": 220,
+     "y": 520,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-110' y='-50' width='220' height='100' rx='26' fill='#F4F1FF'/><path d='M-40 46 L-60 84 L-10 46 Z' fill='#F4F1FF'/></g><text x='0' y='15' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='40' fill='#141218'>こんにちは</text>",
+     "scale": 0.45,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "every language+0.90",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.3
+     }
+    },
+    {
+     "id": "s20b6",
+     "x": 330,
+     "y": 520,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-110' y='-50' width='220' height='100' rx='26' fill='#F4F1FF'/><path d='M-40 46 L-60 84 L-10 46 Z' fill='#F4F1FF'/></g><text x='0' y='15' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='40' fill='#141218'>OLÁ</text>",
+     "scale": 0.45,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "every language+1.08",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.4000000000000001
+     }
+    },
+    {
+     "id": "s20b7",
+     "x": 440,
+     "y": 520,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-110' y='-50' width='220' height='100' rx='26' fill='#F4F1FF'/><path d='M-40 46 L-60 84 L-10 46 Z' fill='#F4F1FF'/></g><text x='0' y='15' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='40' fill='#141218'>नमस्ते</text>",
+     "scale": 0.45,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "every language+1.26",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.5
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 815,
+     "scale": 1.0,
+     "pose": "idle",
+     "face": "focused",
+     "keys": [
+      {
+       "at": "every language",
+       "face": "happy",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "You trip, and",
+   "bg": "day_park",
+   "camera": "pan_right",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 1.0,
+     "opacity": 0.6,
+     "y0": 120
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 80,
+     "y": 815,
+     "scale": 1.1,
+     "pose": "walk_a",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "You trip",
+       "pose": "fall",
+       "rot": 60,
+       "face": "shocked",
+       "dur": 0.2,
+       "sfx": "boing"
+      },
+      {
+       "at": "you just laugh",
+       "face": "happy",
+       "pose": "sit",
+       "rot": 0,
+       "dur": 0.3
+      },
+      {
+       "at": "get back up",
+       "pose": "cheer",
+       "dur": 0.2
+      },
+      {
+       "at": "the way toddlers",
+       "x": 420,
+       "dur": 3.5,
+       "cycle": "walk",
+       "pose": "walk_a",
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "id": "s21k",
+     "char": "sam",
+     "x": 20,
+     "y": 815,
+     "scale": 0.7,
+     "pose": "walk_a",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "the way toddlers",
+       "x": 330,
+       "dur": 3.5,
+       "cycle": "walk",
+       "ease": "linear"
+      },
+      {
+       "at": "seventeen times",
+       "pose": "fall",
+       "rot": 70,
+       "dur": 0.2,
+       "cycle": null,
+       "sfx": "boing"
+      },
+      {
+       "at": "and never quit",
+       "pose": "cheer",
+       "rot": 0,
+       "dur": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Your brain feels wide",
+   "bg": "space",
+   "camera": "zoom_in",
+   "zoom": 1.35,
+   "cx": 270,
+   "cy": 580,
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "warp",
+     "x": 270,
+     "y": 580,
+     "n": 50,
+     "speed": 1.4,
+     "color": "#FF9EC4"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s22b",
+     "x": 270,
+     "y": 580,
+     "svg": "<g stroke='#141218' stroke-width='7' stroke-linejoin='round'><path d='M-150 20 Q-170 -70 -100 -110 Q-60 -160 0 -130 Q60 -165 110 -110 Q175 -70 150 20 Q150 90 70 100 Q0 125 -70 100 Q-150 90 -150 20 Z' fill='#FF9EC4'/><path d='M0 -130 L0 110' stroke-width='5' fill='none'/><path d='M-110 -60 Q-70 -40 -90 0 M-60 40 Q-20 20 -40 -30 M60 -70 Q100 -40 70 0 M110 40 Q70 30 90 70' stroke-width='5' fill='none'/></g>",
+     "scale": 1.1,
+     "anim": {
+      "pulse": 0.05,
+      "period": 0.7
+     }
+    },
+    {
+     "id": "s22p0",
+     "x": 270,
+     "y": 580,
+     "svg": "<path d='M0 0 Q-2 75 -5 63' stroke='#C8FF4D' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='-5' cy='63' r='8' fill='#C8FF4D'/><path d='M0 0 Q-29 -73 -73 -61' stroke='#C8FF4D' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='-73' cy='-61' r='8' fill='#C8FF4D'/><path d='M0 0 Q54 14 135 12' stroke='#C8FF4D' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='135' cy='12' r='8' fill='#C8FF4D'/><path d='M0 0 Q-35 54 -88 45' stroke='#C8FF4D' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='-88' cy='45' r='8' fill='#C8FF4D'/><path d='M0 0 Q10 -109 25 -91' stroke='#C8FF4D' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='25' cy='-91' r='8' fill='#C8FF4D'/><path d='M0 0 Q22 75 56 62' stroke='#C8FF4D' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='56' cy='62' r='8' fill='#C8FF4D'/><path d='M0 0 Q-49 -28 -124 -23' stroke='#C8FF4D' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='-124' cy='-23' r='8' fill='#C8FF4D'/>",
+     "opacity": 0,
+     "scale": 1.0,
+     "front": true,
+     "keys": [
+      {
+       "at": "a million new+0.00",
+       "opacity": 1,
+       "dur": 0.2
+      }
+     ],
+     "anim": {
+      "spin": -20,
+      "flicker": 0.3,
+      "period": 0.3
+     }
+    },
+    {
+     "id": "s22p1",
+     "x": 270,
+     "y": 580,
+     "svg": "<path d='M0 0 Q-20 63 -50 52' stroke='#9BF6FF' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='-50' cy='52' r='8' fill='#9BF6FF'/><path d='M0 0 Q-7 -94 -18 -78' stroke='#9BF6FF' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='-18' cy='-78' r='8' fill='#9BF6FF'/><path d='M0 0 Q43 70 107 59' stroke='#9BF6FF' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='107' cy='59' r='8' fill='#9BF6FF'/><path d='M0 0 Q-43 8 -109 7' stroke='#9BF6FF' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='-109' cy='7' r='8' fill='#9BF6FF'/><path d='M0 0 Q35 -82 88 -69' stroke='#9BF6FF' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='88' cy='-69' r='8' fill='#9BF6FF'/><path d='M0 0 Q1 88 2 73' stroke='#9BF6FF' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='2' cy='73' r='8' fill='#9BF6FF'/><path d='M0 0 Q-36 -77 -89 -64' stroke='#9BF6FF' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='-89' cy='-64' r='8' fill='#9BF6FF'/>",
+     "opacity": 0,
+     "scale": 1.25,
+     "front": true,
+     "keys": [
+      {
+       "at": "a million new+0.30",
+       "opacity": 1,
+       "dur": 0.2
+      }
+     ],
+     "anim": {
+      "spin": 20,
+      "flicker": 0.3,
+      "period": 0.3
+     }
+    },
+    {
+     "id": "s22p2",
+     "x": 270,
+     "y": 580,
+     "svg": "<path d='M0 0 Q-33 32 -82 27' stroke='#FFD27A' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='-82' cy='27' r='8' fill='#FFD27A'/><path d='M0 0 Q17 -88 42 -73' stroke='#FFD27A' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='42' cy='-73' r='8' fill='#FFD27A'/><path d='M0 0 Q19 107 49 89' stroke='#FFD27A' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='49' cy='89' r='8' fill='#FFD27A'/><path d='M0 0 Q-39 -40 -98 -33' stroke='#FFD27A' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='-98' cy='-33' r='8' fill='#FFD27A'/><path d='M0 0 Q50 -32 126 -27' stroke='#FFD27A' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='126' cy='-27' r='8' fill='#FFD27A'/><path d='M0 0 Q-21 76 -52 64' stroke='#FFD27A' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='-52' cy='64' r='8' fill='#FFD27A'/><path d='M0 0 Q-12 -105 -29 -87' stroke='#FFD27A' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='-29' cy='-87' r='8' fill='#FFD27A'/>",
+     "opacity": 0,
+     "scale": 1.5,
+     "front": true,
+     "keys": [
+      {
+       "at": "a million new+0.60",
+       "opacity": 1,
+       "dur": 0.2
+      }
+     ],
+     "anim": {
+      "spin": -20,
+      "flicker": 0.3,
+      "period": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "start": "You didn't copy a skill",
+   "bg": "night_city",
+   "camera": "reveal",
+   "focus": "hero",
+   "zoom": 2.3,
+   "transition": "cut",
+   "fx": [
+    "stars",
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 600,
+     "r": 60,
+     "period": 1.4,
+     "color": "#FFD27A"
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 210,
+     "y": 815,
+     "scale": 1.2,
+     "pose": "idle",
+     "face": "shocked",
+     "keys": [
+      {
+       "at": "You copied the thing",
+       "face": "happy",
+       "pose": "point",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "s23k",
+     "char": "sam",
+     "x": 360,
+     "y": 815,
+     "scale": 0.75,
+     "flip": true,
+     "pose": "wave",
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "void",
+   "camera": "push",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 600,
+     "spin": 12,
+     "opacity": 0.16,
+     "color": "#FFD27A"
+    },
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 600,
+     "r": 70,
+     "period": 1.0,
+     "color": "#C8FF4D"
+    },
+    "stars"
+   ],
+   "objects": [
+    {
+     "id": "s24g",
+     "x": 270,
+     "y": 600,
+     "svg": "<circle r='120' fill='#FFD27A' opacity='.22'/><circle r='70' fill='#FFE9A8' opacity='.3'/>",
+     "anim": {
+      "pulse": 0.15,
+      "period": 0.8
+     }
+    },
+    {
+     "id": "s24h",
+     "x": 270,
+     "y": 600,
+     "svg": "<g stroke='#141218' stroke-width='7' stroke-linejoin='round'><rect x='-250' y='-34' width='190' height='68' rx='18' fill='#5B9BFF'/><rect x='60' y='-34' width='190' height='68' rx='18' fill='#FFB547'/><path d='M-70 -40 Q0 -70 70 -40 L70 40 Q0 66 -70 40 Z' fill='#F4F1FF'/><path d='M-36 -46 L-36 44 M-6 -52 L-6 52 M24 -48 L24 48' stroke-width='5' fill='none'/><path d='M-70 -40 Q-20 -10 30 -30' stroke-width='5' fill='none'/></g>",
+     "scale": 1.0,
+     "anim": {
+      "bob": 14,
+      "period": 0.45
+     }
+    },
+    {
+     "id": "s24t",
+     "x": 270,
+     "y": 735,
+     "svg": "<g stroke='#141218' stroke-width='5' stroke-linejoin='round'><path d='M-20 20 L-20 -8 Q-20 -18 -12 -18 L-12 -32 Q-6 -40 0 -32 L0 -36 Q6 -44 12 -36 L12 -30 Q20 -34 22 -24 L22 14 Q22 22 14 22 Z' fill='#FFC9C9'/></g>",
+     "scale": 1.4,
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": "the smallest one",
+       "opacity": 1,
+       "dur": 0.3,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 8,
+      "period": 0.6
+     }
+    }
+   ],
+   "start": "and the best hand"
   }
  ],
- "hud": []
+ "hud": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "until": "One handshake",
+   "text": "COPY ANY SKILL?",
+   "color": "#C8FF4D",
+   "size": 80,
+   "top": 150,
+   "captions": false,
+   "small": "WHAT IF YOU COULD"
+  },
+  {
+   "type": "title",
+   "at": "Top musicians",
+   "until": "So you get greedy",
+   "text": "THOUSANDS OF HOURS",
+   "color": "#FFD27A",
+   "size": 66,
+   "top": 160,
+   "captions": true,
+   "small": "SKIPPED"
+  },
+  {
+   "type": "title",
+   "at": "Skills move",
+   "until": "Still, word spreads",
+   "text": "SKILLS MOVE.",
+   "color": "#FF6B6B",
+   "size": 84,
+   "top": 160,
+   "captions": true,
+   "sub": "MUSCLES DON'T."
+  },
+  {
+   "type": "level",
+   "at": "You become the most",
+   "until": "Every new skill",
+   "label": "NEW RECORD",
+   "text": "MOST SKILLED HUMAN EVER",
+   "color": "#FFD27A"
+  },
+  {
+   "type": "title",
+   "at": "seventeen times",
+   "until": "Your brain feels",
+   "text": "17 FALLS AN HOUR",
+   "color": "#9BF6FF",
+   "size": 70,
+   "top": 160,
+   "captions": true,
+   "small": "TODDLERS LEARNING TO WALK"
+  },
+  {
+   "type": "title",
+   "at": "a million new",
+   "until": "You didn't copy",
+   "text": "1,000,000",
+   "color": "#C8FF4D",
+   "size": 96,
+   "top": 160,
+   "captions": true,
+   "small": "NEW CONNECTIONS",
+   "sub": "EVERY SECOND"
+  },
+  {
+   "type": "title",
+   "at": "You copied the thing",
+   "until": "and the best hand",
+   "text": "LEARNING ITSELF",
+   "color": "#FFD27A",
+   "size": 80,
+   "top": 160,
+   "captions": true
+  },
+  {
+   "type": "endcard",
+   "at": "So whose hand",
+   "text": "Whose hand would you shake first?"
+  }
+ ],
+ "accent": "#C8FF4D",
+ "show_ep": false,
+ "thumbnail": "And everything changes+0.4",
+ "highlights": {
+  "one handshake": "green",
+  "twenty years": "amber",
+  "thousands of hours": "amber",
+  "not the legs": "amber",
+  "crosswind": "green",
+  "tens of thousands": "green",
+  "most skilled human": "amber",
+  "two-year-old cousin": "green",
+  "seventeen times an hour": "green",
+  "a million new connections": "green",
+  "the smallest one": "amber"
+ },
+ "music": [
+  {
+   "track": "music/syntheticity.mp3",
+   "at": 0
+  },
+  {
+   "track": "music/crossroads.mp3",
+   "at": "Still, word spreads"
+  },
+  {
+   "track": "music/remember.mp3",
+   "at": "Then, at a family party"
+  }
+ ],
+ "music_db_below_voice": 20,
+ "shakes": [
+  {
+   "at": "You just skipped",
+   "amp": 10,
+   "dur": 0.35
+  },
+  {
+   "at": "And everything changes",
+   "amp": 16,
+   "dur": 0.6
+  },
+  {
+   "at": "a million new",
+   "amp": 10,
+   "dur": 0.4
+  }
+ ],
+ "flashes": [
+  {
+   "at": "And everything changes",
+   "dur": 0.18,
+   "color": "#fff"
+  }
+ ]
 }

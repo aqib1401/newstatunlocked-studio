@@ -1568,12 +1568,13 @@
  {
   "id": 100,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Could Copy Anyone's Skills?",
   "lane": "MIND",
   "premise": "Shake someone's hand and you instantly have their skills.",
   "science": "Skills like playing piano are stored as brain wiring built over thousands of hours of practice, not in your fingers.",
-  "twist": "The most useful skill you ever copy comes from a toddler."
+  "twist": "The most useful skill you ever copy comes from a toddler.",
+  "ep": 64
  },
  {
   "id": 101,

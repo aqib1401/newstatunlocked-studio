@@ -2650,5 +2650,23 @@
    "doc_id": "1hyEACqDkku9V7zAn0Uoi7cxIpxw3oCUEKEajBPe6_J4",
    "doc_link": "https://docs.google.com/document/d/1hyEACqDkku9V7zAn0Uoi7cxIpxw3oCUEKEajBPe6_J4/edit"
   }
+ },
+ {
+  "ep": 64,
+  "v": 2,
+  "title": "What If You Could Copy Anyone's Skills?",
+  "lane": "MIND",
+  "shape": "A epic",
+  "ending": "question",
+  "duration_s": 103.9,
+  "status": "rendered",
+  "video": "videos/ep64.mp4",
+  "rendered_at": "2026-12-09T18:55:24Z",
+  "critic": "REVISE 7.3 (premise 8, hook 8, momentum 8, surprise 7, clarity 7, visual 8, ending 6, freshness 7, accuracy 8, length 6), revised once",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  },
+  "batch": true
  }
 ]
