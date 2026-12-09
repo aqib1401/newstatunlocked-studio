@@ -2646,13 +2646,17 @@
   "shape": "B timeline",
   "ending": "twist",
   "duration_s": 82.7,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep63.mp4",
   "rendered_at": "2026-12-09T18:07:59Z",
   "critic": "REVISE 7.2 (revised once)",
   "posted": {
    "youtube": null,
-   "facebook": null
+   "facebook": {
+    "at": "2026-12-09T23:03:00Z",
+    "zernio_post": "6b19ddd5e151f14ac44c223f",
+    "first_comment": "122118888465534040_1029367372891127"
+   }
   },
   "drive": {
    "at": "2026-12-09T18:08:18Z",
