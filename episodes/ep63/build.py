@@ -210,7 +210,7 @@ scenes = [
      "props": f"<g transform='translate(330 690)'>{DESK}</g>",
      "objects": [{"id": f"s8k{i}", "x": 330, "y": 668 - 24 * i, "svg": book(BOOK_COLORS[i % 6]), "opacity": 0, "rot": (-4 if i % 2 else 4),
                   "keys": [{"at": f"Then you learn forty+{0.25*i:.2f}", "opacity": 1, "dur": 0.15, "ease": "back"}]} for i in range(7)]
-     + [{"id": f"s8w{i}", "x": 90 + 90 * (i % 5), "y": 440 + 50 * (i // 5), "svg": bubble(w, 44), "scale": 0.42, "opacity": 0,
+     + [{"id": f"s8w{i}", "x": 290 + 110 * (i % 2), "y": 470 + 46 * (i // 2), "svg": bubble(w, 44), "scale": 0.42, "opacity": 0,
          "keys": [{"at": f"Then you learn forty+{0.2*i:.2f}", "opacity": 1, "dur": 0.15, "ease": "back"}], "anim": {"bob": 5, "period": 0.8 + 0.1 * i}}
         for i, w in enumerate(["HOLA", "你好", "СЛАВА", "MERHABA", "ЖΔ!", "سلام", "こんにちは", "JAMBO"])],
      "actors": [hero(150, 812, 1.15, pose="think", face="focused",
@@ -253,7 +253,7 @@ scenes = [
     {"start": "The falls eat", "bg": "void", "camera": "pan_right", "transition": "cut",
      "fx": [{"type": "stars", "n": 30}],
      "props": "<path d='M0 620 L540 620 L540 960 L0 960 Z' fill='#5E5040' stroke='#141218' stroke-width='6'/>" + LAKE
-              + f"<g transform='translate(470 670)'>{label('LAKE ERIE', 24, '#9BF6FF')}</g>",
+              + f"<g transform='translate(430 670)'>{label('LAKE ERIE', 24, '#9BF6FF')}</g>",
      "objects": [{"id": "s13c", "x": 140, "y": 600, "svg": PROFILE,
                   "keys": [{"at": "a little every year", "x": 400, "dur": 5.0, "ease": "inout"}]},
                  {"id": "s13a", "x": 150, "y": 540, "svg": ARROW, "anim": {"pulse": 0.08, "period": 0.6},
@@ -304,9 +304,7 @@ scenes = [
     # 20. Year 1,000,000: the Sun crawls across a long day (no hero).
     {"start": "Year one million", "bg": "sky", "camera": "tilt_down", "from_y": 380, "to_y": 560, "zoom": 1.2, "transition": "flash",
      "fx": [{"type": "clouds", "speed": 0.6, "opacity": 0.7, "y0": 300}],
-     "objects": [{"id": "s20s", "x": 90, "y": 360, "svg": SUN, "scale": 1.6, "anim": {"pulse": 0.05, "period": 1.5},
-                  "keys": [{"at": "Earth's spin keeps", "x": 260, "y": 300, "dur": 6.0, "ease": "linear"}]},
-                 {"id": "s20c", "x": 270, "y": 640, "svg": CLOCK, "scale": 1.3},
+     "objects": [{"id": "s20c", "x": 270, "y": 640, "svg": CLOCK, "scale": 1.3},
                  {"id": "s20h", "x": 270, "y": 640, "svg": HAND_, "scale": 1.3, "anim": {"spin": 240},
                   "keys": [{"at": "twenty seconds", "stop_anim": True}]}]},
     # 21. People stare: taller future humans point at you in the street.
@@ -335,7 +333,7 @@ hud = [
     marker("Year fifty thousand", "you take your", "50,000"),
     ttl("and scientists expect", "Year one hundred thousand", "LAKE ERIE", small="NIAGARA REACHES", sub="IN ~50,000 YEARS", color="#C8FF4D", size=84),
     marker("Year one hundred thousand", "Somewhere along", "100,000", color="#FFB547"),
-    ttl("explode", "Year three hundred thousand", "BETELGEUSE", small="SUPERNOVA", color="#FF6B6B", size=84),
+    ttl("explode", "Year three hundred thousand", "BETELGEUSE", small="SUPERNOVA", color="#FF6B6B", size=66),
     marker("Year three hundred thousand", "Here's the number", "300,000", color="#FFB547"),
     {"type": "compare", "at": "You've now lived longer", "until": "Year seven hundred thousand", "label": "YEARS ALIVE · COMPARE",
      "a": ["All of humanity", "300,000", 0.3], "b": ["You", "1,000,000", 1.0]},

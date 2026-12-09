@@ -4,8 +4,2175 @@
  "voiceover": "voiceover.wav",
  "scenes": [
   {
-   "bg": "void"
+   "bg": "void",
+   "camera": "push",
+   "transition": "none",
+   "fx": [
+    "stars",
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 640,
+     "spin": 10,
+     "opacity": 0.12,
+     "color": "#9BF6FF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s1g",
+     "x": 270,
+     "y": 640,
+     "svg": "<circle r='120' fill='#5B9BFF' stroke='#141218' stroke-width='7'/><path d='M-70 -40 Q-30 -80 20 -50 Q10 -10 -40 0 Q-80 -10 -70 -40 Z' fill='#3FAE6A' stroke='#141218' stroke-width='4'/><path d='M30 30 Q70 10 90 50 Q60 90 20 70 Z' fill='#3FAE6A' stroke='#141218' stroke-width='4'/><path d='M-90 50 Q-60 40 -50 70 Q-70 90 -95 75 Z' fill='#3FAE6A' stroke='#141218' stroke-width='4'/><path d='M50 -90 Q80 -80 85 -50 Q60 -55 45 -70 Z' fill='#3FAE6A' stroke='#141218' stroke-width='4'/>",
+     "anim": {
+      "spin": 40
+     }
+    },
+    {
+     "id": "s1o",
+     "x": 270,
+     "y": 640,
+     "svg": "<g transform='translate(0 -250)'><circle r='34' fill='#FFD27A' stroke='#141218' stroke-width='5'/><circle r='50' fill='#FFD27A' opacity='.25'/></g><g transform='translate(0 250)'><circle r='22' fill='#FFE9A8' stroke='#141218' stroke-width='4'/><circle cx='-6' cy='-4' r='5' fill='#F0D58A'/><circle cx='7' cy='7' r='4' fill='#F0D58A'/></g>",
+     "anim": {
+      "spin": 160
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 522,
+     "scale": 0.5,
+     "pose": "idle",
+     "face": "happy",
+     "shadow": false
+    }
+   ]
+  },
+  {
+   "start": "You never get sick",
+   "bg": "warm_interior",
+   "camera": "push",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 14,
+     "color": "#FFE9A8"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s2p0",
+     "x": 400,
+     "y": 560,
+     "svg": "<g stroke='#141218' stroke-width='4'><rect x='-46' y='-56' width='92' height='112' rx='8' fill='#F4F1FF'/><rect x='-46' y='-56' width='92' height='28' rx='8' fill='#FF6B6B'/></g><text x='0' y='34' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='44' fill='#141218'>MON</text>",
+     "scale": 0.9,
+     "front": true,
+     "keys": [
+      {
+       "at": "You never get sick+0.00",
+       "x": 244.0,
+       "y": 300,
+       "rot": -140,
+       "opacity": 0,
+       "dur": 1.0,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "id": "s2p1",
+     "x": 400,
+     "y": 560,
+     "svg": "<g stroke='#141218' stroke-width='4'><rect x='-46' y='-56' width='92' height='112' rx='8' fill='#F4F1FF'/><rect x='-46' y='-56' width='92' height='28' rx='8' fill='#FF6B6B'/></g><text x='0' y='34' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='44' fill='#141218'>TUE</text>",
+     "scale": 0.9,
+     "front": true,
+     "keys": [
+      {
+       "at": "You never get sick+0.60",
+       "x": 556.0,
+       "y": 260,
+       "rot": 140,
+       "opacity": 0,
+       "dur": 1.0,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "id": "s2p2",
+     "x": 400,
+     "y": 560,
+     "svg": "<g stroke='#141218' stroke-width='4'><rect x='-46' y='-56' width='92' height='112' rx='8' fill='#F4F1FF'/><rect x='-46' y='-56' width='92' height='28' rx='8' fill='#FF6B6B'/></g><text x='0' y='34' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='44' fill='#141218'>WED</text>",
+     "scale": 0.9,
+     "front": true,
+     "keys": [
+      {
+       "at": "You never get sick+1.20",
+       "x": 244.0,
+       "y": 220,
+       "rot": -140,
+       "opacity": 0,
+       "dur": 1.0,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "id": "s2p3",
+     "x": 400,
+     "y": 560,
+     "svg": "<g stroke='#141218' stroke-width='4'><rect x='-46' y='-56' width='92' height='112' rx='8' fill='#F4F1FF'/><rect x='-46' y='-56' width='92' height='28' rx='8' fill='#FF6B6B'/></g><text x='0' y='34' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='44' fill='#141218'>THU</text>",
+     "scale": 0.9,
+     "front": true,
+     "keys": [
+      {
+       "at": "You never get sick+1.80",
+       "x": 556.0,
+       "y": 180,
+       "rot": 140,
+       "opacity": 0,
+       "dur": 1.0,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "id": "s2p4",
+     "x": 400,
+     "y": 560,
+     "svg": "<g stroke='#141218' stroke-width='4'><rect x='-46' y='-56' width='92' height='112' rx='8' fill='#F4F1FF'/><rect x='-46' y='-56' width='92' height='28' rx='8' fill='#FF6B6B'/></g><text x='0' y='34' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='44' fill='#141218'>FRI</text>",
+     "scale": 0.9,
+     "front": true,
+     "keys": [
+      {
+       "at": "You never get sick+2.40",
+       "x": 244.0,
+       "y": 140,
+       "rot": -140,
+       "opacity": 0,
+       "dur": 1.0,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "id": "s2p5",
+     "x": 400,
+     "y": 560,
+     "svg": "<g stroke='#141218' stroke-width='4'><rect x='-46' y='-56' width='92' height='112' rx='8' fill='#F4F1FF'/><rect x='-46' y='-56' width='92' height='28' rx='8' fill='#FF6B6B'/></g><text x='0' y='34' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='44' fill='#141218'>SAT</text>",
+     "scale": 0.9,
+     "front": true,
+     "keys": [
+      {
+       "at": "You never get sick+3.00",
+       "x": 556.0,
+       "y": 100,
+       "rot": 140,
+       "opacity": 0,
+       "dur": 1.0,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "id": "s2q",
+     "x": 400,
+     "y": 560,
+     "svg": "<g stroke='#141218' stroke-width='4'><rect x='-46' y='-56' width='92' height='112' rx='8' fill='#F4F1FF'/><rect x='-46' y='-56' width='92' height='28' rx='8' fill='#FF6B6B'/></g><text x='0' y='34' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='44' fill='#141218'>SUN</text>",
+     "scale": 0.9
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 170,
+     "y": 812,
+     "scale": 1.25,
+     "pose": "idle",
+     "face": "smug",
+     "keys": [
+      {
+       "at": "you never get old",
+       "pose": "shrug",
+       "face": "happy",
+       "dur": 0.2
+      },
+      {
+       "at": "you're awake",
+       "pose": "cheer",
+       "face": "happy",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "And by the end",
+   "bg": "void",
+   "camera": "reveal",
+   "cx": 270,
+   "cy": 700,
+   "zoom": 2.2,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 700,
+     "r": 40,
+     "period": 1.2,
+     "color": "#FFD27A"
+    },
+    {
+     "type": "dust",
+     "n": 14
+    }
+   ],
+   "objects": [
+    {
+     "id": "s3q0",
+     "x": 110,
+     "y": 460,
+     "svg": "<text x='0' y='0' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='90' fill='#FFD27A' stroke='#141218' stroke-width='4'>?</text>",
+     "scale": 0.8,
+     "anim": {
+      "bob": 10,
+      "period": 0.9
+     }
+    },
+    {
+     "id": "s3q1",
+     "x": 215,
+     "y": 430,
+     "svg": "<text x='0' y='0' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='90' fill='#FFD27A' stroke='#141218' stroke-width='4'>?</text>",
+     "scale": 0.8,
+     "anim": {
+      "bob": 10,
+      "period": 1.05
+     }
+    },
+    {
+     "id": "s3q2",
+     "x": 320,
+     "y": 460,
+     "svg": "<text x='0' y='0' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='90' fill='#FFD27A' stroke='#141218' stroke-width='4'>?</text>",
+     "scale": 0.8,
+     "anim": {
+      "bob": 10,
+      "period": 1.2
+     }
+    },
+    {
+     "id": "s3q3",
+     "x": 425,
+     "y": 430,
+     "svg": "<text x='0' y='0' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='90' fill='#FFD27A' stroke='#141218' stroke-width='4'>?</text>",
+     "scale": 0.8,
+     "anim": {
+      "bob": 10,
+      "period": 1.35
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 790,
+     "scale": 0.8,
+     "pose": "idle",
+     "face": "worried",
+     "shadow": false
+    }
+   ]
+  },
+  {
+   "start": "Year one hundred",
+   "bg": "dusk",
+   "camera": "pan_right",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "embers",
+     "n": 12,
+     "color": "#FFE9A8"
+    }
+   ],
+   "actors": [
+    {
+     "id": "f0",
+     "char": "mia",
+     "x": 90,
+     "y": 815,
+     "scale": 1.0,
+     "pose": "wave",
+     "face": "happy",
+     "flip": false,
+     "keys": [
+      {
+       "at": "Everyone you grew up+0.00",
+       "opacity": 0,
+       "dur": 0.8
+      }
+     ]
+    },
+    {
+     "id": "f1",
+     "char": "leo",
+     "x": 420,
+     "y": 815,
+     "scale": 1.0,
+     "pose": "wave",
+     "face": "happy",
+     "flip": true,
+     "keys": [
+      {
+       "at": "Everyone you grew up+0.50",
+       "opacity": 0,
+       "dur": 0.8
+      }
+     ]
+    },
+    {
+     "id": "f2",
+     "char": "extra",
+     "x": 470,
+     "y": 815,
+     "scale": 1.0,
+     "pose": "wave",
+     "face": "happy",
+     "flip": true,
+     "keys": [
+      {
+       "at": "Everyone you grew up+1.00",
+       "opacity": 0,
+       "dur": 0.8
+      }
+     ]
+    },
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 250,
+     "y": 815,
+     "scale": 1.15,
+     "pose": "idle",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "is gone",
+       "pose": "slump",
+       "face": "sad",
+       "dur": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "so you start a new life",
+   "bg": "city_day",
+   "camera": "pan_left",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 1.0,
+     "opacity": 0.6,
+     "y0": 120
+    }
+   ],
+   "objects": [
+    {
+     "id": "s5s",
+     "x": 0,
+     "y": 0,
+     "svg": "<g stroke='#141218' stroke-width='5' stroke-linejoin='round'><rect x='-34' y='-26' width='68' height='52' rx='8' fill='#C0504D'/><path d='M-12 -26 L-12 -38 L12 -38 L12 -26' fill='none'/></g>",
+     "front": true,
+     "keys": [
+      {
+       "at": 0,
+       "attach": "hero.hand",
+       "dx": 0,
+       "dy": 18
+      }
+     ]
+    },
+    {
+     "id": "s5b0",
+     "x": 140,
+     "y": 470,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-80' y='-30' width='160' height='60' rx='16' fill='#C8FF4D'/></g><text x='0' y='12' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='32' fill='#141218'>LIFE #2</text>",
+     "opacity": 0,
+     "scale": 0.8,
+     "keys": [
+      {
+       "at": "start a new life",
+       "opacity": 1,
+       "y": 450,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.0
+     }
+    },
+    {
+     "id": "s5b1",
+     "x": 270,
+     "y": 470,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-80' y='-30' width='160' height='60' rx='16' fill='#9BF6FF'/></g><text x='0' y='12' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='32' fill='#141218'>LIFE #3</text>",
+     "opacity": 0,
+     "scale": 0.8,
+     "keys": [
+      {
+       "at": "then another",
+       "opacity": 1,
+       "y": 450,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.0
+     }
+    },
+    {
+     "id": "s5b2",
+     "x": 400,
+     "y": 470,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-80' y='-30' width='160' height='60' rx='16' fill='#FFD27A'/></g><text x='0' y='12' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='32' fill='#141218'>LIFE #4</text>",
+     "opacity": 0,
+     "scale": 0.8,
+     "keys": [
+      {
+       "at": "then another#2",
+       "opacity": 1,
+       "y": 450,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.0
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 40,
+     "y": 815,
+     "scale": 1.05,
+     "pose": "walk_a",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "so you start",
+       "x": 430,
+       "dur": 4.0,
+       "cycle": "walk",
+       "ease": "linear"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Year one thousand",
+   "bg": "future_city",
+   "camera": "drift",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "embers",
+     "n": 14,
+     "color": "#B388FF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s6a",
+     "x": 120,
+     "y": 470,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-120' y='-55' width='240' height='110' rx='26' fill='#F4F1FF'/><path d='M-40 50 L-70 90 L-10 50 Z' fill='#F4F1FF'/></g><text x='0' y='16' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='40' fill='#141218'>ŽØ ҂ẞ ∆ʘ?</text>",
+     "scale": 0.75,
+     "anim": {
+      "bob": 6,
+      "flicker": 0.2,
+      "period": 0.5
+     }
+    },
+    {
+     "id": "s6b",
+     "x": 410,
+     "y": 440,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-120' y='-55' width='240' height='110' rx='26' fill='#F4F1FF'/><path d='M-40 50 L-70 90 L-10 50 Z' fill='#F4F1FF'/></g><text x='0' y='16' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='44' fill='#141218'>ʘΞ ЖΔ!</text>",
+     "scale": 0.7,
+     "anim": {
+      "bob": 6,
+      "period": 0.7
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "c1",
+     "char": "extra",
+     "shirt": "#B388FF",
+     "x": 80,
+     "y": 815,
+     "scale": 1.0,
+     "pose": "point",
+     "face": "happy"
+    },
+    {
+     "id": "c2",
+     "char": "extra",
+     "shirt": "#9BF6FF",
+     "x": 450,
+     "y": 815,
+     "scale": 1.0,
+     "flip": true,
+     "pose": "wave",
+     "face": "happy"
+    },
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 815,
+     "scale": 1.05,
+     "pose": "idle",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "barely follow",
+       "pose": "shrug",
+       "face": "worried",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "the same way English",
+   "bg": "void",
+   "camera": "zoom_in",
+   "zoom": 1.25,
+   "cx": 270,
+   "cy": 560,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 560,
+     "spin": 8,
+     "opacity": 0.16,
+     "color": "#FFB547"
+    },
+    {
+     "type": "embers",
+     "n": 14,
+     "color": "#FFB547"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s7s",
+     "x": 270,
+     "y": 560,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-120' y='-70' width='240' height='140' rx='8' fill='#F3E2B8'/><rect x='-134' y='-80' width='28' height='160' rx='14' fill='#D9C08A'/><rect x='106' y='-80' width='28' height='160' rx='14' fill='#D9C08A'/></g><text x='0' y='-18' text-anchor='middle' font-family='Chakra Petch' font-weight='600' font-style='italic' font-size='30' fill='#5A3E2B'>Hwæt! We Gardena</text><text x='0' y='24' text-anchor='middle' font-family='Chakra Petch' font-weight='600' font-style='italic' font-size='30' fill='#5A3E2B'>in geardagum...</text>",
+     "scale": 1.5,
+     "anim": {
+      "bob": 8,
+      "sway": 3,
+      "period": 2.0
+     }
+    },
+    {
+     "id": "s7q",
+     "x": 430,
+     "y": 420,
+     "svg": "<text x='0' y='0' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='90' fill='#FFD27A' stroke='#141218' stroke-width='4'>?</text>",
+     "scale": 0.8,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "sounds like gibberish",
+       "opacity": 1,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 8,
+      "period": 0.8
+     }
+    }
+   ]
+  },
+  {
+   "start": "So you learn it",
+   "bg": "cool_interior",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 10
+    }
+   ],
+   "props": "<g transform='translate(330 690)'><g stroke='#141218' stroke-width='6'><rect x='-150' y='-10' width='300' height='20' rx='6' fill='#6B4A3A'/><rect x='-140' y='10' width='16' height='120' fill='#6B4A3A'/><rect x='124' y='10' width='16' height='120' fill='#6B4A3A'/></g></g>",
+   "objects": [
+    {
+     "id": "s8k0",
+     "x": 330,
+     "y": 668,
+     "svg": "<rect x='-60' y='-12' width='120' height='24' rx='4' fill='#FF6B6B' stroke='#141218' stroke-width='4'/>",
+     "opacity": 0,
+     "rot": 4,
+     "keys": [
+      {
+       "at": "Then you learn forty+0.00",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s8k1",
+     "x": 330,
+     "y": 644,
+     "svg": "<rect x='-60' y='-12' width='120' height='24' rx='4' fill='#7FB3FF' stroke='#141218' stroke-width='4'/>",
+     "opacity": 0,
+     "rot": -4,
+     "keys": [
+      {
+       "at": "Then you learn forty+0.25",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s8k2",
+     "x": 330,
+     "y": 620,
+     "svg": "<rect x='-60' y='-12' width='120' height='24' rx='4' fill='#C8FF4D' stroke='#141218' stroke-width='4'/>",
+     "opacity": 0,
+     "rot": 4,
+     "keys": [
+      {
+       "at": "Then you learn forty+0.50",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s8k3",
+     "x": 330,
+     "y": 596,
+     "svg": "<rect x='-60' y='-12' width='120' height='24' rx='4' fill='#FFD27A' stroke='#141218' stroke-width='4'/>",
+     "opacity": 0,
+     "rot": -4,
+     "keys": [
+      {
+       "at": "Then you learn forty+0.75",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s8k4",
+     "x": 330,
+     "y": 572,
+     "svg": "<rect x='-60' y='-12' width='120' height='24' rx='4' fill='#B388FF' stroke='#141218' stroke-width='4'/>",
+     "opacity": 0,
+     "rot": 4,
+     "keys": [
+      {
+       "at": "Then you learn forty+1.00",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s8k5",
+     "x": 330,
+     "y": 548,
+     "svg": "<rect x='-60' y='-12' width='120' height='24' rx='4' fill='#9BF6FF' stroke='#141218' stroke-width='4'/>",
+     "opacity": 0,
+     "rot": -4,
+     "keys": [
+      {
+       "at": "Then you learn forty+1.25",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s8k6",
+     "x": 330,
+     "y": 524,
+     "svg": "<rect x='-60' y='-12' width='120' height='24' rx='4' fill='#FF6B6B' stroke='#141218' stroke-width='4'/>",
+     "opacity": 0,
+     "rot": 4,
+     "keys": [
+      {
+       "at": "Then you learn forty+1.50",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "s8w0",
+     "x": 290,
+     "y": 470,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-120' y='-55' width='240' height='110' rx='26' fill='#F4F1FF'/><path d='M-40 50 L-70 90 L-10 50 Z' fill='#F4F1FF'/></g><text x='0' y='16' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='44' fill='#141218'>HOLA</text>",
+     "scale": 0.42,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "Then you learn forty+0.00",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 0.8
+     }
+    },
+    {
+     "id": "s8w1",
+     "x": 400,
+     "y": 470,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-120' y='-55' width='240' height='110' rx='26' fill='#F4F1FF'/><path d='M-40 50 L-70 90 L-10 50 Z' fill='#F4F1FF'/></g><text x='0' y='16' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='44' fill='#141218'>你好</text>",
+     "scale": 0.42,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "Then you learn forty+0.20",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 0.9
+     }
+    },
+    {
+     "id": "s8w2",
+     "x": 290,
+     "y": 516,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-120' y='-55' width='240' height='110' rx='26' fill='#F4F1FF'/><path d='M-40 50 L-70 90 L-10 50 Z' fill='#F4F1FF'/></g><text x='0' y='16' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='44' fill='#141218'>СЛАВА</text>",
+     "scale": 0.42,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "Then you learn forty+0.40",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.0
+     }
+    },
+    {
+     "id": "s8w3",
+     "x": 400,
+     "y": 516,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-120' y='-55' width='240' height='110' rx='26' fill='#F4F1FF'/><path d='M-40 50 L-70 90 L-10 50 Z' fill='#F4F1FF'/></g><text x='0' y='16' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='44' fill='#141218'>MERHABA</text>",
+     "scale": 0.42,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "Then you learn forty+0.60",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.1
+     }
+    },
+    {
+     "id": "s8w4",
+     "x": 290,
+     "y": 562,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-120' y='-55' width='240' height='110' rx='26' fill='#F4F1FF'/><path d='M-40 50 L-70 90 L-10 50 Z' fill='#F4F1FF'/></g><text x='0' y='16' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='44' fill='#141218'>ЖΔ!</text>",
+     "scale": 0.42,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "Then you learn forty+0.80",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.2000000000000002
+     }
+    },
+    {
+     "id": "s8w5",
+     "x": 400,
+     "y": 562,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-120' y='-55' width='240' height='110' rx='26' fill='#F4F1FF'/><path d='M-40 50 L-70 90 L-10 50 Z' fill='#F4F1FF'/></g><text x='0' y='16' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='44' fill='#141218'>سلام</text>",
+     "scale": 0.42,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "Then you learn forty+1.00",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.3
+     }
+    },
+    {
+     "id": "s8w6",
+     "x": 290,
+     "y": 608,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-120' y='-55' width='240' height='110' rx='26' fill='#F4F1FF'/><path d='M-40 50 L-70 90 L-10 50 Z' fill='#F4F1FF'/></g><text x='0' y='16' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='44' fill='#141218'>こんにちは</text>",
+     "scale": 0.42,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "Then you learn forty+1.20",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.4000000000000001
+     }
+    },
+    {
+     "id": "s8w7",
+     "x": 400,
+     "y": 608,
+     "svg": "<g stroke='#141218' stroke-width='5'><rect x='-120' y='-55' width='240' height='110' rx='26' fill='#F4F1FF'/><path d='M-40 50 L-70 90 L-10 50 Z' fill='#F4F1FF'/></g><text x='0' y='16' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='44' fill='#141218'>JAMBO</text>",
+     "scale": 0.42,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "Then you learn forty+1.40",
+       "opacity": 1,
+       "dur": 0.15,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.5
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 150,
+     "y": 812,
+     "scale": 1.15,
+     "pose": "think",
+     "face": "focused",
+     "keys": [
+      {
+       "at": "Then you learn forty",
+       "pose": "cheer",
+       "face": "happy",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Year twelve thousand",
+   "bg": "snow",
+   "camera": "tilt_up",
+   "from_y": 640,
+   "to_y": 420,
+   "zoom": 1.2,
+   "transition": "zoom",
+   "fx": [
+    "stars",
+    {
+     "type": "snow",
+     "n": 30
+    }
+   ],
+   "objects": [
+    {
+     "id": "s9p",
+     "x": 270,
+     "y": 230,
+     "svg": "<circle r='13' fill='#F4F1FF'/><circle r='34' fill='#9BF6FF' opacity='.3'/>",
+     "anim": {
+      "pulse": 0.15,
+      "period": 1.2
+     },
+     "keys": [
+      {
+       "at": "has moved",
+       "x": 400,
+       "y": 300,
+       "dur": 1.4,
+       "ease": "inout"
+      }
+     ]
+    },
+    {
+     "id": "s9l",
+     "x": 270,
+     "y": 190,
+     "svg": "<text x='0' y='0' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='22' fill='#9BF6FF' stroke='#141218' stroke-width='3' paint-order='stroke'>NORTH STAR</text>",
+     "front": true,
+     "keys": [
+      {
+       "at": "has moved",
+       "x": 400,
+       "y": 260,
+       "dur": 1.4,
+       "ease": "inout"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 250,
+     "y": 810,
+     "scale": 0.75,
+     "pose": "point",
+     "face": "shocked",
+     "look": 0.4
+    }
+   ]
+  },
+  {
+   "start": "Earth wobbles",
+   "bg": "void",
+   "camera": "pull",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 60
+    }
+   ],
+   "objects": [
+    {
+     "id": "s10r",
+     "x": 270,
+     "y": 420,
+     "svg": "<ellipse cx='0' cy='0' rx='90' ry='24' fill='none' stroke='#9BF6FF' stroke-width='4' stroke-dasharray='10 10' opacity='.8'/>"
+    },
+    {
+     "id": "s10e",
+     "x": 270,
+     "y": 640,
+     "svg": "<circle r='120' fill='#5B9BFF' stroke='#141218' stroke-width='7'/><path d='M-70 -40 Q-30 -80 20 -50 Q10 -10 -40 0 Q-80 -10 -70 -40 Z' fill='#3FAE6A' stroke='#141218' stroke-width='4'/><path d='M30 30 Q70 10 90 50 Q60 90 20 70 Z' fill='#3FAE6A' stroke='#141218' stroke-width='4'/><path d='M-90 50 Q-60 40 -50 70 Q-70 90 -95 75 Z' fill='#3FAE6A' stroke='#141218' stroke-width='4'/><path d='M50 -90 Q80 -80 85 -50 Q60 -55 45 -70 Z' fill='#3FAE6A' stroke='#141218' stroke-width='4'/>",
+     "scale": 0.9,
+     "rot": 23,
+     "anim": {
+      "spin": 30
+     }
+    },
+    {
+     "id": "s10a",
+     "x": 270,
+     "y": 640,
+     "svg": "<path d='M0 0 L0 -220' stroke='#FFD27A' stroke-width='6' stroke-dasharray='16 10'/><path d='M-14 -206 L0 -232 L14 -206 Z' fill='#FFD27A' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "sway": 22,
+      "period": 2.4
+     }
+    },
+    {
+     "id": "s10t",
+     "x": 460,
+     "y": 780,
+     "svg": "<g stroke='#141218' stroke-width='5' stroke-linejoin='round'><path d='M-50 -20 L50 -20 L0 60 Z' fill='#FF6B6B'/><ellipse cx='0' cy='-20' rx='50' ry='14' fill='#FFB547'/><rect x='-5' y='-60' width='10' height='40' fill='#6B4A3A'/></g>",
+     "scale": 0.8,
+     "anim": {
+      "sway": 14,
+      "period": 0.5
+     }
+    },
+    {
+     "id": "s10v",
+     "x": 270,
+     "y": 330,
+     "svg": "<circle r='13' fill='#F4F1FF'/><circle r='34' fill='#9BF6FF' opacity='.3'/>",
+     "scale": 1.4,
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": "called Vega",
+       "opacity": 1,
+       "dur": 0.3,
+       "ease": "back",
+       "sfx": "chime"
+      }
+     ],
+     "anim": {
+      "pulse": 0.2,
+      "period": 0.9
+     }
+    }
+   ]
+  },
+  {
+   "start": "Year fifty thousand",
+   "bg": "day_park",
+   "camera": "pan_right",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 0.8,
+     "opacity": 0.6,
+     "y0": 120
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 80,
+     "y": 815,
+     "scale": 1.0,
+     "pose": "walk_a",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "Year fifty thousand",
+       "x": 470,
+       "dur": 5.0,
+       "cycle": "walk",
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "id": "g0",
+     "char": "extra",
+     "shirt": "#FF6B6B",
+     "x": 40,
+     "y": 815,
+     "scale": 0.55,
+     "pose": "walk_a",
+     "keys": [
+      {
+       "at": "Year fifty thousand",
+       "x": 420,
+       "dur": 5.0,
+       "cycle": "walk",
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "id": "g1",
+     "char": "extra",
+     "shirt": "#FFD27A",
+     "x": -8,
+     "y": 815,
+     "scale": 0.55,
+     "pose": "walk_a",
+     "keys": [
+      {
+       "at": "Year fifty thousand",
+       "x": 372,
+       "dur": 5.0,
+       "cycle": "walk",
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "char": "extra",
+     "shirt": "#7FB3FF",
+     "x": -56,
+     "y": 815,
+     "scale": 0.55,
+     "pose": "walk_a",
+     "keys": [
+      {
+       "at": "Year fifty thousand",
+       "x": 324,
+       "dur": 5.0,
+       "cycle": "walk",
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "id": "g3",
+     "char": "extra",
+     "shirt": "#C8FF4D",
+     "x": -104,
+     "y": 815,
+     "scale": 0.55,
+     "pose": "walk_a",
+     "keys": [
+      {
+       "at": "Year fifty thousand",
+       "x": 276,
+       "dur": 5.0,
+       "cycle": "walk",
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "id": "g4",
+     "char": "extra",
+     "shirt": "#F4F1FF",
+     "x": -152,
+     "y": 815,
+     "scale": 0.55,
+     "pose": "walk_a",
+     "keys": [
+      {
+       "at": "Year fifty thousand",
+       "x": 228,
+       "dur": 5.0,
+       "cycle": "walk",
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "id": "g5",
+     "char": "extra",
+     "shirt": "#B388FF",
+     "x": -200,
+     "y": 815,
+     "scale": 0.55,
+     "pose": "walk_a",
+     "keys": [
+      {
+       "at": "Year fifty thousand",
+       "x": 180,
+       "dur": 5.0,
+       "cycle": "walk",
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "id": "g6",
+     "char": "extra",
+     "shirt": "#FFB547",
+     "x": -248,
+     "y": 815,
+     "scale": 0.55,
+     "pose": "walk_a",
+     "keys": [
+      {
+       "at": "Year fifty thousand",
+       "x": 132,
+       "dur": 5.0,
+       "cycle": "walk",
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "id": "g7",
+     "char": "extra",
+     "shirt": "#9BF6FF",
+     "x": -296,
+     "y": 815,
+     "scale": 0.55,
+     "pose": "walk_a",
+     "keys": [
+      {
+       "at": "Year fifty thousand",
+       "x": 84,
+       "dur": 5.0,
+       "cycle": "walk",
+       "ease": "linear"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Except it's gone",
+   "bg": "dusk",
+   "camera": "zoom_in",
+   "zoom": 1.2,
+   "cx": 300,
+   "cy": 660,
+   "transition": "cut",
+   "props": "<path d='M0 560 L300 560 L300 960 L0 960 Z' fill='#7A6A58' stroke='#141218' stroke-width='6'/><path d='M0 545 L300 545 L300 575 L0 575 Z' fill='#5B9BFF' stroke='#141218' stroke-width='5'/><path d='M300 820 L540 820 L540 960 L300 960 Z' fill='#5B9BFF' stroke='#141218' stroke-width='5'/><path d='M0 545 L0 500 Q60 480 120 505 L120 545 Z' fill='#3FAE6A' stroke='#141218' stroke-width='5'/>",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 16,
+     "color": "#C9C4D9"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s12d",
+     "x": 318,
+     "y": 690,
+     "svg": "<path d='M-24 -130 L-30 130 L30 130 L18 -130 Z' fill='#6A5A48' stroke='#141218' stroke-width='5'/><path d='M-10 -60 L6 -40 M-4 20 L12 40' stroke='#4A3E32' stroke-width='4'/>"
+    },
+    {
+     "id": "s12w",
+     "x": 318,
+     "y": 690,
+     "svg": "<rect x='-30' y='-130' width='60' height='260' fill='#9BF6FF' stroke='#141218' stroke-width='5'/><path d='M-18 -120 L-18 120' stroke='#E8FBFF' stroke-width='4' stroke-dasharray='20 16'/><path d='M-6 -120 L-6 120' stroke='#E8FBFF' stroke-width='4' stroke-dasharray='20 16'/><path d='M6 -120 L6 120' stroke='#E8FBFF' stroke-width='4' stroke-dasharray='20 16'/><path d='M18 -120 L18 120' stroke='#E8FBFF' stroke-width='4' stroke-dasharray='20 16'/>",
+     "front": true,
+     "anim": {
+      "flicker": 0.15,
+      "period": 0.15
+     },
+     "keys": [
+      {
+       "at": "Except it's gone+0.2",
+       "opacity": 0,
+       "y": 760,
+       "dur": 0.5,
+       "stop_anim": true
+      }
+     ]
+    },
+    {
+     "id": "s12s",
+     "x": 150,
+     "y": 600,
+     "svg": "<rect x='-6' y='-120' width='12' height='120' fill='#6B4A3A' stroke='#141218' stroke-width='4'/><g stroke='#141218' stroke-width='5'><rect x='-100' y='-170' width='200' height='56' rx='10' fill='#FFD27A'/></g><text x='0' y='-132' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='22' fill='#141218'>NIAGARA FALLS</text>",
+     "scale": 0.9,
+     "anim": {
+      "sway": 3,
+      "period": 2.0
+     }
+    }
+   ]
+  },
+  {
+   "start": "The falls eat",
+   "bg": "void",
+   "camera": "pan_right",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 30
+    }
+   ],
+   "props": "<path d='M0 620 L540 620 L540 960 L0 960 Z' fill='#5E5040' stroke='#141218' stroke-width='6'/><path d='M400 590 Q470 570 540 590 L540 620 L400 620 Z' fill='#5B9BFF' stroke='#141218' stroke-width='5'/><g transform='translate(430 670)'><text x='0' y='0' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='24' fill='#9BF6FF' stroke='#141218' stroke-width='3' paint-order='stroke'>LAKE ERIE</text></g>",
+   "objects": [
+    {
+     "id": "s13c",
+     "x": 140,
+     "y": 600,
+     "svg": "<path d='M0 0 L0 300 L-640 300 L-640 0 Z' fill='#7A6A58' stroke='#141218' stroke-width='6'/><path d='M-640 -12 L0 -12 L0 4 L-640 4 Z' fill='#5B9BFF'/>",
+     "keys": [
+      {
+       "at": "a little every year",
+       "x": 400,
+       "dur": 5.0,
+       "ease": "inout"
+      }
+     ]
+    },
+    {
+     "id": "s13a",
+     "x": 150,
+     "y": 540,
+     "svg": "<path d='M0 0 L130 0' stroke='#C8FF4D' stroke-width='7' stroke-dasharray='16 10'/><path d='M126 -16 L150 0 L126 16 Z' fill='#C8FF4D' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "pulse": 0.08,
+      "period": 0.6
+     },
+     "keys": [
+      {
+       "at": "a little every year",
+       "x": 250,
+       "dur": 5.0,
+       "ease": "inout"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Year one hundred thousand",
+   "bg": "space",
+   "camera": "zoom_in",
+   "zoom": 1.3,
+   "cx": 210,
+   "cy": 400,
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 50
+    }
+   ],
+   "props": "<path d='M190 360 L245 540' stroke='#9BF6FF' stroke-width='3' opacity='.55'/><path d='M350 370 L305 520' stroke='#9BF6FF' stroke-width='3' opacity='.55'/><path d='M245 540 L275 530' stroke='#9BF6FF' stroke-width='3' opacity='.55'/><path d='M275 530 L305 520' stroke='#9BF6FF' stroke-width='3' opacity='.55'/><path d='M245 540 L210 700' stroke='#9BF6FF' stroke-width='3' opacity='.55'/><path d='M305 520 L370 690' stroke='#9BF6FF' stroke-width='3' opacity='.55'/><path d='M190 360 L270 300' stroke='#9BF6FF' stroke-width='3' opacity='.55'/><path d='M350 370 L270 300' stroke='#9BF6FF' stroke-width='3' opacity='.55'/><circle cx='350' cy='370' r='7' fill='#F4F1FF'/><circle cx='245' cy='540' r='7' fill='#F4F1FF'/><circle cx='275' cy='530' r='7' fill='#F4F1FF'/><circle cx='305' cy='520' r='7' fill='#F4F1FF'/><circle cx='210' cy='700' r='7' fill='#F4F1FF'/><circle cx='370' cy='690' r='7' fill='#F4F1FF'/><circle cx='270' cy='300' r='7' fill='#F4F1FF'/>",
+   "objects": [
+    {
+     "id": "s14b",
+     "x": 190,
+     "y": 360,
+     "svg": "<circle r='16' fill='#FF6B6B' stroke='#141218' stroke-width='3'/><circle r='34' fill='#FF6B6B' opacity='.3'/>",
+     "anim": {
+      "pulse": 0.18,
+      "period": 0.8
+     },
+     "keys": [
+      {
+       "at": "the giant red star",
+       "scale": 1.6,
+       "dur": 1.2
+      },
+      {
+       "at": "explode",
+       "opacity": 0,
+       "dur": 0.1
+      }
+     ]
+    },
+    {
+     "id": "s14x",
+     "x": 190,
+     "y": 360,
+     "svg": "<circle r='70' fill='#FFFFFF'/><circle r='130' fill='#FFE9A8' opacity='.5'/><circle r='220' fill='#9BF6FF' opacity='.18'/><path d='M0 0 L260 0' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L225 130' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L130 225' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L0 260' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L-130 225' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L-225 130' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L-260 0' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L-225 -130' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L-130 -225' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L-0 -260' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L130 -225' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L225 -130' stroke='#F4F1FF' stroke-width='6' opacity='.5'/>",
+     "opacity": 0,
+     "scale": 0.2,
+     "front": true,
+     "keys": [
+      {
+       "at": "explode",
+       "opacity": 1,
+       "scale": 1.3,
+       "dur": 0.4,
+       "ease": "out",
+       "sfx": "boom"
+      }
+     ],
+     "anim": {
+      "spin": 20
+     }
+    }
+   ]
+  },
+  {
+   "start": "so bright it cast",
+   "bg": "forest",
+   "camera": "push",
+   "transition": "flash",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 440,
+     "y": 120,
+     "spin": 6,
+     "opacity": 0.25,
+     "color": "#F4F1FF"
+    },
+    {
+     "type": "dust",
+     "n": 12,
+     "color": "#F4F1FF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s15l",
+     "x": 440,
+     "y": 120,
+     "svg": "<circle r='70' fill='#FFFFFF'/><circle r='130' fill='#FFE9A8' opacity='.5'/><circle r='220' fill='#9BF6FF' opacity='.18'/><path d='M0 0 L260 0' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L225 130' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L130 225' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L0 260' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L-130 225' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L-225 130' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L-260 0' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L-225 -130' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L-130 -225' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L-0 -260' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L130 -225' stroke='#F4F1FF' stroke-width='6' opacity='.5'/><path d='M0 0 L225 -130' stroke='#F4F1FF' stroke-width='6' opacity='.5'/>",
+     "scale": 0.35,
+     "anim": {
+      "pulse": 0.1,
+      "period": 1.0
+     }
+    }
+   ],
+   "props": "<g transform='translate(300 822)'><path d='M0 0 L-60 6 L-360 40 L-360 20 L-60 -4 Z' fill='#0A0A12' opacity='.7'/></g>",
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 300,
+     "y": 820,
+     "scale": 1.1,
+     "pose": "point",
+     "face": "shocked",
+     "look": 0.5,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "start": "Year three hundred thousand",
+   "bg": "desert",
+   "camera": "pan_left",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "embers",
+     "n": 22,
+     "color": "#FFB547"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s16f",
+     "x": 270,
+     "y": 832,
+     "svg": "<g stroke='#141218' stroke-width='5' stroke-linejoin='round'><path d='M-30 0 Q-40 -50 0 -90 Q40 -50 30 0 Z' fill='#FF6B6B'/><path d='M-16 0 Q-20 -30 0 -56 Q20 -30 16 0 Z' fill='#FFD27A'/><rect x='-50' y='-6' width='100' height='14' rx='6' fill='#6B4A3A'/></g>",
+     "front": true,
+     "anim": {
+      "flicker": 0.3,
+      "pulse": 0.08,
+      "period": 0.3
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "p0",
+     "char": "extra",
+     "shirt": "#A0785A",
+     "x": 110,
+     "y": 830,
+     "scale": 0.95,
+     "pose": "sit",
+     "face": "neutral",
+     "flip": false
+    },
+    {
+     "id": "p1",
+     "char": "extra",
+     "shirt": "#A0785A",
+     "x": 180,
+     "y": 830,
+     "scale": 0.95,
+     "pose": "crouch",
+     "face": "neutral",
+     "flip": false
+    },
+    {
+     "id": "p2",
+     "char": "extra",
+     "shirt": "#A0785A",
+     "x": 380,
+     "y": 830,
+     "scale": 0.95,
+     "pose": "sit",
+     "face": "neutral",
+     "flip": true
+    },
+    {
+     "id": "p3",
+     "char": "extra",
+     "shirt": "#A0785A",
+     "x": 450,
+     "y": 830,
+     "scale": 0.95,
+     "pose": "point",
+     "face": "neutral",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "start": "You've now lived longer",
+   "bg": "void",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 2.0,
+   "transition": "flash",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 600,
+     "spin": 12,
+     "opacity": 0.18,
+     "color": "#FFD27A"
+    },
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 600,
+     "r": 60,
+     "period": 1.0
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 790,
+     "scale": 1.2,
+     "pose": "idle",
+     "face": "shocked",
+     "shadow": false
+    }
+   ]
+  },
+  {
+   "start": "Year seven hundred thousand",
+   "bg": "void",
+   "camera": "zoom_in",
+   "zoom": 1.25,
+   "cx": 270,
+   "cy": 600,
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 600,
+     "r": 140,
+     "period": 1.4,
+     "color": "#B388FF"
+    },
+    {
+     "type": "dust",
+     "n": 12
+    }
+   ],
+   "objects": [
+    {
+     "id": "s18c",
+     "x": 270,
+     "y": 600,
+     "svg": "<circle r='130' fill='#F4F1FF' stroke='#141218' stroke-width='8'/><circle r='112' fill='none' stroke='#C9C4D9' stroke-width='4'/><text x='0' y='-76' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='40' fill='#141218'>N</text><text x='0' y='106' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='40' fill='#141218'>S</text><text x='-92' y='14' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='34' fill='#141218'>W</text><text x='92' y='14' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='34' fill='#141218'>E</text>",
+     "scale": 1.2
+    },
+    {
+     "id": "s18n",
+     "x": 270,
+     "y": 600,
+     "svg": "<path d='M0 -96 L16 0 L-16 0 Z' fill='#FF6B6B' stroke='#141218' stroke-width='4'/><path d='M0 96 L16 0 L-16 0 Z' fill='#5B6C8F' stroke='#141218' stroke-width='4'/><circle r='10' fill='#141218'/>",
+     "scale": 1.2,
+     "anim": {
+      "spin": 540
+     },
+     "keys": [
+      {
+       "at": "points south",
+       "opacity": 0,
+       "dur": 0.05,
+       "stop_anim": true
+      }
+     ]
+    },
+    {
+     "id": "s18m",
+     "x": 270,
+     "y": 600,
+     "svg": "<path d='M0 -96 L16 0 L-16 0 Z' fill='#FF6B6B' stroke='#141218' stroke-width='4'/><path d='M0 96 L16 0 L-16 0 Z' fill='#5B6C8F' stroke='#141218' stroke-width='4'/><circle r='10' fill='#141218'/>",
+     "scale": 1.2,
+     "rot": 180,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "points south",
+       "opacity": 1,
+       "dur": 0.05,
+       "sfx": "click"
+      }
+     ],
+     "anim": {
+      "sway": 4,
+      "period": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "start": "because the planet's magnetic",
+   "bg": "earth_orbit",
+   "camera": "drift",
+   "transition": "cut",
+   "fx": [
+    "stars",
+    "glitch"
+   ],
+   "objects": [
+    {
+     "id": "s19f",
+     "x": 270,
+     "y": 520,
+     "svg": "<ellipse cx='-60' cy='0' rx='60' ry='110' fill='none' stroke='#B388FF' stroke-width='4' opacity='.7'/><ellipse cx='60' cy='0' rx='60' ry='110' fill='none' stroke='#B388FF' stroke-width='4' opacity='.7'/><ellipse cx='-88' cy='0' rx='88' ry='150' fill='none' stroke='#B388FF' stroke-width='4' opacity='.7'/><ellipse cx='88' cy='0' rx='88' ry='150' fill='none' stroke='#B388FF' stroke-width='4' opacity='.7'/><ellipse cx='-116' cy='0' rx='116' ry='190' fill='none' stroke='#B388FF' stroke-width='4' opacity='.7'/><ellipse cx='116' cy='0' rx='116' ry='190' fill='none' stroke='#B388FF' stroke-width='4' opacity='.7'/>",
+     "anim": {
+      "pulse": 0.06,
+      "period": 1.0
+     }
+    },
+    {
+     "id": "s19e",
+     "x": 270,
+     "y": 520,
+     "svg": "<circle r='120' fill='#5B9BFF' stroke='#141218' stroke-width='7'/><path d='M-70 -40 Q-30 -80 20 -50 Q10 -10 -40 0 Q-80 -10 -70 -40 Z' fill='#3FAE6A' stroke='#141218' stroke-width='4'/><path d='M30 30 Q70 10 90 50 Q60 90 20 70 Z' fill='#3FAE6A' stroke='#141218' stroke-width='4'/><path d='M-90 50 Q-60 40 -50 70 Q-70 90 -95 75 Z' fill='#3FAE6A' stroke='#141218' stroke-width='4'/><path d='M50 -90 Q80 -80 85 -50 Q60 -55 45 -70 Z' fill='#3FAE6A' stroke='#141218' stroke-width='4'/>",
+     "scale": 0.8,
+     "anim": {
+      "spin": 30
+     }
+    },
+    {
+     "id": "s19n",
+     "x": 270,
+     "y": 360,
+     "svg": "<text x='0' y='0' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='48' fill='#FF6B6B' stroke='#141218' stroke-width='3' paint-order='stroke'>N</text>",
+     "front": true,
+     "keys": [
+      {
+       "at": "flips over",
+       "y": 700,
+       "dur": 0.6,
+       "ease": "inout"
+      }
+     ]
+    },
+    {
+     "id": "s19s",
+     "x": 270,
+     "y": 700,
+     "svg": "<text x='0' y='0' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='48' fill='#7FB3FF' stroke='#141218' stroke-width='3' paint-order='stroke'>S</text>",
+     "front": true,
+     "keys": [
+      {
+       "at": "flips over",
+       "y": 360,
+       "dur": 0.6,
+       "ease": "inout"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Year one million",
+   "bg": "sky",
+   "camera": "tilt_down",
+   "from_y": 380,
+   "to_y": 560,
+   "zoom": 1.2,
+   "transition": "flash",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 0.6,
+     "opacity": 0.7,
+     "y0": 300
+    }
+   ],
+   "objects": [
+    {
+     "id": "s20c",
+     "x": 270,
+     "y": 640,
+     "svg": "<circle r='70' fill='#F4F1FF' stroke='#141218' stroke-width='7'/><path d='M60 0 L50 0' stroke='#141218' stroke-width='4'/><path d='M52 30 L43 25' stroke='#141218' stroke-width='4'/><path d='M30 52 L25 43' stroke='#141218' stroke-width='4'/><path d='M0 60 L0 50' stroke='#141218' stroke-width='4'/><path d='M-30 52 L-25 43' stroke='#141218' stroke-width='4'/><path d='M-52 30 L-43 25' stroke='#141218' stroke-width='4'/><path d='M-60 0 L-50 0' stroke='#141218' stroke-width='4'/><path d='M-52 -30 L-43 -25' stroke='#141218' stroke-width='4'/><path d='M-30 -52 L-25 -43' stroke='#141218' stroke-width='4'/><path d='M-0 -60 L-0 -50' stroke='#141218' stroke-width='4'/><path d='M30 -52 L25 -43' stroke='#141218' stroke-width='4'/><path d='M52 -30 L43 -25' stroke='#141218' stroke-width='4'/>",
+     "scale": 1.3
+    },
+    {
+     "id": "s20h",
+     "x": 270,
+     "y": 640,
+     "svg": "<path d='M0 6 L0 -54' stroke='#FF6B6B' stroke-width='6' stroke-linecap='round'/><circle r='7' fill='#141218'/>",
+     "scale": 1.3,
+     "anim": {
+      "spin": 240
+     },
+     "keys": [
+      {
+       "at": "twenty seconds",
+       "stop_anim": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "And people stare",
+   "bg": "future_city",
+   "camera": "pan_right",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "embers",
+     "n": 12,
+     "color": "#9BF6FF"
+    }
+   ],
+   "actors": [
+    {
+     "id": "u0",
+     "char": "extra",
+     "shirt": "#9BF6FF",
+     "x": 80,
+     "y": 815,
+     "scale": 1.3,
+     "pose": "point",
+     "face": "shocked",
+     "flip": false
+    },
+    {
+     "id": "u1",
+     "char": "extra",
+     "shirt": "#B388FF",
+     "x": 450,
+     "y": 815,
+     "scale": 1.3,
+     "pose": "point",
+     "face": "shocked",
+     "flip": true
+    },
+    {
+     "id": "u2",
+     "char": "extra",
+     "shirt": "#C8FF4D",
+     "x": 390,
+     "y": 815,
+     "scale": 1.3,
+     "pose": "think",
+     "face": "shocked",
+     "flip": true
+    },
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 250,
+     "y": 815,
+     "scale": 0.95,
+     "pose": "idle",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "humans look just",
+       "pose": "shrug",
+       "face": "worried",
+       "dur": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "and you're the last original",
+   "bg": "night_city",
+   "camera": "reveal",
+   "focus": "hero",
+   "zoom": 2.4,
+   "transition": "cut",
+   "fx": [
+    "stars",
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 640,
+     "r": 60,
+     "period": 1.6,
+     "color": "#FFD27A"
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 815,
+     "scale": 1.15,
+     "pose": "idle",
+     "face": "sad",
+     "keys": [
+      {
+       "at": "last original one",
+       "face": "smug",
+       "pose": "shrug",
+       "dur": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "void",
+   "camera": "push",
+   "transition": "zoom",
+   "fx": [
+    "stars",
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 640,
+     "spin": 10,
+     "opacity": 0.12,
+     "color": "#9BF6FF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s23g",
+     "x": 270,
+     "y": 640,
+     "svg": "<circle r='120' fill='#5B9BFF' stroke='#141218' stroke-width='7'/><path d='M-70 -40 Q-30 -80 20 -50 Q10 -10 -40 0 Q-80 -10 -70 -40 Z' fill='#3FAE6A' stroke='#141218' stroke-width='4'/><path d='M30 30 Q70 10 90 50 Q60 90 20 70 Z' fill='#3FAE6A' stroke='#141218' stroke-width='4'/><path d='M-90 50 Q-60 40 -50 70 Q-70 90 -95 75 Z' fill='#3FAE6A' stroke='#141218' stroke-width='4'/><path d='M50 -90 Q80 -80 85 -50 Q60 -55 45 -70 Z' fill='#3FAE6A' stroke='#141218' stroke-width='4'/>",
+     "anim": {
+      "spin": 40
+     }
+    },
+    {
+     "id": "s23o",
+     "x": 270,
+     "y": 640,
+     "svg": "<g transform='translate(0 -250)'><circle r='34' fill='#FFD27A' stroke='#141218' stroke-width='5'/><circle r='50' fill='#FFD27A' opacity='.25'/></g><g transform='translate(0 250)'><circle r='22' fill='#FFE9A8' stroke='#141218' stroke-width='4'/><circle cx='-6' cy='-4' r='5' fill='#F0D58A'/><circle cx='7' cy='7' r='4' fill='#F0D58A'/></g>",
+     "anim": {
+      "spin": 160
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 522,
+     "scale": 0.5,
+     "pose": "cheer",
+     "face": "happy",
+     "shadow": false
+    },
+    {
+     "id": "s23k0",
+     "char": "extra",
+     "shirt": "#FFD27A",
+     "x": 212,
+     "y": 537,
+     "scale": 0.3,
+     "rot": -29,
+     "pose": "wave",
+     "face": "happy",
+     "shadow": false,
+     "flip": false
+    },
+    {
+     "id": "s23k1",
+     "char": "extra",
+     "shirt": "#C8FF4D",
+     "x": 234,
+     "y": 528,
+     "scale": 0.3,
+     "rot": -17,
+     "pose": "wave",
+     "face": "happy",
+     "shadow": false,
+     "flip": false
+    },
+    {
+     "id": "s23k2",
+     "char": "extra",
+     "shirt": "#FF6B6B",
+     "x": 306,
+     "y": 528,
+     "scale": 0.3,
+     "rot": 17,
+     "pose": "wave",
+     "face": "happy",
+     "shadow": false,
+     "flip": true
+    },
+    {
+     "id": "s23k3",
+     "char": "extra",
+     "shirt": "#B388FF",
+     "x": 328,
+     "y": 537,
+     "scale": 0.3,
+     "rot": 29,
+     "pose": "wave",
+     "face": "happy",
+     "shadow": false,
+     "flip": true
+    }
+   ],
+   "start": "School trips"
   }
  ],
- "hud": []
+ "hud": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "until": "You never get sick",
+   "text": "1,000,000 YEARS?",
+   "color": "#9BF6FF",
+   "size": 80,
+   "top": 150,
+   "captions": false,
+   "small": "WHAT IF YOU LIVED"
+  },
+  {
+   "type": "marker",
+   "at": "Year one hundred",
+   "until": "Everyone you grew up",
+   "label": "YEAR",
+   "text": "100",
+   "color": "#9BF6FF"
+  },
+  {
+   "type": "marker",
+   "at": "Year one thousand",
+   "until": "people speak",
+   "label": "YEAR",
+   "text": "1,000",
+   "color": "#9BF6FF"
+  },
+  {
+   "type": "title",
+   "at": "Then you learn forty",
+   "until": "Year twelve thousand",
+   "text": "40 LANGUAGES",
+   "color": "#C8FF4D",
+   "size": 84,
+   "top": 160,
+   "captions": true
+  },
+  {
+   "type": "marker",
+   "at": "Year twelve thousand",
+   "until": "You look up",
+   "label": "YEAR",
+   "text": "12,000",
+   "color": "#9BF6FF"
+  },
+  {
+   "type": "title",
+   "at": "called Vega",
+   "until": "Year fifty thousand",
+   "text": "VEGA",
+   "color": "#9BF6FF",
+   "size": 104,
+   "top": 160,
+   "captions": true,
+   "small": "THE NEW NORTH STAR"
+  },
+  {
+   "type": "marker",
+   "at": "Year fifty thousand",
+   "until": "you take your",
+   "label": "YEAR",
+   "text": "50,000",
+   "color": "#9BF6FF"
+  },
+  {
+   "type": "title",
+   "at": "and scientists expect",
+   "until": "Year one hundred thousand",
+   "text": "LAKE ERIE",
+   "color": "#C8FF4D",
+   "size": 84,
+   "top": 160,
+   "captions": true,
+   "small": "NIAGARA REACHES",
+   "sub": "IN ~50,000 YEARS"
+  },
+  {
+   "type": "marker",
+   "at": "Year one hundred thousand",
+   "until": "Somewhere along",
+   "label": "YEAR",
+   "text": "100,000",
+   "color": "#FFB547"
+  },
+  {
+   "type": "title",
+   "at": "explode",
+   "until": "Year three hundred thousand",
+   "text": "BETELGEUSE",
+   "color": "#FF6B6B",
+   "size": 66,
+   "top": 160,
+   "captions": true,
+   "small": "SUPERNOVA"
+  },
+  {
+   "type": "marker",
+   "at": "Year three hundred thousand",
+   "until": "Here's the number",
+   "label": "YEAR",
+   "text": "300,000",
+   "color": "#FFB547"
+  },
+  {
+   "type": "compare",
+   "at": "You've now lived longer",
+   "until": "Year seven hundred thousand",
+   "label": "YEARS ALIVE · COMPARE",
+   "a": [
+    "All of humanity",
+    "300,000",
+    0.3
+   ],
+   "b": [
+    "You",
+    "1,000,000",
+    1.0
+   ]
+  },
+  {
+   "type": "marker",
+   "at": "Year seven hundred thousand",
+   "until": "One morning",
+   "label": "YEAR",
+   "text": "700,000",
+   "color": "#B388FF"
+  },
+  {
+   "type": "marker",
+   "at": "Year one million",
+   "until": "Even the day",
+   "label": "YEAR",
+   "text": "1,000,000",
+   "color": "#C8FF4D",
+   "size": 88
+  },
+  {
+   "type": "title",
+   "at": "about twenty seconds",
+   "until": "And people stare",
+   "text": "+20 SECONDS",
+   "color": "#FFD27A",
+   "size": 90,
+   "top": 160,
+   "captions": true,
+   "small": "EVERY DAY IS NOW"
+  },
+  {
+   "type": "title",
+   "at": "the last original",
+   "until": "School trips",
+   "text": "LAST ORIGINAL HUMAN",
+   "color": "#FFD27A",
+   "size": 60,
+   "top": 160,
+   "captions": true
+  }
+ ],
+ "accent": "#9BF6FF",
+ "show_ep": false,
+ "thumbnail": "explode+0.35",
+ "highlights": {
+  "a million years": "amber",
+  "forty more": "green",
+  "Vega": "green",
+  "Lake Erie": "green",
+  "Betelgeuse": "amber",
+  "our entire species": "amber",
+  "points south": "green",
+  "twenty seconds": "green",
+  "last original": "amber"
+ },
+ "music": [
+  {
+   "track": "music/the-forest-awakes.mp3",
+   "at": 0
+  },
+  {
+   "track": "music/ominosity.mp3",
+   "at": "Year one hundred thousand"
+  },
+  {
+   "track": "music/home.mp3",
+   "at": "And people stare"
+  }
+ ],
+ "music_db_below_voice": 20,
+ "shakes": [
+  {
+   "at": "Except it's gone+0.2",
+   "amp": 12,
+   "dur": 0.4
+  },
+  {
+   "at": "explode",
+   "amp": 16,
+   "dur": 0.6
+  },
+  {
+   "at": "flips over",
+   "amp": 10,
+   "dur": 0.4,
+   "sfx": "glitch"
+  }
+ ],
+ "flashes": [
+  {
+   "at": "explode",
+   "dur": 0.18,
+   "color": "#fff"
+  },
+  {
+   "at": "Year one million",
+   "dur": 0.15,
+   "color": "#fff"
+  }
+ ]
 }

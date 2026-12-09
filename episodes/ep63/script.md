@@ -3,7 +3,7 @@ ALT TITLES: What If You Lived a Million Years? / What If You Never Died?
 LANE: TIME
 SHAPE: B (timeline)
 ENDING: twist
-LENGTH: 309 words, est. 110 s
+LENGTH: 309 words, voiced 82.7 s
 CAST: hero only (plus crowds of extras)
 
 SCRIPT:
