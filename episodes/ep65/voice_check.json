@@ -1,0 +1,116 @@
+[
+ {
+  "text": "What if the Moon disappeared...",
+  "heard": "What if the moon disappeared?",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "right in the middle of a full moon?",
+  "heard": "right in the middle of a full moon.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "One blink, and there's a hole in the sky where it used to be.",
+  "heard": "One blink and there's a hole in the sky where it used to be.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "The first thing you'd notice isn't the dark.",
+  "heard": "The first thing you notice isn't the dark.",
+  "recall": 0.88,
+  "ok": true
+ },
+ {
+  "text": "It's the ocean.",
+  "heard": "It's the ocean.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "The Moon does most of the pulling that makes our tides, so overnight, they shrink to less than half.",
+  "heard": "The moon does most of the pulling that makes our tides, so overnight they shrink to less than half.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "Harbors that used to fill and drain twice a day barely move.",
+  "heard": "Harbors that used to fill and drain twice a day barely move.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "On the reefs, many corals time their spawning by moonlight, and now that clock is broken.",
+  "heard": "On the reefs, many corals time they're spawning by moonlight, and now that clock is broken.",
+  "recall": 0.94,
+  "ok": true
+ },
+ {
+  "text": "But the scary part is slower.",
+  "heard": "but the scary part is slower.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "The Moon works like a hand steadying a spinning top, keeping Earth's tilt in place.",
+  "heard": "The Moon works like a hand studying a spinning top, keeping Earth tilt in place.",
+  "recall": 0.93,
+  "ok": true
+ },
+ {
+  "text": "Without it, over millions of years, Earth could start to wobble, turning gentle seasons into brutal ones.",
+  "heard": "Without it, over millions of years, Earth could start to wobble, turning gentle seasons into brutal ones.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "And here's the twist...",
+  "heard": "And here's the twist.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "the Moon is already leaving.",
+  "heard": "The Moon is already leaving.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "Three point eight centimeters every year, about as fast as your fingernails grow.",
+  "heard": "3.8 centimeters every year, about as fast as your fingernails grow.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "When dinosaurs were alive, it was closer, and a day was only about twenty three and a half hours long.",
+  "heard": "When dinosaurs were alive, it was closer, and a day was only about 23 and a half hours long.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "In roughly six hundred million years, it will drift too far to ever cover the Sun in an eclipse again.",
+  "heard": "In roughly 600 million years, it will drift too far to ever cover the sun in an eclipse again.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "So the Moon won't vanish in a blink.",
+  "heard": "So the moon won't vanish in a blink.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "It's sneaking away...",
+  "heard": "It's sneaking away.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "one fingernail at a time.",
+  "heard": "one fingernail at a time.",
+  "recall": 1.0,
+  "ok": true
+ }
+]

@@ -2675,5 +2675,24 @@
    "doc_id": "1bv-9vcsQz7Y68aWlfeKgJ3I8z3VLKeNY1GQ3NGj9W9w",
    "doc_link": "https://docs.google.com/document/d/1bv-9vcsQz7Y68aWlfeKgJ3I8z3VLKeNY1GQ3NGj9W9w/edit"
   }
+ },
+ {
+  "ep": 65,
+  "v": 2,
+  "title": "What If the Moon Disappeared?",
+  "lane": "WORLD",
+  "shape": "D twist",
+  "ending": "twist",
+  "duration_s": 61.5,
+  "status": "rendered",
+  "video": "videos/ep65.mp4",
+  "rendered_at": "2026-12-09T20:03:37Z",
+  "critic": "REVISE 7.0 (premise 6, hook 8, momentum 7, surprise 6, clarity 8, visual 7, ending 7, freshness 5, accuracy 8, length 8); one revision applied",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  },
+  "batch": true,
+  "voice": "kokoro fallback (Qwen job stuck in install)"
  }
 ]
