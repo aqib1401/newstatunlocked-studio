@@ -7,5 +7,7 @@
  "elevenlabs_model": "eleven_v4",
  "kokoro_voice_note": "Fallback voice. Sentences voiced one at a time with set pauses (engine/nsu_voice.py).",
  "qwen_note": "Chosen by Aqib Nov 23: Qwen3-TTS 0.6B Base cloned from voice/ref_liam.wav (Apache-2.0), voiced as ONE take of the whole script on free GitHub Actions (.github/workflows/voice.yml + tools/voice_job.py). Fallback: kokoro am_liam locally.",
- "qwen_speed": 1.0
+ "qwen_speed": 1.0,
+ "drive_folder_id": "15VFG_POAmD0Q-qwIWwV7vRe2E4d26Rqs",
+ "drive_folder_link": "https://drive.google.com/drive/folders/15VFG_POAmD0Q-qwIWwV7vRe2E4d26Rqs"
 }
