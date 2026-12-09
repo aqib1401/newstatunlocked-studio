@@ -2795,5 +2795,23 @@
    "doc_id": "1M5svKdxQhj7cFbR8Pn10SnxE2ffKw0rBH4YZ9HvkK1c",
    "doc_link": "https://docs.google.com/document/d/1M5svKdxQhj7cFbR8Pn10SnxE2ffKw0rBH4YZ9HvkK1c/edit"
   }
+ },
+ {
+  "ep": 69,
+  "v": 2,
+  "title": "What If You Could Speak Every Language?",
+  "lane": "MIND",
+  "shape": "C spiral",
+  "ending": "punchline",
+  "duration_s": 51.7,
+  "status": "rendered",
+  "video": "videos/ep69.mp4",
+  "rendered_at": "2026-12-09T23:54:00Z",
+  "critic": "REVISE 6.7 (draft) -> one rewrite applied",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  },
+  "batch": true
  }
 ]

@@ -1560,12 +1560,13 @@
  {
   "id": 99,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Could Speak Every Language?",
   "lane": "MIND",
   "premise": "You wake up fluent in all seven thousand languages on Earth.",
   "science": "About seven thousand languages are spoken today, and many have only a handful of living speakers.",
-  "twist": "The last speaker of a dying language finally has someone to talk to."
+  "twist": "The last speaker of a dying language finally has someone to talk to.",
+  "ep": 69
  },
  {
   "id": 100,
