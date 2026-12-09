@@ -1,0 +1,11 @@
+{
+ "ep": 65,
+ "script": "What if the Moon disappeared... right in the middle of a full moon? One blink, and there's a hole in the sky where it used to be. The first thing you'd notice isn't the dark. It's the ocean. The Moon does most of the pulling that makes our tides, so overnight, they shrink to less than half. Harbors that used to fill and drain twice a day barely move. On the reefs, many corals time their spawning by moonlight, and now that clock is broken. But the scary part is slower. The Moon works like a hand steadying a spinning top, keeping Earth's tilt in place. Without it, over millions of years, Earth could start to wobble, turning gentle seasons into brutal ones. And here's the twist... the Moon is already leaving. Three point eight centimeters every year, about as fast as your fingernails grow. When dinosaurs were alive, it was closer, and a day was only about twenty three and a half hours long. In roughly six hundred million years, it will drift too far to ever cover the Sun in an eclipse again. So the Moon won't vanish in a blink. It's sneaking away... one fingernail at a time.",
+ "voiceover": "voiceover.wav",
+ "scenes": [
+  {
+   "bg": "void"
+  }
+ ],
+ "hud": []
+}

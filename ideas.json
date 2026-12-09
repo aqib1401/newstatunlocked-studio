@@ -1366,12 +1366,13 @@
  {
   "id": 81,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If the Moon Disappeared?",
   "lane": "WORLD",
   "premise": "Tonight the Moon vanishes.",
   "science": "Tides would shrink to about a third; the Moon steadies Earth's tilt, so over very long times seasons could swing wildly.",
-  "twist": "The night sky is darker than anyone alive has ever seen it."
+  "twist": "The night sky is darker than anyone alive has ever seen it.",
+  "ep": 65
  },
  {
   "id": 82,
