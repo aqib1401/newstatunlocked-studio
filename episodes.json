@@ -2746,6 +2746,13 @@
    "youtube": null,
    "facebook": null
   },
-  "batch": true
+  "batch": true,
+  "drive": {
+   "at": "2026-12-09T22:01:10Z",
+   "video_id": "1oL1nGp6zvn04STSZAoKTCL1z4BwItghs",
+   "video_link": "https://drive.google.com/file/d/1oL1nGp6zvn04STSZAoKTCL1z4BwItghs/view",
+   "doc_id": "137P7GX3b5pshBfbN75G-EE26IcYiSKAqmVr9wUeVxnU",
+   "doc_link": "https://docs.google.com/document/d/137P7GX3b5pshBfbN75G-EE26IcYiSKAqmVr9wUeVxnU/edit"
+  }
  }
 ]
