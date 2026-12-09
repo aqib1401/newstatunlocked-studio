@@ -1601,12 +1601,13 @@
  {
   "id": 103,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If Every Day Was 100 Hours Long?",
   "lane": "TIME",
   "premise": "Earth slows down and a day lasts a hundred hours.",
   "science": "Your body clock runs on roughly twenty-four hours; long days mean scorching afternoons and freezing nights.",
-  "twist": "Humans start sleeping twice a day, and nobody remembers why we ever didn't."
+  "twist": "Humans start sleeping twice a day, and nobody remembers why we ever didn't.",
+  "ep": 66
  },
  {
   "id": 104,
