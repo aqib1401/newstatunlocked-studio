@@ -2693,6 +2693,13 @@
    "facebook": null
   },
   "batch": true,
-  "voice": "kokoro fallback (Qwen job stuck in install)"
+  "voice": "kokoro fallback (Qwen job stuck in install)",
+  "drive": {
+   "at": "2026-12-09T20:04:17Z",
+   "video_id": "1I0SAWF-ZPrF2jdbWpHtAQvjFnnrZBMMY",
+   "video_link": "https://drive.google.com/file/d/1I0SAWF-ZPrF2jdbWpHtAQvjFnnrZBMMY/view",
+   "doc_id": "1viKDxKh8mGBWuzXtZeTxeXTKLQn5Rcqrfqgr4BCry4Y",
+   "doc_link": "https://docs.google.com/document/d/1viKDxKh8mGBWuzXtZeTxeXTKLQn5Rcqrfqgr4BCry4Y/edit"
+  }
  }
 ]
