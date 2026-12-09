@@ -1,0 +1,20 @@
+{
+ "engine": "qwen3_clone",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+ "ref": "voice/ref_liam.wav",
+ "mode": "passages",
+ "gen_s": 332.5,
+ "full_take_check": {
+  "recall": 0.982,
+  "last_ok": true,
+  "missing": [
+   "papua new guinea"
+  ],
+  "heard": "What if you woke up speaking every language on earth? All 7,000 of them, even the ones almost nobody speaks anymore. Two tourists on the bus whisper about your shoes in Italian, so you answer them in Italian. Then it gets weird. Over 800 of those languages come from just one country, Papa-Enugini, cross one valley there, and the next village speaks something completely different. In the Canary Islands, people talk by whistling and a whistle carries for kilometers across the mountains. So you whistle back in one Australian language, nobody says left or right. They say north, south, east and west. And now your brain always knows where north is, but around four in 10 of those languages are endangered. And some have just one speaker left. So you fly to one small house and say hello to an old woman. in a language nobody has spoken to her in for 30 years. She doesn't cry. She talks for nine hours straight because she has 30 years of gossip to catch up on.",
+  "ok": false
+ },
+ "passages_gen_s": 336.8,
+ "audio_s": 51.3,
+ "total_s": 669.3,
+ "ok": true
+}
