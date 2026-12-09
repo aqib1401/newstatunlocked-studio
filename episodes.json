@@ -2606,13 +2606,17 @@
   "shape": "D twist",
   "ending": "punchline",
   "duration_s": 59.3,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep62.mp4",
   "rendered_at": "2026-12-08T22:49:23Z",
   "critic": "REVISE (avg 6.7), revised once",
   "posted": {
    "youtube": null,
-   "facebook": null
+   "facebook": {
+    "at": "2026-12-09T17:54:00Z",
+    "zernio_post": "6b1995a060bbe22af03600b4",
+    "first_comment": null
+   }
   },
   "drive": {
    "at": "2026-12-09T17:34:53Z",

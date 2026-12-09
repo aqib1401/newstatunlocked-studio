@@ -1655,5 +1655,16 @@
   "premise": "Tonight every insect on Earth vanishes.",
   "science": "Insects pollinate a big share of the crops we eat and break down dead plants and animals.",
   "twist": "The first thing you'd notice is the silence; the last is your empty plate."
+ },
+ {
+  "id": 109,
+  "v": 2,
+  "status": "used",
+  "ep": 63,
+  "title": "What If You Lived 1,000,000 Years?",
+  "lane": "TIME",
+  "premise": "You never age or get sick, and you're awake for a million years.",
+  "science": "Vega becomes the North Star, Niagara reaches Lake Erie, Betelgeuse explodes, humans are only ~300,000 years old, the magnetic field flips, days get ~20 s longer.",
+  "twist": "By the end, you're the last original human: school trips come to see you."
  }
 ]
