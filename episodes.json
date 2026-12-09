@@ -2704,5 +2704,23 @@
    "doc_link": "https://docs.google.com/document/d/1viKDxKh8mGBWuzXtZeTxeXTKLQn5Rcqrfqgr4BCry4Y/edit"
   },
   "length_bucket": "60-99 s"
+ },
+ {
+  "ep": 66,
+  "v": 2,
+  "title": "What If Every Day Was 100 Hours Long?",
+  "lane": "TIME",
+  "shape": "C spiral",
+  "ending": "fact",
+  "duration_s": 54.3,
+  "status": "rendered",
+  "video": "videos/ep66.mp4",
+  "rendered_at": "2026-12-09T20:49:03Z",
+  "critic": "REVISE 6.7 (revised once)",
+  "batch": true,
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  }
  }
 ]
