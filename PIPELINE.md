@@ -5,7 +5,7 @@ This file is the complete instruction for each scheduled run. Nobody is watching
 Two runs happen every day at different times. Each run:
 1. **Learns** from the latest numbers.
 2. **Makes one new Short** (idea → script → critic → voice → video) and commits it.
-3. **Publishes one Short per platform** to the New Stat Unlocked YouTube channel and Facebook page through Zernio.
+3. **Delivers**: puts the new video and its upload details in the Google Drive YouTube queue (YouTube is uploaded by hand for now) and publishes one Short to the New Stat Unlocked Facebook page through Zernio.
 
 **You have creative freedom.** The rules below protect variety and quality; inside them, pick the idea, the story shape, the length, the look and the ending that make *this* video the one a stranger can't scroll past. If an idea in the bank is weak, invent a better one. If you think a rule is hurting the videos, follow it anyway this run and say so in the report.
 
@@ -20,6 +20,8 @@ R=/home/claude/newstatunlocked-studio
 cd $R && git config user.name "NSU Studio Bot" && git config user.email "bot@newstatunlocked.local"
 git fetch origin main && git reset --hard origin/main
 ```
+
+**Run lock (several runs can overlap).** Right after the reset, check whether another run is mid-episode: find the highest `epNN` folder in `episodes/`. If it has `voice_request.json` but that episode is not yet in `episodes.json`, and its folder's first commit (`git log --diff-filter=A --format=%cI -- episodes/epNN/voice_request.json | tail -1`) is less than 60 minutes old, another run is building it: **stop now** and end with a one-line report ("another run was in progress"). If it is older than 60 minutes, that run died: delete the folder (`git rm -r`), commit "Clean up abandoned EP NN", push, and carry on (reuse the number).
 
 Read, in this order: `LEARNINGS.md`, `WRITING.md`, `engine/ENGINE_GUIDE.md`. They replace anything you remember about how this channel used to work (no countdowns, no kid-in-danger climax, no purple-room-only videos).
 
@@ -103,29 +105,61 @@ E=$R/episodes/epNN && mkdir -p $E
 
 If the episode can't be rendered after 3 attempts, don't commit a broken episode. Skip to step 5 (publishing still happens) and report the failure.
 
-## 5. Publish (YouTube + Facebook)
+## 5. Deliver (YouTube via Google Drive, Facebook via Zernio)
 
-At most **one video per platform** per run. Platforms are independent: if one fails, still do the other.
+**YouTube is manual for now** (an experiment: does uploading by hand change reach?). Never post to any YouTube channel, through Zernio or anything else. The pipeline puts the videos and their upload details in Google Drive and the owner uploads them himself.
 
-1. **Pick the episode for each platform:** the lowest `ep` with `"v": 2`, `"status"` not `"shelved"`, a video in `videos/`, and nothing posted yet on that platform. If there is none, fall back to the lowest `"status": "reserve"` episode not yet posted there (old v1 videos kept for emergencies).
-2. Video URL: `https://raw.githubusercontent.com/aqib1401/newstatunlocked-studio/main/videos/epNN.mp4`. Check it with `curl -sI` (expect 200); right after a push, retry every 20 s for up to 5 minutes.
-3. Read the episode's `upload.md`. **TITLE = the TITLE line exactly** (short, Title Case). Never use the description's first sentence as the title.
-4. Post with Zernio `posts_create`, `publish_now: true`, the platform's `account_id`, `media_urls`: the video URL.
-   - **YouTube:** `platform: "youtube"`, `title`: TITLE, `content`: the description + a blank line + the hashtags.
-   - **Facebook:** `platform: "facebook"`, `content`: TITLE on the first line, a blank line, the description, then at most 3 hashtags (#whatif #newstatunlocked + one topic tag).
+### 5A. Google Drive queue (every run, every episode not yet there)
+
+Tools: Composio Google Drive (`COMPOSIO_SEARCH_TOOLS` first, then `COMPOSIO_MULTI_EXECUTE_TOOL`): `GOOGLEDRIVE_FIND_FOLDER`, `GOOGLEDRIVE_CREATE_FOLDER`, `GOOGLEDRIVE_UPLOAD_FROM_URL`, `GOOGLEDRIVE_CREATE_FILE_FROM_TEXT`. If Composio reports no active `googledrive` connection, skip 5A (do NOT open a connection link), say so in the report and carry on: the next run picks the episodes up.
+
+1. **Folder:** use `drive_folder_id` from `studio.json`. If it's missing, find the folder named exactly `New Stat Unlocked - YouTube Queue` (create it in My Drive if there is none) and save its id to `studio.json` as `drive_folder_id`.
+2. **Which episodes:** every episode with `"v": 2`, a video in `videos/`, `posted.youtube` empty and no `drive` record yet, lowest `ep` first (this includes the one you just made).
+3. For each one, upload into the folder:
+   - the video, from `https://raw.githubusercontent.com/aqib1401/newstatunlocked-studio/main/videos/epNN.mp4` (check it with `curl -sI` first; right after a push retry every 20 s for up to 5 minutes), named `EP NN - <TITLE>.mp4`, mime `video/mp4`;
+   - a Google Doc (`mime_type: application/vnd.google-apps.document`) named `EP NN - <TITLE> - upload details`, with this text, copied exactly from `upload.md`:
+     ```
+     TITLE (paste exactly):
+     <TITLE>
+
+     DESCRIPTION (paste as is, then a blank line, then the hashtags):
+     <description lines, including the music credit lines>
+
+     <hashtags>
+
+     TAGS (YouTube Studio > Show more > Tags):
+     <tags>
+
+     FIRST COMMENT (post right after it goes live, then pin it):
+     <first comment>
+
+     Length: <duration_s> s | Lane: <lane> | Shape: <shape> | Made: <rendered_at date>
+     ```
+4. Record it in `episodes.json`: `"drive": {"at": "<ISO>", "video_id": "...", "video_link": "...", "doc_id": "...", "doc_link": "..."}`. Never upload the same episode twice (check `drive` first). Commit and push.
+
+When the owner posts one himself he can tell a later session; record it then as `posted.youtube = {"at": ..., "manual": true}`.
+
+### 5B. Facebook (one video per run)
+
+Skip 5B if the run's own instructions say so (batch runs do).
+
+1. **Pick the episode:** the lowest `ep` with `"v": 2`, `"status"` not `"shelved"`, a video in `videos/`, and nothing posted yet on Facebook. If there is none, fall back to the lowest `"status": "reserve"` episode not yet posted there.
+2. Video URL and check: as in 5A.
+3. Read the episode's `upload.md`. TITLE = the TITLE line exactly.
+4. Zernio `accounts_list` with `platform: "facebook"`; the target is the page whose name, lowercased with spaces removed, contains `newstatunlocked`. Post with Zernio `posts_create`, `platform: "facebook"`, `publish_now: true`, its `account_id`, `media_urls`: the video URL, `content`: TITLE on the first line, a blank line, the description, then at most 3 hashtags (#whatif #newstatunlocked + one topic tag).
 5. If Zernio rejects the media or the post fails, retry once with jsDelivr: `https://cdn.jsdelivr.net/gh/aqib1401/newstatunlocked-studio@<sha>/videos/epNN.mp4` (`git log -1 --format=%H -- videos/epNN.mp4`). If that fails too, leave it for the next run and report Zernio's exact error.
-6. **First comment:** right after each successful post, Zernio `comments_reply_to_inbox_post` (`post_id`: the Zernio post id, `account_id`, no `comment_id`) with the FIRST COMMENT from `upload.md`. Retry once on failure; never block the run on it.
-7. **Record it** in `episodes.json`: `posted.<platform>` = `{"at": "<ISO>", "zernio_post": "<post id>", "first_comment": "<comment id or null>"}`. Set `"status": "posted"` once both platforms have it. Commit and push.
+6. **First comment:** right after the post, Zernio `comments_reply_to_inbox_post` (`post_id`: the Zernio post id, `account_id`, no `comment_id`) with the FIRST COMMENT from `upload.md`. Facebook often answers the first try with "Platform error 100" while the video is still processing: do the rest of the run, then retry once at the end. Never block the run on it.
+7. **Record it** in `episodes.json`: `posted.facebook` = `{"at": "<ISO>", "zernio_post": "<post id>", "first_comment": "<comment id or null>"}`. Set `"status": "posted"` once Facebook has it and `drive` is set. Commit and push.
 
 ## 6. Housekeeping
 
-- Delete `videos/epNN.mp4` for episodes posted on every connected platform more than 7 days ago (`git rm`), commit, push. Keep `episodes/` folders forever. Keep reserve videos until they're posted or 21 days old.
+- Delete `videos/epNN.mp4` for episodes posted on Facebook more than 7 days ago **and** already in the Drive queue (`drive` set) (`git rm`), commit, push. Never delete a video that isn't in Drive yet. Keep `episodes/` folders forever. Keep reserve videos until they're posted or 21 days old.
 - Engine changes: allowed only to fix a clear bug that blocks today's render, or to add a small, backward-compatible capability the story genuinely needs (a new background, prop helper or effect). Document anything you add in ENGINE_GUIDE.md in the same commit, test it with `--preview`, and mention it in the report.
 
 ## 7. Report
 
 Finish with a short summary (use SendUserMessage if available):
 - **Made:** EP NN "<title>": lane, shape, ending, length, critic verdict + scores. Or the failure reason.
-- **Published:** per platform: EP NN "<title>" → posted / skipped / failed (why).
+- **Delivered:** Google Drive: which episodes went in (with links), or why not. Facebook: EP NN "<title>" → posted / skipped / failed (why).
 - **Numbers:** v2 median vs v1 median so far, the best v2 video, and anything new in LEARNINGS.md.
 - Anything that needs the user's attention.
