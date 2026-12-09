@@ -1,0 +1,20 @@
+{
+ "engine": "qwen3_clone",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+ "ref": "voice/ref_liam.wav",
+ "mode": "passages",
+ "gen_s": 465.4,
+ "full_take_check": {
+  "recall": 0.98,
+  "last_ok": true,
+  "missing": [
+   "an eye"
+  ],
+  "heard": "What if you never needed to breathe again? Ever? Minute one. You hold your breath for fun, and it just never runs out. Everyone around you breathes about 20,000 times a day, and you're done with all of it. But there's one thing this power can't do, and you'll find out at the worst possible moment. Hour one, you walk into the sea, past your knees, past your head, and sit on the sand while fish swim past your face. Week 1, you stroll up Mount Everest with no oxygen tank. Up there, every breath holds only a third of the oxygen you get at the beach, so climbers gasp and stumble, and you take a selfie. Month 1, you go deep. Real divers can't rush back up, because the air they breathe fizzes in their blood like a shaken soda. You breathe nothing, so you blow out every last bubble and sink. That's the f***ing thing. the secret. Deep water crushes air, not bodies, and with empty lungs, there's nothing left to squeeze. So you sink all the way down the Mariana trench, 11 kilometers deep, where the water presses 1000 times harder than the air up top. Total darkness, total silence on the way back up around 800 meters down, where the sunlight is almost gone. Something huge glides passed you and stops. And I as big as a dinner plate turns to look at you, a giant squid, and that's when you find the one thing this power can't do. You have no air left to scream.",
+  "ok": false
+ },
+ "passages_gen_s": 494.6,
+ "audio_s": 74.9,
+ "total_s": 959.9,
+ "ok": true
+}
