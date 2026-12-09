@@ -1279,12 +1279,13 @@
  {
   "id": 73,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Never Needed to Breathe?",
   "lane": "BODY",
   "premise": "No air needed: live underwater, walk on Mars, survive any smoke.",
   "science": "Your cells still need oxygen; your body would need another source of energy.",
-  "twist": "The deep ocean is yours, and something down there notices you."
+  "twist": "The deep ocean is yours, and something down there notices you.",
+  "ep": 67
  },
  {
   "id": 74,

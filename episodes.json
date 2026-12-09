@@ -2729,5 +2729,23 @@
    "doc_id": "1LOYsn15CpM6iIR3x85GttGIiXMkTaueqHE-R_k996NU",
    "doc_link": "https://docs.google.com/document/d/1LOYsn15CpM6iIR3x85GttGIiXMkTaueqHE-R_k996NU/edit"
   }
+ },
+ {
+  "ep": 67,
+  "v": 2,
+  "title": "What If You Never Needed to Breathe?",
+  "lane": "BODY",
+  "shape": "B timeline",
+  "ending": "twist",
+  "duration_s": 75.3,
+  "status": "rendered",
+  "video": "videos/ep67.mp4",
+  "rendered_at": "2026-12-09T22:00:43+00:00",
+  "critic": "REVISE 7.0 (premise 7, hook 8, momentum 7, surprise 6, clarity 8, visual 8, ending 6, freshness 6, accuracy 7, length 7), revised once",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  },
+  "batch": true
  }
 ]
