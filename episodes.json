@@ -2980,6 +2980,13 @@
    "youtube": null,
    "facebook": null
   },
-  "batch": true
+  "batch": true,
+  "drive": {
+   "at": "2026-12-10T05:58:44Z",
+   "video_id": "19xSAoaI1rX4LYdqbHfWlfRK5lWt-UCjA",
+   "video_link": "https://drive.google.com/file/d/19xSAoaI1rX4LYdqbHfWlfRK5lWt-UCjA/view?usp=drivesdk",
+   "doc_id": "15-GFwKY3SyG5lLMCQvnsu_iGF_jBHsRaYVXjhmGoQJU",
+   "doc_link": "https://docs.google.com/document/d/15-GFwKY3SyG5lLMCQvnsu_iGF_jBHsRaYVXjhmGoQJU/edit"
+  }
  }
 ]
