@@ -2845,5 +2845,23 @@
    "doc_id": "1S5-tiG82UJ9ByuA15jLhRjtqE2solAMfNystnRdc7xg",
    "doc_link": "https://docs.google.com/document/d/1S5-tiG82UJ9ByuA15jLhRjtqE2solAMfNystnRdc7xg/edit"
   }
+ },
+ {
+  "ep": 71,
+  "v": 2,
+  "title": "What If You Swapped Bodies With Your Dog?",
+  "lane": "BODY",
+  "shape": "D twist",
+  "ending": "punchline",
+  "duration_s": 53.6,
+  "status": "rendered",
+  "video": "videos/ep71.mp4",
+  "rendered_at": "2026-12-10T01:49:48+00:00",
+  "critic": "REVISE 6.5 (premise 6, hook 8, momentum 6, surprise 6, clarity 8, visual 5, ending 5, freshness 7, accuracy 7, length 7) -> one rewrite applied",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  },
+  "batch": true
  }
 ]

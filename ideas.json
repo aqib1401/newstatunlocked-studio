@@ -1507,12 +1507,13 @@
  {
   "id": 94,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Swapped Bodies With Your Dog?",
   "lane": "BODY",
   "premise": "For one day you're your dog.",
   "science": "Dogs see fewer colors, hear higher pitches and smell thousands of times better than people.",
-  "twist": "Your dog, in your body, does a better job at your life than you do."
+  "twist": "Your dog, in your body, does a better job at your life than you do.",
+  "ep": 71
  },
  {
   "id": 95,
@@ -1674,5 +1675,105 @@
   "premise": "You never age or get sick, and you're awake for a million years.",
   "science": "Vega becomes the North Star, Niagara reaches Lake Erie, Betelgeuse explodes, humans are only ~300,000 years old, the magnetic field flips, days get ~20 s longer.",
   "twist": "By the end, you're the last original human: school trips come to see you."
+ },
+ {
+  "id": 110,
+  "v": 2,
+  "status": "planned",
+  "title": "What If You Could Fly at 1,000 km/h?",
+  "lane": "BODY",
+  "premise": "You can fly as fast as a jet airliner.",
+  "science": "At that speed the wind chill and thin air at cruising height would freeze you; planes cruise around 10 km up where it's about minus 50.",
+  "twist": "The hardest part is landing: there's no runway for a person."
+ },
+ {
+  "id": 111,
+  "v": 2,
+  "status": "planned",
+  "title": "What If You Had Eyes Like an Eagle?",
+  "lane": "BODY",
+  "premise": "Your eyes zoom like an eagle's.",
+  "science": "Eagles can spot a rabbit from about 3 km away; their eyes have far more light cells packed in the center.",
+  "twist": "You can read a phone screen across a football field, so secrets stop existing."
+ },
+ {
+  "id": 112,
+  "v": 2,
+  "status": "planned",
+  "title": "What If You Could Pause Your Own Body?",
+  "lane": "BODY",
+  "premise": "You can freeze your body like a statue whenever you want.",
+  "science": "Wood frogs freeze solid every winter and thaw back to life in spring.",
+  "twist": "You pause for a minute and wake up in a museum."
+ },
+ {
+  "id": 113,
+  "v": 2,
+  "status": "planned",
+  "title": "What If You Remembered Every Dream?",
+  "lane": "MIND",
+  "premise": "Every dream you ever had, remembered perfectly.",
+  "science": "Most people forget most dreams within minutes of waking.",
+  "twist": "You realize you've been dreaming about the same stranger for years."
+ },
+ {
+  "id": 114,
+  "v": 2,
+  "status": "planned",
+  "title": "What If You Could Read Minds for One Minute a Day?",
+  "lane": "MIND",
+  "premise": "One minute of mind reading, once a day.",
+  "science": "The brain makes tens of thousands of thoughts a day, mostly short and random.",
+  "twist": "You save your minute for the one person you're scared to read."
+ },
+ {
+  "id": 115,
+  "v": 2,
+  "status": "planned",
+  "title": "What If Everyone Forgot How to Lie?",
+  "lane": "MIND",
+  "premise": "Tonight, every person on Earth loses the ability to lie.",
+  "science": "Studies suggest people tell small lies often, many of them to be polite.",
+  "twist": "Surprise parties end forever."
+ },
+ {
+  "id": 116,
+  "v": 2,
+  "status": "planned",
+  "title": "What If You Lived One Day Every 100 Years?",
+  "lane": "TIME",
+  "premise": "You wake for one day each century.",
+  "science": "Language, cities and technology change so fast that a century traveler would need a new phone, money and words every visit.",
+  "twist": "On day ten, you're the oldest living history book."
+ },
+ {
+  "id": 117,
+  "v": 2,
+  "status": "planned",
+  "title": "What If Your Age Was Random Every Morning?",
+  "lane": "TIME",
+  "premise": "Every morning you wake up a random age between 5 and 95.",
+  "science": "Your brain changes a lot with age: children learn languages faster, older people know more words.",
+  "twist": "The worst day isn't being 95, it's being 5 at your own job."
+ },
+ {
+  "id": 118,
+  "v": 2,
+  "status": "planned",
+  "title": "What If the Earth Spun Twice as Fast?",
+  "lane": "WORLD",
+  "premise": "A day is suddenly twelve hours long.",
+  "science": "Faster spin would push the oceans toward the equator and make you slightly lighter there.",
+  "twist": "The equator floods and the poles become beachfront."
+ },
+ {
+  "id": 119,
+  "v": 2,
+  "status": "planned",
+  "title": "What If Earth Had No Moon From the Start?",
+  "lane": "WORLD",
+  "premise": "Earth never had a Moon at all.",
+  "science": "The Moon steadies Earth's tilt and slows its spin; without it, days could be much shorter.",
+  "twist": "Nobody would ever have looked up and wanted to go to space."
  }
 ]
