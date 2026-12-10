@@ -2936,5 +2936,23 @@
    "doc_id": "1B48DEaBk2TwEo3Djkg2UF0zaOAwF1lu_YyzCWPsYHRg",
    "doc_link": "https://docs.google.com/document/d/1B48DEaBk2TwEo3Djkg2UF0zaOAwF1lu_YyzCWPsYHRg/edit"
   }
+ },
+ {
+  "ep": 74,
+  "v": 2,
+  "title": "What If Every Insect Disappeared?",
+  "lane": "WORLD",
+  "shape": "B timeline",
+  "ending": "fact",
+  "duration_s": 72.0,
+  "status": "rendered",
+  "video": "videos/ep74.mp4",
+  "rendered_at": "2026-12-10T05:00:17+00:00",
+  "critic": "REVISE 6.8 (premise 7, hook 8, momentum 7, surprise 6, clarity 8, visual 7, ending 6, freshness 6, accuracy 7, length 6) -> one rewrite applied",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  },
+  "batch": true
  }
 ]

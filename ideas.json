@@ -1658,12 +1658,13 @@
  {
   "id": 108,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If Every Insect Disappeared?",
   "lane": "WORLD",
   "premise": "Tonight every insect on Earth vanishes.",
   "science": "Insects pollinate a big share of the crops we eat and break down dead plants and animals.",
-  "twist": "The first thing you'd notice is the silence; the last is your empty plate."
+  "twist": "The first thing you'd notice is the silence; the last is your empty plate.",
+  "ep": 74
  },
  {
   "id": 109,
