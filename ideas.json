@@ -1782,5 +1782,15 @@
   "premise": "Earth never had a Moon at all.",
   "science": "The Moon steadies Earth's tilt and slows its spin; without it, days could be much shorter.",
   "twist": "Nobody would ever have looked up and wanted to go to space."
+ },
+ {
+  "title": "What If You Could Visit Any Year?",
+  "lane": "TIME",
+  "v": 2,
+  "status": "used",
+  "ep": 79,
+  "premise": "A watch drops you into any year, past or future, for exactly one hour.",
+  "science": "Cleopatra closer to the Moon landing than to the Great Pyramid; 372-day years in the T. rex era; the Moon drifts 3.8 cm a year; oceans boil off in about a billion years.",
+  "twist": "One trip left: Earth's first sunrise or its last?"
  }
 ]
