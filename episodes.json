@@ -2727,13 +2727,17 @@
   "shape": "D twist",
   "ending": "twist",
   "duration_s": 61.5,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep65.mp4",
   "rendered_at": "2026-12-09T20:03:37Z",
   "critic": "REVISE 7.0 (premise 6, hook 8, momentum 7, surprise 6, clarity 8, visual 7, ending 7, freshness 5, accuracy 8, length 8); one revision applied",
   "posted": {
    "youtube": null,
-   "facebook": null
+   "facebook": {
+    "at": "2026-12-10T22:59:51Z",
+    "zernio_post": "6b1b2ed63de3d228c53873ee",
+    "first_comment": null
+   }
   },
   "batch": true,
   "voice": "kokoro fallback (Qwen job stuck in install)",
@@ -3123,6 +3127,13 @@
   "posted": {
    "youtube": null,
    "facebook": null
+  },
+  "drive": {
+   "at": "2026-12-10T22:59:51Z",
+   "video_id": "1KJtfFmC2hw_jMdeqcK4zvX4zVCOV2D0A",
+   "video_link": "https://drive.google.com/file/d/1KJtfFmC2hw_jMdeqcK4zvX4zVCOV2D0A/view?usp=drivesdk",
+   "doc_id": "1VHl5nPdbnCO3mAlBnj8PPIE7YUS4BuwMQDzXg8toASc",
+   "doc_link": "https://docs.google.com/document/d/1VHl5nPdbnCO3mAlBnj8PPIE7YUS4BuwMQDzXg8toASc/edit"
   }
  }
 ]
