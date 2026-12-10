@@ -1683,12 +1683,13 @@
  {
   "id": 110,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Could Fly at 1,000 km/h?",
   "lane": "BODY",
   "premise": "You can fly as fast as a jet airliner.",
   "science": "At that speed the wind chill and thin air at cruising height would freeze you; planes cruise around 10 km up where it's about minus 50.",
-  "twist": "The hardest part is landing: there's no runway for a person."
+  "twist": "The hardest part is landing: there's no runway for a person.",
+  "ep": 78
  },
  {
   "id": 111,
