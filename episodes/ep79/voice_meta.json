@@ -1,0 +1,20 @@
+{
+ "engine": "qwen3_clone",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+ "ref": "voice/ref_liam.wav",
+ "mode": "passages",
+ "gen_s": 452.8,
+ "full_take_check": {
+  "recall": 0.977,
+  "last_ok": true,
+  "missing": [
+   "sea floor"
+  ],
+  "heard": "What if your watch could drop you into any year past or future for exactly one hour? A bubble keeps you safe, so you start with something easy. Egypt, four and a half thousand years ago, thousands of workers hauled giant stone blocks to build the Great Pyramid, and here's the strange part. Cleopatra lived closer in time to the moon landing than to the building of this pyramid. Then your hour runs out and you snap back home so you get bolder. 66 million years back. The ground shakes and a Tyrannosaurus as long as a school bus stops past your bush. Earth spins faster here, so a year has about 372 days. You come back hungry for more. Four and a half billion years back, baby earth is glowing with lava, and a brand new moon hangs so close it looks enormous. It's been drifting away ever since about four centimeters a year. As fast as your fingernails grow, so you flip the dial the other way. One billion years forward, the sun burns so bright the oceans are boiling into the sky. You stand on a dry seafloor, under a white hot sky, and your watch beeps. One trip left, then it goes dark forever. You can watch the very first sunrise earth ever had, or the very last one it ever will. Which one do you pick?",
+  "ok": false
+ },
+ "passages_gen_s": 465.9,
+ "audio_s": 67.2,
+ "total_s": 918.7,
+ "ok": true
+}
