@@ -1,0 +1,20 @@
+{
+ "engine": "qwen3_clone",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+ "ref": "voice/ref_liam.wav",
+ "mode": "passages",
+ "gen_s": 385.0,
+ "full_take_check": {
+  "recall": 0.72,
+  "last_ok": false,
+  "missing": [
+   "so books signs and even phone screens show nothing but shadows you can see through a brick wall but you can't read the word exit that night mom hides the tin somewhere new you scan the whole house there it's a dark metal box walls away you open it no cookies just a note that you can't read"
+  ],
+  "heard": "What if your eyes could see through anything? Walls, bodies, the whole house, real x-ray eyes, you wake up, stare at your bedroom wall, and see total darkness, because x-ray eyes need x-rays, and earth's air soaks up almost every x-ray the sun sends us. That's why x-ray telescopes have to fly in space, so your eyes start shining their own, stronger than any hospital machine. and they won't switch off. Now it works at breakfast. Your mom is a grinning skeleton because X-ray's slide through skin but gets stopped by bone and metal. Her wedding ring shows up on a finger bone just like the first X-ray photo ever taken in 1895. She hides the cookie tin behind her back. You see it anyway? Then you open your math book and every page is blank. Paper and ink are too thin to [bleep] Stop X-rays.",
+  "ok": false
+ },
+ "passages_gen_s": 398.8,
+ "audio_s": 60.7,
+ "total_s": 783.9,
+ "ok": true
+}
