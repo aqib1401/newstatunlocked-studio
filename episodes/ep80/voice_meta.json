@@ -1,0 +1,21 @@
+{
+ "engine": "qwen3_clone",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+ "ref": "voice/ref_liam.wav",
+ "mode": "passages",
+ "gen_s": 670.7,
+ "full_take_check": {
+  "recall": 0.963,
+  "last_ok": true,
+  "missing": [
+   "hour you're",
+   "kilometers an hour"
+  ],
+  "heard": "What if you could walk to the moon, a glowing road runs from your front door straight up into the sky, so you zip up a spacesuit and start walking. Our two, your 10 kilometers up higher than Mount Everest, and a jet roar is past at eye level full of people pressing their faces to the windows. Our 20, the sky turns black at noon. You just crossed 100 kilometers, the line where most scientists say space begins, and you got there on foot. Day 4. The space station shoots past you at 28,000 km/h. You're doing 5-week too. You step into invisible belts of radiation wrapped around Earth. Apollo astronauts race through them in a few hours. You'll be walking through them for over a year, so that suit had better be good. Day 300, you pass the weather satellites 36,000 km up, each one parked over the same spot on Earth. Out here, Earth's pole has faded so much that you weigh about as much as a bag of sugar. Every step is a slow, floaty bounce, and your bones start thinning, about 1% a month, just like astronauts on the space station. So every night, you do squats on the road. Year one, you check the map, and your heart sinks. The moon is 384,000 kilometers away. At walking speed, with no sleep in no breaks. That's almost nine years. And you've only done about a tenth of it. Year four, home is a small blue ball. You could hide behind your hand and fewer than 30 humans have ever been this far. Every one of them needed a rocket. Year eight, something flips. The moon's pole is now stronger than Earth's. So for the last tenth of the trip, you're walking downhill. So you run. Then after about half a billion steps. The road just ends a little short of the gray dust, because while you walked, the moon drifted away from Earth, almost four centimeters every year. So after nine years of walking, the last step to the moon is a jump.",
+  "ok": false
+ },
+ "passages_gen_s": 712.5,
+ "audio_s": 101.3,
+ "total_s": 1383.2,
+ "ok": true
+}
