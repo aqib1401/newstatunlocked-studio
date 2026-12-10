@@ -1639,12 +1639,13 @@
  {
   "id": 106,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If Earth Had Two Suns?",
   "lane": "WORLD",
   "premise": "A second sun rises next to ours.",
   "science": "Many star systems have two or more stars, and planets orbiting two suns have been found.",
-  "twist": "Nights almost disappear, and people forget what stars look like."
+  "twist": "Nights almost disappear, and people forget what stars look like.",
+  "ep": 76
  },
  {
   "id": 107,
