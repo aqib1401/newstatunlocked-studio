@@ -2928,6 +2928,13 @@
    "youtube": null,
    "facebook": null
   },
-  "batch": true
+  "batch": true,
+  "drive": {
+   "at": "2026-12-10T03:58:18Z",
+   "video_id": "1cCu8JYRikmu0Zx3rrln5tfs5094UAt5_",
+   "video_link": "https://drive.google.com/file/d/1cCu8JYRikmu0Zx3rrln5tfs5094UAt5_/view?usp=drivesdk",
+   "doc_id": "1B48DEaBk2TwEo3Djkg2UF0zaOAwF1lu_YyzCWPsYHRg",
+   "doc_link": "https://docs.google.com/document/d/1B48DEaBk2TwEo3Djkg2UF0zaOAwF1lu_YyzCWPsYHRg/edit"
+  }
  }
 ]
