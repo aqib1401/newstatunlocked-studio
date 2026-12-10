@@ -2832,11 +2832,18 @@
   "status": "rendered",
   "video": "videos/ep70.mp4",
   "rendered_at": "2026-12-10T00:50:23Z",
-  "critic": "REVISE 6.9 (draft) -> one rewrite applied",
+  "critic": "REVISE 7.1 (draft) -> one rewrite applied",
   "posted": {
    "youtube": null,
    "facebook": null
   },
-  "batch": true
+  "batch": true,
+  "drive": {
+   "at": "2026-12-10T00:50:53Z",
+   "video_id": "1swWzDBGc5vqUgVllJwWNYUPE0lscXJKF",
+   "video_link": "https://drive.google.com/file/d/1swWzDBGc5vqUgVllJwWNYUPE0lscXJKF/view?usp=drivesdk",
+   "doc_id": "1S5-tiG82UJ9ByuA15jLhRjtqE2solAMfNystnRdc7xg",
+   "doc_link": "https://docs.google.com/document/d/1S5-tiG82UJ9ByuA15jLhRjtqE2solAMfNystnRdc7xg/edit"
+  }
  }
 ]
