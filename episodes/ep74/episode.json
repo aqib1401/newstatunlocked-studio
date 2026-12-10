@@ -1,0 +1,11 @@
+{
+ "ep": 74,
+ "script": "What if every insect on Earth vanished tonight? All of them, at once. That's about ten quintillion bugs, gone while you sleep. The first thing you notice is the silence. No crickets, no buzzing, just a strange, perfect quiet. At breakfast, nothing lands on your toast. No mosquito bites, no ants at the picnic, no spider in the bath. Best day ever... for about a week. Because one thing you love is about to vanish too, and it's not what you think. By the next week, the flowers open... and nobody comes. Almost every songbird feeds its babies insects, so the nests go quiet. Frogs and river fish lose their dinner next, and then the hawks and herons that eat them. Meanwhile, the cleanup crew is gone. Dead leaves, fallen apples and cow poop start piling up everywhere. That really happened in Australia, where cow pats piled up so badly that farmers shipped in dung beetles from overseas to eat them. By harvest, wheat, rice and corn are fine, because they don't need insects. But almonds need bees for almost every nut, and apples and blueberries need insects too. The fruit aisle starts to look like a parking lot. Then the shop runs out of the thing you'd miss most. Chocolate. Because cacao flowers are pollinated by tiny flies no bigger than a pinhead... so most cocoa farms would just stop. And that perfect, quiet night you loved? That was the sound of all of it starting.",
+ "voiceover": "voiceover.wav",
+ "scenes": [
+  {
+   "bg": "void"
+  }
+ ],
+ "hud": []
+}
