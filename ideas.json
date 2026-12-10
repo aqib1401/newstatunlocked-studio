@@ -1729,12 +1729,13 @@
  {
   "id": 115,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If Everyone Forgot How to Lie?",
   "lane": "MIND",
   "premise": "Tonight, every person on Earth loses the ability to lie.",
   "science": "Studies suggest people tell small lies often, many of them to be polite.",
-  "twist": "Surprise parties end forever."
+  "twist": "Surprise parties end forever.",
+  "ep": 73
  },
  {
   "id": 116,
