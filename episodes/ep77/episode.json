@@ -4,8 +4,1608 @@
  "voiceover": "voiceover.wav",
  "scenes": [
   {
-   "bg": "void"
+   "bg": "void",
+   "camera": "static",
+   "fx": [
+    {
+     "type": "warp",
+     "x": 270,
+     "y": 640,
+     "n": 40,
+     "speed": 1.2,
+     "color": "#9B7BFF"
+    },
+    {
+     "type": "dust",
+     "n": 14
+    }
+   ],
+   "objects": [
+    {
+     "id": "pt1",
+     "x": 270,
+     "y": 640,
+     "scale": 1.15,
+     "svg": "<ellipse rx='190' ry='174.8' fill='none' stroke='#9B7BFF' stroke-width='10' stroke-dasharray='40 18' opacity='0.9'/><ellipse rx='150' ry='138.0' fill='none' stroke='#7FD1FF' stroke-width='9' stroke-dasharray='28 14' opacity='0.9'/><ellipse rx='110' ry='101.2' fill='none' stroke='#C8FF4D' stroke-width='8' stroke-dasharray='20 12' opacity='0.85'/><ellipse rx='72' ry='66.24000000000001' fill='none' stroke='#FFD27A' stroke-width='7' stroke-dasharray='14 10' opacity='0.8'/><circle r='40' fill='#F4F1FF' opacity='0.85'/>",
+     "anim": {
+      "spin": 90,
+      "pulse": 0.04,
+      "period": 1.0
+     }
+    },
+    {
+     "id": "ck1",
+     "x": 270,
+     "y": 640,
+     "scale": 0.9,
+     "svg": "<circle r='70' fill='#F4F1FF' stroke='#141218' stroke-width='7'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(0)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(30)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(60)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(90)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(120)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(150)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(180)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(210)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(240)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(270)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(300)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(330)'/>",
+     "opacity": 0.9
+    },
+    {
+     "id": "hl1",
+     "x": 270,
+     "y": 640,
+     "scale": 0.9,
+     "svg": "<path d='M0 0 L0 -50' stroke='#141218' stroke-width='8' stroke-linecap='round'/>",
+     "anim": {
+      "spin": 720
+     }
+    },
+    {
+     "id": "hs1",
+     "x": 270,
+     "y": 640,
+     "scale": 0.9,
+     "svg": "<path d='M0 0 L0 -32' stroke='#FF6B6B' stroke-width='8' stroke-linecap='round'/><circle r='8' fill='#141218'/>",
+     "anim": {
+      "spin": 120
+     }
+    },
+    {
+     "id": "rm1",
+     "x": 400,
+     "y": 760,
+     "scale": 0.7,
+     "rot": 30,
+     "svg": "<rect x='-34' y='-100' width='68' height='200' rx='22' fill='#3A3350' stroke='#141218' stroke-width='7'/><circle cx='0' cy='-66' r='13' fill='#FF6B6B' stroke='#141218' stroke-width='4'/><rect x='-22' y='-36' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='4' y='-36' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='-22' y='-10' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='4' y='-10' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='-22' y='16' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='4' y='16' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='-22' y='42' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='4' y='42' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><circle cx='0' cy='-108' r='6' fill='#FF6B6B'/>",
+     "front": true,
+     "anim": {
+      "spin": 50,
+      "bob": 10,
+      "period": 1.4
+     }
+    }
+   ],
+   "transition": "none",
+   "cam_start": {
+    "zoom": 1.4,
+    "cx": 270,
+    "cy": 600
+   },
+   "cam": [
+    {
+     "at": 0,
+     "zoom": 1.0,
+     "cx": 270,
+     "cy": 580,
+     "dur": 2.4,
+     "ease": "out"
+    }
+   ]
+  },
+  {
+   "start": "You were digging",
+   "bg": "warm_interior",
+   "props": "<rect x='250' y='620' width='270' height='130' rx='20' fill='#5A7BD8' stroke='#141218' stroke-width='6'/><rect x='250' y='690' width='270' height='70' rx='12' fill='#6F8FE6' stroke='#141218' stroke-width='6'/><rect x='262' y='760' width='18' height='46' fill='#6B4A3A' stroke='#141218' stroke-width='4'/><rect x='490' y='760' width='18' height='46' fill='#6B4A3A' stroke='#141218' stroke-width='4'/><rect x='20' y='470' width='150' height='340' fill='#8A5A3A' stroke='#141218' stroke-width='6'/><rect x='34' y='484' width='122' height='326' fill='#2A2140' stroke='#141218' stroke-width='4'/><circle cx='140' cy='650' r='8' fill='#FFD27A'/>",
+   "camera": "drift",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 14
+    },
+    {
+     "type": "pulse",
+     "x": 95,
+     "y": 620,
+     "r": 40,
+     "period": 0.5,
+     "color": "#FFD27A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "cu2a",
+     "x": 330,
+     "y": 650,
+     "svg": "<rect x='-50' y='-26' width='100' height='52' rx='16' fill='#FFD27A' stroke='#141218' stroke-width='5'/>",
+     "front": true,
+     "keys": [
+      {
+       "at": "through the couch",
+       "x": 200,
+       "y": 560,
+       "rot": -200,
+       "dur": 0.6,
+       "arc": 120,
+       "sfx": "swish"
+      },
+      {
+       "at": "through the couch+0.6",
+       "y": 790,
+       "rot": -360,
+       "dur": 0.3,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "id": "cu2b",
+     "x": 440,
+     "y": 650,
+     "svg": "<rect x='-50' y='-26' width='100' height='52' rx='16' fill='#FFD27A' stroke='#141218' stroke-width='5'/>",
+     "front": true,
+     "keys": [
+      {
+       "at": "the TV remote",
+       "x": 480,
+       "y": 520,
+       "rot": 160,
+       "dur": 0.5,
+       "arc": 100
+      },
+      {
+       "at": "the TV remote+0.5",
+       "y": 780,
+       "rot": 300,
+       "dur": 0.3,
+       "ease": "in"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 360,
+     "y": 812,
+     "scale": 1.2,
+     "pose": "crouch",
+     "face": "focused",
+     "keys": [
+      {
+       "at": "the TV remote",
+       "pose": "reach_up",
+       "face": "worried",
+       "dur": 0.15
+      },
+      {
+       "at": "and now you're staring-0.6",
+       "pose": "idle",
+       "face": "shocked",
+       "flip": true,
+       "dur": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "and now you're staring",
+   "bg": "dusk",
+   "props": "<rect x='40' y='380' width='460' height='440' fill='none' stroke='#8A5A3A' stroke-width='26'/><rect x='0' y='808' width='540' height='20' fill='#6B4A3A' stroke='#141218' stroke-width='4'/>",
+   "camera": "reveal",
+   "focus": "old",
+   "zoom": 2.4,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 12
+    },
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 520,
+     "spin": 6,
+     "opacity": 0.12,
+     "color": "#FFD27A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "cn3",
+     "x": 300,
+     "y": 740,
+     "svg": "<path d='M0 -70 L0 90 M0 -70 Q0 -96 22 -96 Q40 -96 40 -78' stroke='#8A5A3A' stroke-width='10' fill='none' stroke-linecap='round'/>",
+     "front": true,
+     "keys": [
+      {
+       "at": 0,
+       "attach": "old.hand",
+       "dx": 0,
+       "dy": 60
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "old",
+     "char": "hero",
+     "x": 330,
+     "y": 812,
+     "scale": 1.12,
+     "flip": true,
+     "pose": "tired",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "very, very old",
+       "pose": "wave",
+       "face": "happy",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 150,
+     "y": 812,
+     "scale": 1.3,
+     "pose": "idle",
+     "face": "shocked",
+     "keys": [
+      {
+       "at": "very, very old",
+       "pose": "facepalm",
+       "dur": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "A bit shorter",
+   "bg": "void",
+   "camera": "zoom_in",
+   "cx": 270,
+   "cy": 620,
+   "zoom": 1.15,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 16,
+     "color": "#FF8FA3"
+    }
+   ],
+   "objects": [
+    {
+     "id": "sp4",
+     "x": 270,
+     "y": 690,
+     "scale": 1.05,
+     "svg": "<rect x='-60' y='-200' width='120' height='46' rx='12' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><ellipse cx='0' cy='-141.0' rx='52' ry='13.0' fill='#FF8FA3' stroke='#141218' stroke-width='4'/><rect x='-60' y='-128' width='120' height='46' rx='12' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><ellipse cx='0' cy='-69.0' rx='52' ry='13.0' fill='#FF8FA3' stroke='#141218' stroke-width='4'/><rect x='-60' y='-56' width='120' height='46' rx='12' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><ellipse cx='0' cy='3.0' rx='52' ry='13.0' fill='#FF8FA3' stroke='#141218' stroke-width='4'/><rect x='-60' y='16' width='120' height='46' rx='12' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><ellipse cx='0' cy='75.0' rx='52' ry='13.0' fill='#FF8FA3' stroke='#141218' stroke-width='4'/><rect x='-60' y='88' width='120' height='46' rx='12' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><ellipse cx='0' cy='147.0' rx='52' ry='13.0' fill='#FF8FA3' stroke='#141218' stroke-width='4'/><rect x='-60' y='160' width='120' height='46' rx='12' fill='#F4F1FF' stroke='#141218' stroke-width='6'/>",
+     "anim": {
+      "sway": 2,
+      "period": 2.0
+     },
+     "keys": [
+      {
+       "at": "thin out",
+       "opacity": 0,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "sp4b",
+     "x": 270,
+     "y": 766,
+     "scale": 1.05,
+     "svg": "<rect x='-60' y='-200' width='120' height='46' rx='12' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><ellipse cx='0' cy='-150.0' rx='52' ry='4.0' fill='#FF8FA3' stroke='#141218' stroke-width='4'/><rect x='-60' y='-146' width='120' height='46' rx='12' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><ellipse cx='0' cy='-96.0' rx='52' ry='4.0' fill='#FF8FA3' stroke='#141218' stroke-width='4'/><rect x='-60' y='-92' width='120' height='46' rx='12' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><ellipse cx='0' cy='-42.0' rx='52' ry='4.0' fill='#FF8FA3' stroke='#141218' stroke-width='4'/><rect x='-60' y='-38' width='120' height='46' rx='12' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><ellipse cx='0' cy='12.0' rx='52' ry='4.0' fill='#FF8FA3' stroke='#141218' stroke-width='4'/><rect x='-60' y='16' width='120' height='46' rx='12' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><ellipse cx='0' cy='66.0' rx='52' ry='4.0' fill='#FF8FA3' stroke='#141218' stroke-width='4'/><rect x='-60' y='70' width='120' height='46' rx='12' fill='#F4F1FF' stroke='#141218' stroke-width='6'/>",
+     "opacity": 0,
+     "anim": {
+      "sway": 2,
+      "period": 2.0
+     },
+     "keys": [
+      {
+       "at": "thin out",
+       "opacity": 1,
+       "dur": 0.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Bigger ears",
+   "bg": "sky",
+   "camera": "push",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 1.2,
+     "opacity": 0.5,
+     "y0": 120
+    }
+   ],
+   "objects": [
+    {
+     "id": "ru5",
+     "x": 120,
+     "y": 600,
+     "svg": "<rect x='-23' y='-200' width='46' height='400' fill='#FFD27A' stroke='#141218' stroke-width='5'/><path d='M-23 -190 L13 -190' stroke='#141218' stroke-width='3'/><path d='M-23 -170 L-3 -170' stroke='#141218' stroke-width='3'/><path d='M-23 -150 L-3 -150' stroke='#141218' stroke-width='3'/><path d='M-23 -130 L-3 -130' stroke='#141218' stroke-width='3'/><path d='M-23 -110 L-3 -110' stroke='#141218' stroke-width='3'/><path d='M-23 -90 L13 -90' stroke='#141218' stroke-width='3'/><path d='M-23 -70 L-3 -70' stroke='#141218' stroke-width='3'/><path d='M-23 -50 L-3 -50' stroke='#141218' stroke-width='3'/><path d='M-23 -30 L-3 -30' stroke='#141218' stroke-width='3'/><path d='M-23 -10 L-3 -10' stroke='#141218' stroke-width='3'/><path d='M-23 10 L13 10' stroke='#141218' stroke-width='3'/><path d='M-23 30 L-3 30' stroke='#141218' stroke-width='3'/><path d='M-23 50 L-3 50' stroke='#141218' stroke-width='3'/><path d='M-23 70 L-3 70' stroke='#141218' stroke-width='3'/><path d='M-23 90 L-3 90' stroke='#141218' stroke-width='3'/><path d='M-23 110 L13 110' stroke='#141218' stroke-width='3'/><path d='M-23 130 L-3 130' stroke='#141218' stroke-width='3'/><path d='M-23 150 L-3 150' stroke='#141218' stroke-width='3'/><path d='M-23 170 L-3 170' stroke='#141218' stroke-width='3'/><path d='M-23 190 L-3 190' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "bob": 3,
+      "period": 1.6
+     }
+    },
+    {
+     "id": "ear5",
+     "x": 310,
+     "y": 600,
+     "scale": 0.8,
+     "svg": "<path d='M-20 -150 Q110 -170 110 -30 Q110 60 40 90 Q20 150 -30 150 Q-70 150 -60 110 Q-20 70 -20 20 Q-70 -10 -60 -80 Q-55 -140 -20 -150 Z' fill='#F2C9A0' stroke='#141218' stroke-width='8' stroke-linejoin='round'/><path d='M-10 -100 Q70 -110 66 -30 Q60 20 20 30' fill='none' stroke='#C98E6A' stroke-width='10' stroke-linecap='round'/>",
+     "anim": {
+      "sway": 3,
+      "period": 1.2
+     },
+     "keys": [
+      {
+       "at": "keep getting longer",
+       "scale": 1.05,
+       "y": 620,
+       "dur": 1.4,
+       "ease": "inout"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Inside that chest",
+   "bg": "space",
+   "camera": "zoom_in",
+   "cx": 270,
+   "cy": 600,
+   "zoom": 1.2,
+   "transition": "zoom",
+   "fx": [
+    "stars",
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 600,
+     "r": 90,
+     "period": 0.85,
+     "color": "#FF6B6B"
+    }
+   ],
+   "objects": [
+    {
+     "id": "ht6",
+     "x": 270,
+     "y": 610,
+     "scale": 1.3,
+     "svg": "<path d='M0 70 C-140 -20 -110 -130 -40 -120 C-15 -116 -4 -100 0 -86 C4 -100 15 -116 40 -120 C110 -130 140 -20 0 70 Z' fill='#FF6B6B' stroke='#141218' stroke-width='8' stroke-linejoin='round'/><path d='M-60 -80 Q-70 -60 -62 -40' stroke='#FFB3B3' stroke-width='10' fill='none' stroke-linecap='round'/>",
+     "anim": {
+      "pulse": 0.1,
+      "period": 0.85
+     }
+    },
+    {
+     "id": "ecg6",
+     "x": 270,
+     "y": 800,
+     "svg": "<path d='M-260 0 L-90 0 L-70 -40 L-50 50 L-30 -90 L-10 40 L10 0 L260 0' fill='none' stroke='#C8FF4D' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+     "anim": {
+      "drift": [
+       -60,
+       0
+      ],
+      "flicker": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "start": "And almost none",
+   "bg": "lab",
+   "camera": "pan_right",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "embers",
+     "n": 18,
+     "color": "#C8FF4D"
+    }
+   ],
+   "objects": [
+    {
+     "id": "tl70",
+     "x": 140,
+     "y": 470,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#F2C9A0' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "replaces its outer layer+0.00",
+       "opacity": 0,
+       "scale": 0.3,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "tl71",
+     "x": 226,
+     "y": 470,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#F2C9A0' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "replaces its outer layer+0.12",
+       "opacity": 0,
+       "scale": 0.3,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "tl72",
+     "x": 312,
+     "y": 470,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#F2C9A0' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "replaces its outer layer+0.24",
+       "opacity": 0,
+       "scale": 0.3,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "tl73",
+     "x": 398,
+     "y": 470,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#F2C9A0' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "replaces its outer layer+0.36",
+       "opacity": 0,
+       "scale": 0.3,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "tl74",
+     "x": 140,
+     "y": 556,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#F2C9A0' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "replaces its outer layer+0.48",
+       "opacity": 0,
+       "scale": 0.3,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "tl75",
+     "x": 226,
+     "y": 556,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#F2C9A0' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "replaces its outer layer+0.60",
+       "opacity": 0,
+       "scale": 0.3,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "tl76",
+     "x": 312,
+     "y": 556,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#F2C9A0' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "replaces its outer layer+0.72",
+       "opacity": 0,
+       "scale": 0.3,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "tl77",
+     "x": 398,
+     "y": 556,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#F2C9A0' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "replaces its outer layer+0.84",
+       "opacity": 0,
+       "scale": 0.3,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "tl78",
+     "x": 140,
+     "y": 642,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#F2C9A0' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "replaces its outer layer+0.96",
+       "opacity": 0,
+       "scale": 0.3,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "tl79",
+     "x": 226,
+     "y": 642,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#F2C9A0' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "replaces its outer layer+1.08",
+       "opacity": 0,
+       "scale": 0.3,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "tl710",
+     "x": 312,
+     "y": 642,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#F2C9A0' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "replaces its outer layer+1.20",
+       "opacity": 0,
+       "scale": 0.3,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "tl711",
+     "x": 398,
+     "y": 642,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#F2C9A0' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "replaces its outer layer+1.32",
+       "opacity": 0,
+       "scale": 0.3,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "tl712",
+     "x": 140,
+     "y": 728,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#F2C9A0' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "replaces its outer layer+1.44",
+       "opacity": 0,
+       "scale": 0.3,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "tl713",
+     "x": 226,
+     "y": 728,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#F2C9A0' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "replaces its outer layer+1.56",
+       "opacity": 0,
+       "scale": 0.3,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "tl714",
+     "x": 312,
+     "y": 728,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#F2C9A0' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "replaces its outer layer+1.68",
+       "opacity": 0,
+       "scale": 0.3,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "tl715",
+     "x": 398,
+     "y": 728,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#F2C9A0' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "replaces its outer layer+1.80",
+       "opacity": 0,
+       "scale": 0.3,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "tn70",
+     "x": 140,
+     "y": 470,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#FFB98A' stroke='#141218' stroke-width='5'/>",
+     "opacity": 0,
+     "scale": 1.6,
+     "keys": [
+      {
+       "at": "replaces its outer layer+0.15",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "tn71",
+     "x": 226,
+     "y": 470,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#FFB98A' stroke='#141218' stroke-width='5'/>",
+     "opacity": 0,
+     "scale": 1.6,
+     "keys": [
+      {
+       "at": "replaces its outer layer+0.27",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "tn72",
+     "x": 312,
+     "y": 470,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#FFB98A' stroke='#141218' stroke-width='5'/>",
+     "opacity": 0,
+     "scale": 1.6,
+     "keys": [
+      {
+       "at": "replaces its outer layer+0.39",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "tn73",
+     "x": 398,
+     "y": 470,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#FFB98A' stroke='#141218' stroke-width='5'/>",
+     "opacity": 0,
+     "scale": 1.6,
+     "keys": [
+      {
+       "at": "replaces its outer layer+0.51",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "tn74",
+     "x": 140,
+     "y": 556,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#FFB98A' stroke='#141218' stroke-width='5'/>",
+     "opacity": 0,
+     "scale": 1.6,
+     "keys": [
+      {
+       "at": "replaces its outer layer+0.63",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "tn75",
+     "x": 226,
+     "y": 556,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#FFB98A' stroke='#141218' stroke-width='5'/>",
+     "opacity": 0,
+     "scale": 1.6,
+     "keys": [
+      {
+       "at": "replaces its outer layer+0.75",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "tn76",
+     "x": 312,
+     "y": 556,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#FFB98A' stroke='#141218' stroke-width='5'/>",
+     "opacity": 0,
+     "scale": 1.6,
+     "keys": [
+      {
+       "at": "replaces its outer layer+0.87",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "tn77",
+     "x": 398,
+     "y": 556,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#FFB98A' stroke='#141218' stroke-width='5'/>",
+     "opacity": 0,
+     "scale": 1.6,
+     "keys": [
+      {
+       "at": "replaces its outer layer+0.99",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "tn78",
+     "x": 140,
+     "y": 642,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#FFB98A' stroke='#141218' stroke-width='5'/>",
+     "opacity": 0,
+     "scale": 1.6,
+     "keys": [
+      {
+       "at": "replaces its outer layer+1.11",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "tn79",
+     "x": 226,
+     "y": 642,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#FFB98A' stroke='#141218' stroke-width='5'/>",
+     "opacity": 0,
+     "scale": 1.6,
+     "keys": [
+      {
+       "at": "replaces its outer layer+1.23",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "tn710",
+     "x": 312,
+     "y": 642,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#FFB98A' stroke='#141218' stroke-width='5'/>",
+     "opacity": 0,
+     "scale": 1.6,
+     "keys": [
+      {
+       "at": "replaces its outer layer+1.35",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "tn711",
+     "x": 398,
+     "y": 642,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#FFB98A' stroke='#141218' stroke-width='5'/>",
+     "opacity": 0,
+     "scale": 1.6,
+     "keys": [
+      {
+       "at": "replaces its outer layer+1.47",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "tn712",
+     "x": 140,
+     "y": 728,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#FFB98A' stroke='#141218' stroke-width='5'/>",
+     "opacity": 0,
+     "scale": 1.6,
+     "keys": [
+      {
+       "at": "replaces its outer layer+1.59",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "tn713",
+     "x": 226,
+     "y": 728,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#FFB98A' stroke='#141218' stroke-width='5'/>",
+     "opacity": 0,
+     "scale": 1.6,
+     "keys": [
+      {
+       "at": "replaces its outer layer+1.71",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "tn714",
+     "x": 312,
+     "y": 728,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#FFB98A' stroke='#141218' stroke-width='5'/>",
+     "opacity": 0,
+     "scale": 1.6,
+     "keys": [
+      {
+       "at": "replaces its outer layer+1.83",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "id": "tn715",
+     "x": 398,
+     "y": 728,
+     "svg": "<rect x='-34' y='-34' width='68' height='68' rx='10' fill='#FFB98A' stroke='#141218' stroke-width='5'/>",
+     "opacity": 0,
+     "scale": 1.6,
+     "keys": [
+      {
+       "at": "replaces its outer layer+1.95",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Same you",
+   "bg": "future_city",
+   "camera": "pull",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 560,
+     "spin": 8,
+     "opacity": 0.14,
+     "color": "#7FD1FF"
+    },
+    {
+     "type": "dust",
+     "n": 10
+    }
+   ],
+   "objects": [
+    {
+     "id": "cn8",
+     "x": 300,
+     "y": 740,
+     "svg": "<path d='M0 -70 L0 90 M0 -70 Q0 -96 22 -96 Q40 -96 40 -78' stroke='#8A5A3A' stroke-width='10' fill='none' stroke-linecap='round'/>",
+     "front": true,
+     "keys": [
+      {
+       "at": 0,
+       "attach": "old.hand",
+       "dx": 0,
+       "dy": 60
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 170,
+     "y": 812,
+     "scale": 1.3,
+     "pose": "point",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "over and over",
+       "pose": "shrug",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "old",
+     "char": "hero",
+     "x": 360,
+     "y": 812,
+     "scale": 1.12,
+     "flip": true,
+     "pose": "tired",
+     "face": "smug",
+     "keys": [
+      {
+       "at": "over and over",
+       "pose": "shrug",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Out on the lawn",
+   "bg": "day_park",
+   "camera": "tilt_up",
+   "from_y": 760,
+   "to_y": 540,
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "embers",
+     "n": 22,
+     "color": "#FFB547"
+    },
+    {
+     "type": "clouds",
+     "speed": 0.8,
+     "opacity": 0.4,
+     "y0": 120
+    }
+   ],
+   "objects": [
+    {
+     "id": "tm9",
+     "x": 270,
+     "y": 690,
+     "svg": "<ellipse cx='0' cy='120' rx='130' ry='20' fill='#141218' opacity='0.35'/><rect x='-90' y='-130' width='180' height='240' rx='80' fill='#C9C4D8' stroke='#141218' stroke-width='8'/><circle cx='0' cy='-40' r='52' fill='#7FD1FF' stroke='#141218' stroke-width='7'/><path d='M-26 -60 Q-10 -74 6 -66' stroke='#F4F1FF' stroke-width='8' fill='none' stroke-linecap='round'/><rect x='-60' y='40' width='120' height='30' rx='8' fill='#3A3350' stroke='#141218' stroke-width='5'/><circle cx='-30' cy='55' r='7' fill='#C8FF4D'/><circle cx='0' cy='55' r='7' fill='#FFD27A'/><circle cx='30' cy='55' r='7' fill='#FF6B6B'/><path d='M-70 100 L-100 140 M70 100 L100 140' stroke='#141218' stroke-width='10' stroke-linecap='round'/><path d='M-150 140 L150 140' stroke='#141218' stroke-width='8' stroke-linecap='round'/>",
+     "anim": {
+      "sway": 2,
+      "period": 0.2
+     }
+    },
+    {
+     "id": "sm9a",
+     "x": 320,
+     "y": 540,
+     "svg": "<circle cx='0' cy='0' r='34' fill='#7A748C' stroke='#141218' stroke-width='4' opacity='0.85'/><circle cx='36' cy='-30' r='28' fill='#7A748C' stroke='#141218' stroke-width='4' opacity='0.85'/><circle cx='-30' cy='-40' r='24' fill='#7A748C' stroke='#141218' stroke-width='4' opacity='0.85'/><circle cx='10' cy='-70' r='22' fill='#7A748C' stroke='#141218' stroke-width='4' opacity='0.85'/>",
+     "anim": {
+      "drift": [
+       10,
+       -30
+      ],
+      "pulse": 0.1,
+      "period": 1.0
+     }
+    },
+    {
+     "id": "sm9b",
+     "x": 230,
+     "y": 520,
+     "scale": 0.7,
+     "svg": "<circle cx='0' cy='0' r='34' fill='#7A748C' stroke='#141218' stroke-width='4' opacity='0.85'/><circle cx='36' cy='-30' r='28' fill='#7A748C' stroke='#141218' stroke-width='4' opacity='0.85'/><circle cx='-30' cy='-40' r='24' fill='#7A748C' stroke='#141218' stroke-width='4' opacity='0.85'/><circle cx='10' cy='-70' r='22' fill='#7A748C' stroke='#141218' stroke-width='4' opacity='0.85'/>",
+     "anim": {
+      "drift": [
+       -8,
+       -24
+      ],
+      "pulse": 0.12,
+      "period": 1.3
+     }
+    }
+   ]
+  },
+  {
+   "start": "So you fire off",
+   "bg": "city_day",
+   "camera": "push",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 1.0,
+     "opacity": 0.4,
+     "y0": 120
+    }
+   ],
+   "objects": [
+    {
+     "id": "q10a",
+     "x": 120,
+     "y": 470,
+     "svg": "<circle r='78' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><path d='M-30 66 L-56 104 L-4 74 Z' fill='#F4F1FF' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><g transform='scale(0.8)'><circle r='40' fill='none' stroke='#FFD27A' stroke-width='14'/><circle r='40' fill='none' stroke='#141218' stroke-width='3'/><path d='M-16 -60 L0 -80 L16 -60 L0 -46 Z' fill='#7FD1FF' stroke='#141218' stroke-width='4'/></g>",
+     "opacity": 0,
+     "scale": 0.4,
+     "keys": [
+      {
+       "at": "Who do I marry",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.25,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 8,
+      "period": 1.0
+     },
+     "front": true
+    },
+    {
+     "id": "q10b",
+     "x": 270,
+     "y": 420,
+     "svg": "<circle r='78' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><path d='M-30 66 L-56 104 L-4 74 Z' fill='#F4F1FF' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><g transform='scale(0.8)'><path d='M-60 -10 L0 -64 L60 -10 Z' fill='#FF6B6B' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><rect x='-46' y='-10' width='92' height='70' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><rect x='-12' y='20' width='24' height='40' fill='#8A5A3A' stroke='#141218' stroke-width='4'/></g>",
+     "opacity": 0,
+     "scale": 0.4,
+     "keys": [
+      {
+       "at": "Where do I live",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.25,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 8,
+      "period": 1.1
+     },
+     "front": true
+    },
+    {
+     "id": "q10c",
+     "x": 420,
+     "y": 470,
+     "svg": "<circle r='78' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><path d='M-30 66 L-56 104 L-4 74 Z' fill='#F4F1FF' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><g transform='scale(0.8)'><path d='M-50 60 Q-70 0 -30 -30 L-20 -50 L20 -50 L30 -30 Q70 0 50 60 Z' fill='#C8FF4D' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><text x='0' y='38' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='54' fill='#141218'>$</text></g>",
+     "opacity": 0,
+     "scale": 0.4,
+     "keys": [
+      {
+       "at": "Do I get rich",
+       "opacity": 1,
+       "scale": 1.0,
+       "dur": 0.25,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 8,
+      "period": 1.2
+     },
+     "front": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 220,
+     "y": 812,
+     "scale": 1.25,
+     "pose": "point",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "Where do I live",
+       "pose": "cheer",
+       "dur": 0.12
+      },
+      {
+       "at": "Do I get rich",
+       "pose": "point",
+       "face": "determined",
+       "dur": 0.12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Old you shakes",
+   "bg": "warm_interior",
+   "props": "<rect x='250' y='620' width='270' height='130' rx='20' fill='#5A7BD8' stroke='#141218' stroke-width='6'/><rect x='250' y='690' width='270' height='70' rx='12' fill='#6F8FE6' stroke='#141218' stroke-width='6'/><rect x='262' y='760' width='18' height='46' fill='#6B4A3A' stroke='#141218' stroke-width='4'/><rect x='490' y='760' width='18' height='46' fill='#6B4A3A' stroke='#141218' stroke-width='4'/>",
+   "camera": "closeup",
+   "focus": "old",
+   "zoom": 2.2,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 12
+    },
+    {
+     "type": "glitch"
+    }
+   ],
+   "objects": [
+    {
+     "id": "cn11",
+     "x": 300,
+     "y": 740,
+     "svg": "<path d='M0 -70 L0 90 M0 -70 Q0 -96 22 -96 Q40 -96 40 -78' stroke='#8A5A3A' stroke-width='10' fill='none' stroke-linecap='round'/>",
+     "front": true,
+     "keys": [
+      {
+       "at": 0,
+       "attach": "old.hand",
+       "dx": 0,
+       "dy": 60
+      }
+     ]
+    },
+    {
+     "id": "x11",
+     "x": 200,
+     "y": 470,
+     "svg": "<path d='M-40 -40 L40 40 M40 -40 L-40 40' stroke='#FF6B6B' stroke-width='18' stroke-linecap='round'/>",
+     "opacity": 0,
+     "scale": 0.4,
+     "keys": [
+      {
+       "at": "it changes",
+       "opacity": 1,
+       "scale": 1.4,
+       "dur": 0.25,
+       "ease": "back"
+      }
+     ],
+     "front": true,
+     "anim": {
+      "pulse": 0.08,
+      "period": 0.5
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "old",
+     "char": "hero",
+     "x": 300,
+     "y": 812,
+     "scale": 1.12,
+     "flip": true,
+     "pose": "tired",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "shakes their head",
+       "look": -1,
+       "dur": 0.2
+      },
+      {
+       "at": "shakes their head+0.3",
+       "look": 1,
+       "dur": 0.2
+      },
+      {
+       "at": "shakes their head+0.6",
+       "look": -1,
+       "dur": 0.2
+      },
+      {
+       "at": "If I tell you",
+       "look": 0,
+       "pose": "point",
+       "face": "determined",
+       "dur": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "So why come back",
+   "bg": "night_city",
+   "camera": "zoom_in",
+   "cx": 270,
+   "cy": 560,
+   "zoom": 1.25,
+   "transition": "zoom",
+   "fx": [
+    "stars",
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 560,
+     "r": 60,
+     "period": 0.9,
+     "color": "#FFD27A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "qm12",
+     "x": 270,
+     "y": 560,
+     "scale": 1.4,
+     "svg": "<text x='0' y='40' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='150' fill='#FFD27A' stroke='#141218' stroke-width='5'>?</text>",
+     "anim": {
+      "bob": 10,
+      "sway": 6,
+      "pulse": 0.06,
+      "period": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "start": "Old you grabs",
+   "bg": "warm_interior",
+   "props": "<rect x='20' y='470' width='150' height='340' fill='#8A5A3A' stroke='#141218' stroke-width='6'/><rect x='34' y='484' width='122' height='326' fill='#2A2140' stroke='#141218' stroke-width='4'/><circle cx='140' cy='650' r='8' fill='#FFD27A'/>",
+   "camera": "drift",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 12
+    },
+    {
+     "type": "alarm",
+     "period": 1.2,
+     "color": "#FFD27A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "cn13",
+     "x": 300,
+     "y": 740,
+     "svg": "<path d='M0 -70 L0 90 M0 -70 Q0 -96 22 -96 Q40 -96 40 -78' stroke='#8A5A3A' stroke-width='10' fill='none' stroke-linecap='round'/>",
+     "front": true,
+     "keys": [
+      {
+       "at": 0,
+       "attach": "old.hand",
+       "dx": 0,
+       "dy": 60
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 160,
+     "y": 812,
+     "scale": 1.3,
+     "pose": "idle",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "for one question",
+       "face": "shocked",
+       "dur": 0.12
+      }
+     ]
+    },
+    {
+     "id": "old",
+     "char": "hero",
+     "x": 390,
+     "y": 812,
+     "scale": 1.12,
+     "flip": true,
+     "pose": "tired",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "grabs your shoulders",
+       "x": 260,
+       "pose": "hold",
+       "dur": 0.2,
+       "sfx": "thud"
+      },
+      {
+       "at": "I spent my whole life",
+       "face": "sad",
+       "dur": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Where did you put",
+   "bg": "earth_orbit",
+   "camera": "reveal",
+   "cx": 270,
+   "cy": 560,
+   "zoom": 2.2,
+   "transition": "flash",
+   "fx": [
+    "stars",
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 560,
+     "spin": 14,
+     "opacity": 0.18,
+     "color": "#FFD27A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "rm14",
+     "x": 270,
+     "y": 580,
+     "scale": 1.5,
+     "rot": -12,
+     "svg": "<rect x='-34' y='-100' width='68' height='200' rx='22' fill='#3A3350' stroke='#141218' stroke-width='7'/><circle cx='0' cy='-66' r='13' fill='#FF6B6B' stroke='#141218' stroke-width='4'/><rect x='-22' y='-36' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='4' y='-36' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='-22' y='-10' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='4' y='-10' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='-22' y='16' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='4' y='16' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='-22' y='42' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='4' y='42' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><circle cx='0' cy='-108' r='6' fill='#FF6B6B'/>",
+     "anim": {
+      "sway": 8,
+      "bob": 8,
+      "period": 1.2
+     }
+    }
+   ]
+  },
+  {
+   "bg": "void",
+   "camera": "static",
+   "fx": [
+    {
+     "type": "warp",
+     "x": 270,
+     "y": 640,
+     "n": 40,
+     "speed": 1.2,
+     "color": "#9B7BFF"
+    },
+    {
+     "type": "dust",
+     "n": 14
+    }
+   ],
+   "objects": [
+    {
+     "id": "pt15",
+     "x": 270,
+     "y": 640,
+     "scale": 1.15,
+     "svg": "<ellipse rx='190' ry='174.8' fill='none' stroke='#9B7BFF' stroke-width='10' stroke-dasharray='40 18' opacity='0.9'/><ellipse rx='150' ry='138.0' fill='none' stroke='#7FD1FF' stroke-width='9' stroke-dasharray='28 14' opacity='0.9'/><ellipse rx='110' ry='101.2' fill='none' stroke='#C8FF4D' stroke-width='8' stroke-dasharray='20 12' opacity='0.85'/><ellipse rx='72' ry='66.24000000000001' fill='none' stroke='#FFD27A' stroke-width='7' stroke-dasharray='14 10' opacity='0.8'/><circle r='40' fill='#F4F1FF' opacity='0.85'/>",
+     "anim": {
+      "spin": 90,
+      "pulse": 0.04,
+      "period": 1.0
+     }
+    },
+    {
+     "id": "ck15",
+     "x": 270,
+     "y": 640,
+     "scale": 0.9,
+     "svg": "<circle r='70' fill='#F4F1FF' stroke='#141218' stroke-width='7'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(0)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(30)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(60)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(90)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(120)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(150)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(180)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(210)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(240)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(270)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(300)'/><path d='M0 -60 L0 -50' stroke='#141218' stroke-width='5' transform='rotate(330)'/>",
+     "opacity": 0.9
+    },
+    {
+     "id": "hl15",
+     "x": 270,
+     "y": 640,
+     "scale": 0.9,
+     "svg": "<path d='M0 0 L0 -50' stroke='#141218' stroke-width='8' stroke-linecap='round'/>",
+     "anim": {
+      "spin": 720
+     }
+    },
+    {
+     "id": "hs15",
+     "x": 270,
+     "y": 640,
+     "scale": 0.9,
+     "svg": "<path d='M0 0 L0 -32' stroke='#FF6B6B' stroke-width='8' stroke-linecap='round'/><circle r='8' fill='#141218'/>",
+     "anim": {
+      "spin": 120
+     }
+    },
+    {
+     "id": "rm15",
+     "x": 400,
+     "y": 760,
+     "scale": 0.7,
+     "rot": 30,
+     "svg": "<rect x='-34' y='-100' width='68' height='200' rx='22' fill='#3A3350' stroke='#141218' stroke-width='7'/><circle cx='0' cy='-66' r='13' fill='#FF6B6B' stroke='#141218' stroke-width='4'/><rect x='-22' y='-36' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='4' y='-36' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='-22' y='-10' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='4' y='-10' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='-22' y='16' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='4' y='16' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='-22' y='42' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><rect x='4' y='42' width='18' height='16' rx='4' fill='#C9C4D8' stroke='#141218' stroke-width='3'/><circle cx='0' cy='-108' r='6' fill='#FF6B6B'/>",
+     "front": true,
+     "anim": {
+      "spin": 50,
+      "bob": 10,
+      "period": 1.4
+     }
+    }
+   ],
+   "start": "Because I never found it",
+   "transition": "whip",
+   "whip_dir": "left"
   }
  ],
- "hud": []
+ "hud": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "until": "You were digging",
+   "text": "KNOCKED ON YOUR DOOR?",
+   "color": "#FFD27A",
+   "size": 40,
+   "top": 160,
+   "captions": false,
+   "small": "WHAT IF 80-YEAR-OLD YOU"
+  },
+  {
+   "type": "title",
+   "at": "You get one minute",
+   "until": "You were digging",
+   "text": "1 MINUTE",
+   "color": "#C8FF4D",
+   "size": 90,
+   "top": 160,
+   "captions": true,
+   "small": "TOGETHER",
+   "sfx": ""
+  },
+  {
+   "type": "note",
+   "at": "A bit shorter",
+   "until": "Bigger ears",
+   "label": "REAL SCIENCE",
+   "text": "Spine discs thin out with age."
+  },
+  {
+   "type": "title",
+   "at": "about three billion",
+   "until": "And almost none",
+   "text": "3,000,000,000",
+   "color": "#FF6B6B",
+   "size": 64,
+   "top": 160,
+   "captions": true,
+   "small": "HEARTBEATS BY 80"
+  },
+  {
+   "type": "title",
+   "at": "about once a month",
+   "until": "Same you",
+   "text": "NEW SKIN",
+   "color": "#C8FF4D",
+   "size": 80,
+   "top": 160,
+   "captions": true,
+   "small": "EVERY MONTH"
+  },
+  {
+   "type": "title",
+   "at": "If I tell you",
+   "until": "So why come back",
+   "text": "IT CHANGES",
+   "color": "#7FD1FF",
+   "size": 72,
+   "top": 160,
+   "captions": true,
+   "small": "KNOWING THE FUTURE"
+  },
+  {
+   "type": "title",
+   "at": "Where did you put",
+   "until": "Because I never found it",
+   "text": "THE REMOTE?!",
+   "color": "#FFD27A",
+   "size": 96,
+   "top": 160,
+   "captions": true,
+   "sfx": "thud"
+  }
+ ],
+ "music": [
+  {
+   "track": "music/the-forest-awakes.mp3",
+   "at": 0
+  },
+  {
+   "track": "music/now-or-never.mp3",
+   "at": "Out on the lawn"
+  },
+  {
+   "track": "music/remember.mp3",
+   "at": "Old you grabs"
+  }
+ ],
+ "music_db_below_voice": 20,
+ "thumbnail": "very, very old",
+ "accent": "#C8FF4D",
+ "highlights": {
+  "three billion": "amber",
+  "time machine": "green",
+  "the remote": "amber"
+ },
+ "shakes": [
+  {
+   "at": "and now you're staring",
+   "amp": 10,
+   "dur": 0.35,
+   "sfx": "thud"
+  },
+  {
+   "at": "a time machine",
+   "amp": 12,
+   "dur": 0.45
+  },
+  {
+   "at": "put the remote",
+   "amp": 16,
+   "dur": 0.5,
+   "sfx": ""
+  }
+ ],
+ "flashes": [
+  {
+   "at": "Where did you put",
+   "dur": 0.15,
+   "color": "#fff"
+  }
+ ]
 }

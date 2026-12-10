@@ -1629,12 +1629,13 @@
  {
   "id": 105,
   "v": 2,
-  "status": "planned",
-  "title": "What If You Could Meet Your Future Self?",
+  "status": "used",
+  "title": "What If You Met Your Future Self?",
   "lane": "TIME",
   "premise": "For one minute you meet yourself at eighty.",
   "science": "Your body constantly replaces its cells, so your future self is made of mostly different atoms.",
-  "twist": "Your future self came back to ask you for advice."
+  "twist": "Your future self came back to ask you for advice.",
+  "ep": 77
  },
  {
   "id": 106,
