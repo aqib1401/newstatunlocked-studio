@@ -1,0 +1,11 @@
+{
+ "ep": 75,
+ "script": "What if your eyes could see through anything? Walls, bodies, the whole house... real X-ray eyes. You wake up, stare at your bedroom wall... and see total darkness. Because X-ray eyes need X-rays, and Earth's air soaks up almost every X-ray the Sun sends us. That's why X-ray telescopes have to fly in space. So your eyes start shining their own, stronger than any hospital machine... and they won't switch off. Now it works. At breakfast, your mom is a grinning skeleton, because X-rays slide through skin but get stopped by bone and metal. Her wedding ring shows up on a finger bone, just like the first X-ray photo ever taken, in 1895. She hides the cookie tin behind her back... you see it anyway. Then you open your math book... and every page is blank. Paper and ink are too thin to stop X-rays, so books, signs and even phone screens show nothing but shadows. You can see through a brick wall, but you can't read the word exit. That night, Mom hides the tin somewhere new. You scan the whole house... there it is, a dark metal box, three walls away. You open it. No cookies. Just a note... that you can't read.",
+ "voiceover": "voiceover.wav",
+ "scenes": [
+  {
+   "bg": "void"
+  }
+ ],
+ "hud": []
+}
