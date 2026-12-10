@@ -1584,12 +1584,13 @@
  {
   "id": 101,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Could See Through Walls?",
   "lane": "BODY",
   "premise": "Your eyes work like an X-ray machine.",
   "science": "X-rays pass through skin and walls but are stopped by bone and metal, which is why skeletons glow on scans.",
-  "twist": "You can see everyone's skeleton, all the time, and so can your little brother's dog."
+  "twist": "You can see everyone's skeleton, all the time, and so can your little brother's dog.",
+  "ep": 75
  },
  {
   "id": 102,
