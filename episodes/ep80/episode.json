@@ -4,8 +4,1282 @@
  "voiceover": "voiceover.wav",
  "scenes": [
   {
-   "bg": "void"
+   "bg": "space",
+   "props": "<path d='M40 900 L400 470' stroke='#7FD1FF' stroke-width='62.4' opacity='0.18' stroke-linecap='round'/><path d='M40 900 L400 470' stroke='#3A6BD5' stroke-width='26' stroke-linecap='round'/><path d='M40 900 L400 470' stroke='#BFF6FF' stroke-width='9.1' stroke-linecap='round'/><path d='M40 900 L400 470' stroke='#FFFFFF' stroke-width='3' stroke-dasharray='14 18'/>",
+   "fx": [
+    "stars",
+    {
+     "type": "pulse",
+     "x": 410,
+     "y": 460,
+     "r": 90,
+     "period": 1.4,
+     "color": "#F4F1FF"
+    }
+   ],
+   "camera": "pull",
+   "objects": [
+    {
+     "id": "m1",
+     "x": 410,
+     "y": 450,
+     "svg": "<circle r='123.5' fill='#F4F1FF' opacity='0.12'/><circle r='95' fill='#CFCBDA' stroke='#141218' stroke-width='7'/><circle cx='-28.5' cy='-28.5' r='19.0' fill='#A8A3B8' stroke='#141218' stroke-width='4'/><circle cx='34.199999999999996' cy='19.0' r='24.7' fill='#A8A3B8' stroke='#141218' stroke-width='4'/><circle cx='-19.0' cy='47.5' r='11.399999999999999' fill='#A8A3B8' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "bob": 5,
+      "period": 3.0,
+      "spin": 3
+     }
+    },
+    {
+     "id": "hs1",
+     "x": 60,
+     "y": 920,
+     "svg": "<rect x='-90' y='-120' width='180' height='120' fill='#F4E3C8' stroke='#141218' stroke-width='6'/><path d='M-110 -116 L0 -200 L110 -116 Z' fill='#C9503A' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><rect x='-22' y='-74' width='44' height='74' fill='#6B4A3A' stroke='#141218' stroke-width='5'/><circle cx='12' cy='-36' r='4' fill='#FFD27A'/><rect x='-72' y='-96' width='36' height='32' fill='#FFE9A8' stroke='#141218' stroke-width='4'/><rect x='38' y='-96' width='36' height='32' fill='#FFE9A8' stroke='#141218' stroke-width='4'/>",
+     "scale": 0.45
+    },
+    {
+     "id": "dot1",
+     "x": 70,
+     "y": 880,
+     "svg": "<circle r='12' fill='#C8FF4D' stroke='#141218' stroke-width='4'/>",
+     "scale": 0.8,
+     "keys": [
+      {
+       "at": 0.2,
+       "x": 200,
+       "y": 720,
+       "dur": 3.5,
+       "ease": "linear"
+      }
+     ],
+     "anim": {
+      "pulse": 0.2,
+      "period": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "start": "A glowing road runs",
+   "bg": "dusk",
+   "camera": "tilt_up",
+   "from_y": 640,
+   "to_y": 470,
+   "zoom": 1.3,
+   "transition": "cut",
+   "props": "<path d='M200 812 L560 120' stroke='#7FD1FF' stroke-width='72.0' opacity='0.18' stroke-linecap='round'/><path d='M200 812 L560 120' stroke='#3A6BD5' stroke-width='30' stroke-linecap='round'/><path d='M200 812 L560 120' stroke='#BFF6FF' stroke-width='10.5' stroke-linecap='round'/><path d='M200 812 L560 120' stroke='#FFFFFF' stroke-width='3' stroke-dasharray='14 18'/>",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 0.5,
+     "opacity": 0.5
+    }
+   ],
+   "objects": [
+    {
+     "id": "hs2",
+     "x": 110,
+     "y": 815,
+     "svg": "<rect x='-90' y='-120' width='180' height='120' fill='#F4E3C8' stroke='#141218' stroke-width='6'/><path d='M-110 -116 L0 -200 L110 -116 Z' fill='#C9503A' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><rect x='-22' y='-74' width='44' height='74' fill='#6B4A3A' stroke='#141218' stroke-width='5'/><circle cx='12' cy='-36' r='4' fill='#FFD27A'/><rect x='-72' y='-96' width='36' height='32' fill='#FFE9A8' stroke='#141218' stroke-width='4'/><rect x='38' y='-96' width='36' height='32' fill='#FFE9A8' stroke='#141218' stroke-width='4'/>",
+     "scale": 0.9
+    },
+    {
+     "id": "helm",
+     "x": 230,
+     "y": 600,
+     "svg": "<circle r='38' fill='#BFE3FF' opacity='0.25' stroke='#F4F1FF' stroke-width='5'/><path d='M-22 -22 Q-8 -34 10 -32' stroke='#FFFFFF' stroke-width='6' fill='none' stroke-linecap='round'/>",
+     "front": true,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "zip up a space suit",
+       "opacity": 1,
+       "dur": 0.3,
+       "ease": "back",
+       "sfx": "click"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 230,
+     "y": 812,
+     "scale": 1.0,
+     "pose": "idle",
+     "face": "happy",
+     "shadow": false,
+     "look": 0.5,
+     "keys": [
+      {
+       "at": "zip up a space suit",
+       "pose": "cheer",
+       "face": "determined",
+       "dur": 0.2
+      },
+      {
+       "at": "start walking",
+       "x": 330,
+       "y": 640,
+       "dur": 2.0,
+       "cycle": "walk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Hour two",
+   "bg": "snow",
+   "camera": "pan_right",
+   "transition": "whip",
+   "props": "<path d='M-60 560 L620 560' stroke='#7FD1FF' stroke-width='62.4' opacity='0.18' stroke-linecap='round'/><path d='M-60 560 L620 560' stroke='#3A6BD5' stroke-width='26' stroke-linecap='round'/><path d='M-60 560 L620 560' stroke='#BFF6FF' stroke-width='9.1' stroke-linecap='round'/><path d='M-60 560 L620 560' stroke='#FFFFFF' stroke-width='3' stroke-dasharray='14 18'/>",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 1.0,
+     "opacity": 0.6,
+     "y0": 600,
+     "h": 200
+    },
+    {
+     "type": "snow",
+     "n": 20
+    }
+   ],
+   "objects": [
+    {
+     "id": "pk",
+     "x": 270,
+     "y": 880,
+     "svg": "<path d='M-200 0 L-40 -260 L20 -200 L60 -240 L220 0 Z' fill='#8C88A8' stroke='#141218' stroke-width='7' stroke-linejoin='round'/><path d='M-98 -166 L-40 -260 L20 -200 L60 -240 L106 -170 L60 -190 L20 -150 L-40 -200 Z' fill='#F4F1FF' stroke='#141218' stroke-width='5' stroke-linejoin='round'/><path d='M-40 -260 L-40 -300' stroke='#141218' stroke-width='4'/><path d='M-40 -300 L-10 -290 L-40 -280 Z' fill='#FF6B6B' stroke='#141218' stroke-width='3'/>",
+     "scale": 1.1
+    },
+    {
+     "id": "jet",
+     "x": 760,
+     "y": 430,
+     "svg": "<path d='M-200 0 Q-200 -34 -150 -38 L170 -38 Q215 -34 230 0 Q215 30 170 34 L-150 34 Q-200 30 -200 0 Z' fill='#F4F1FF' stroke='#141218' stroke-width='7'/><path d='M-150 -38 L-205 -110 L-165 -110 L-100 -38 Z' fill='#5A6BD5' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><path d='M-20 10 L-90 90 L-40 90 L60 10 Z' fill='#D8D4E8' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><path d='M200 -14 Q215 -10 222 0 L196 0 Z' fill='#141218'/><circle cx='-120' cy='-10' r='9' fill='#7FD1FF' stroke='#141218' stroke-width='3'/><circle cx='-88' cy='-10' r='9' fill='#7FD1FF' stroke='#141218' stroke-width='3'/><circle cx='-56' cy='-10' r='9' fill='#7FD1FF' stroke='#141218' stroke-width='3'/><circle cx='-24' cy='-10' r='9' fill='#7FD1FF' stroke='#141218' stroke-width='3'/><circle cx='8' cy='-10' r='9' fill='#7FD1FF' stroke='#141218' stroke-width='3'/><circle cx='40' cy='-10' r='9' fill='#7FD1FF' stroke='#141218' stroke-width='3'/><circle cx='72' cy='-10' r='9' fill='#7FD1FF' stroke='#141218' stroke-width='3'/><circle cx='104' cy='-10' r='9' fill='#7FD1FF' stroke='#141218' stroke-width='3'/><circle cx='136' cy='-10' r='9' fill='#7FD1FF' stroke='#141218' stroke-width='3'/><circle cx='168' cy='-10' r='9' fill='#7FD1FF' stroke='#141218' stroke-width='3'/>",
+     "scale": 0.75,
+     "front": true,
+     "keys": [
+      {
+       "at": "a jet roars past",
+       "x": -300,
+       "dur": 2.6,
+       "ease": "linear",
+       "sfx": "whoosh"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 160,
+     "y": 548,
+     "scale": 0.75,
+     "pose": "walk_a",
+     "face": "shocked",
+     "shadow": false,
+     "look": 0.6,
+     "keys": [
+      {
+       "at": "Hour two",
+       "x": 260,
+       "dur": 5.0,
+       "cycle": "walk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "full of people pressing",
+   "bg": "sky",
+   "camera": "zoom_in",
+   "cx": 270,
+   "cy": 580,
+   "zoom": 1.2,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "speedlines",
+     "dir": "left",
+     "speed": 1.2
+    },
+    {
+     "type": "clouds",
+     "speed": 2.0,
+     "opacity": 0.5
+    }
+   ],
+   "objects": [
+    {
+     "id": "win",
+     "x": 270,
+     "y": 600,
+     "svg": "<rect x='-280' y='-120' width='560' height='240' rx='40' fill='#F4F1FF' stroke='#141218' stroke-width='8'/><rect x='-280' y='70' width='560' height='16' fill='#5A6BD5'/>",
+     "anim": {
+      "bob": 4,
+      "period": 0.8
+     }
+    },
+    {
+     "id": "f0",
+     "x": 120,
+     "y": 590,
+     "svg": "<circle r='34' fill='#7FD1FF' stroke='#141218' stroke-width='6'/><circle r='26' fill='#F2C3A8'/><circle cx='-9' cy='-4' r='4' fill='#141218'/><circle cx='9' cy='-4' r='4' fill='#141218'/><ellipse cx='0' cy='12' rx='7' ry='9' fill='#141218'/>",
+     "scale": 1.3,
+     "anim": {
+      "bob": 3,
+      "period": 0.5
+     }
+    },
+    {
+     "id": "f1",
+     "x": 270,
+     "y": 590,
+     "svg": "<circle r='34' fill='#7FD1FF' stroke='#141218' stroke-width='6'/><circle r='26' fill='#F2C3A8'/><circle cx='-9' cy='-4' r='4' fill='#141218'/><circle cx='9' cy='-4' r='4' fill='#141218'/><ellipse cx='0' cy='12' rx='7' ry='9' fill='#141218'/>",
+     "scale": 1.3,
+     "anim": {
+      "bob": 3,
+      "period": 0.6
+     }
+    },
+    {
+     "id": "f2",
+     "x": 420,
+     "y": 590,
+     "svg": "<circle r='34' fill='#7FD1FF' stroke='#141218' stroke-width='6'/><circle r='26' fill='#F2C3A8'/><circle cx='-9' cy='-4' r='4' fill='#141218'/><circle cx='9' cy='-4' r='4' fill='#141218'/><ellipse cx='0' cy='12' rx='7' ry='9' fill='#141218'/>",
+     "scale": 1.3,
+     "anim": {
+      "bob": 3,
+      "period": 0.7
+     }
+    }
+   ]
+  },
+  {
+   "start": "Hour twenty",
+   "bg": "sky",
+   "camera": "push",
+   "transition": "cut",
+   "props": "",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 0.4,
+     "opacity": 0.5
+    },
+    {
+     "type": "stars",
+     "n": 40
+    }
+   ],
+   "objects": [
+    {
+     "id": "blk",
+     "x": 0,
+     "y": 0,
+     "svg": "<rect x='0' y='0' width='540' height='960' fill='#07060F'/>",
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "turns black at noon",
+       "opacity": 0.92,
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "id": "rd5",
+     "x": 0,
+     "y": 0,
+     "svg": "<path d='M-60 712 L620 712' stroke='#7FD1FF' stroke-width='62.4' opacity='0.18' stroke-linecap='round'/><path d='M-60 712 L620 712' stroke='#3A6BD5' stroke-width='26' stroke-linecap='round'/><path d='M-60 712 L620 712' stroke='#BFF6FF' stroke-width='9.1' stroke-linecap='round'/><path d='M-60 712 L620 712' stroke='#FFFFFF' stroke-width='3' stroke-dasharray='14 18'/>",
+     "front": false
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 120,
+     "y": 700,
+     "scale": 1.0,
+     "pose": "walk_a",
+     "face": "neutral",
+     "shadow": false,
+     "keys": [
+      {
+       "at": "Hour twenty",
+       "x": 330,
+       "dur": 6.0,
+       "cycle": "walk"
+      },
+      {
+       "at": "you got there on foot",
+       "cycle": null,
+       "pose": "cheer",
+       "face": "smug",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Day four",
+   "bg": "earth_orbit",
+   "camera": "drift",
+   "transition": "whip",
+   "whip_dir": "right",
+   "props": "<path d='M-60 712 L620 712' stroke='#7FD1FF' stroke-width='62.4' opacity='0.18' stroke-linecap='round'/><path d='M-60 712 L620 712' stroke='#3A6BD5' stroke-width='26' stroke-linecap='round'/><path d='M-60 712 L620 712' stroke='#BFF6FF' stroke-width='9.1' stroke-linecap='round'/><path d='M-60 712 L620 712' stroke='#FFFFFF' stroke-width='3' stroke-dasharray='14 18'/>",
+   "fx": [
+    "stars",
+    {
+     "type": "speedlines",
+     "dir": "left",
+     "n": 10,
+     "speed": 2.0
+    }
+   ],
+   "objects": [
+    {
+     "id": "iss",
+     "x": 800,
+     "y": 450,
+     "svg": "<rect x='-150' y='-8' width='300' height='16' fill='#9A98A8' stroke='#141218' stroke-width='5'/><rect x='-150' y='-70' width='40' height='54' fill='#3A5AD5' stroke='#141218' stroke-width='4'/><rect x='-150' y='16' width='40' height='54' fill='#3A5AD5' stroke='#141218' stroke-width='4'/><rect x='-100' y='-70' width='40' height='54' fill='#3A5AD5' stroke='#141218' stroke-width='4'/><rect x='-100' y='16' width='40' height='54' fill='#3A5AD5' stroke='#141218' stroke-width='4'/><rect x='60' y='-70' width='40' height='54' fill='#3A5AD5' stroke='#141218' stroke-width='4'/><rect x='60' y='16' width='40' height='54' fill='#3A5AD5' stroke='#141218' stroke-width='4'/><rect x='110' y='-70' width='40' height='54' fill='#3A5AD5' stroke='#141218' stroke-width='4'/><rect x='110' y='16' width='40' height='54' fill='#3A5AD5' stroke='#141218' stroke-width='4'/><rect x='-40' y='-24' width='80' height='48' rx='14' fill='#F4F1FF' stroke='#141218' stroke-width='5'/><rect x='-14' y='-40' width='28' height='80' rx='10' fill='#E8E4FF' stroke='#141218' stroke-width='5'/>",
+     "scale": 0.9,
+     "keys": [
+      {
+       "at": "shoots past",
+       "x": -300,
+       "dur": 1.0,
+       "ease": "linear",
+       "sfx": "whoosh"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 150,
+     "y": 700,
+     "scale": 1.0,
+     "pose": "walk_a",
+     "face": "bored",
+     "shadow": false,
+     "keys": [
+      {
+       "at": "shoots past+0.3",
+       "face": "shocked",
+       "dur": 0.1
+      },
+      {
+       "at": "You're doing five",
+       "x": 250,
+       "dur": 2.0,
+       "cycle": "walk",
+       "face": "bored"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Week two",
+   "bg": "void",
+   "camera": "reveal",
+   "cx": 270,
+   "cy": 600,
+   "zoom": 1.8,
+   "transition": "zoom",
+   "fx": [
+    "stars",
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 600,
+     "r": 160,
+     "period": 1.6,
+     "color": "#FF6B9A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "e7",
+     "x": 270,
+     "y": 600,
+     "svg": "<circle r='87.5' fill='#7FD1FF' opacity='0.15'/><circle r='70' fill='#4F9BFF' stroke='#141218' stroke-width='7'/><path d='M-42.0 -28.0 Q-14.0 -52.5 10.5 -31.5 Q3.5 -7.0 -21.0 -3.5 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/><path d='M14.0 3.5 Q49.0 -3.5 42.0 31.5 Q17.5 49.0 7.0 24.5 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/><path d='M-49.0 21.0 Q-28.0 14.0 -21.0 38.5 Q-42.0 42.0 -49.0 21.0 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/>",
+     "anim": {
+      "spin": 20
+     }
+    },
+    {
+     "id": "bl",
+     "x": 270,
+     "y": 600,
+     "svg": "<ellipse rx='210' ry='120' fill='none' stroke='#FF6B9A' stroke-width='36' opacity='0.35'/><ellipse rx='210' ry='120' fill='none' stroke='#FF6B9A' stroke-width='6' opacity='0.8'/><ellipse rx='140' ry='78' fill='none' stroke='#C8FF4D' stroke-width='26' opacity='0.35'/><ellipse rx='140' ry='78' fill='none' stroke='#C8FF4D' stroke-width='5' opacity='0.8'/>",
+     "scale": 1.0,
+     "anim": {
+      "pulse": 0.05,
+      "period": 1.2
+     }
+    },
+    {
+     "id": "d7",
+     "x": 370,
+     "y": 600,
+     "svg": "<circle r='12' fill='#C8FF4D' stroke='#141218' stroke-width='4'/>",
+     "scale": 0.7,
+     "anim": {
+      "pulse": 0.3,
+      "period": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "start": "Apollo astronauts raced",
+   "bg": "earth_orbit",
+   "camera": "pan_left",
+   "transition": "cut",
+   "props": "<rect x='0' y='520' width='540' height='300' fill='#FF6B9A' opacity='0.16'/><path d='M0 520 L540 520 M0 820 L540 820' stroke='#FF6B9A' stroke-width='5' opacity='0.7' stroke-dasharray='20 14'/><path d='M-60 712 L620 712' stroke='#7FD1FF' stroke-width='62.4' opacity='0.18' stroke-linecap='round'/><path d='M-60 712 L620 712' stroke='#3A6BD5' stroke-width='26' stroke-linecap='round'/><path d='M-60 712 L620 712' stroke='#BFF6FF' stroke-width='9.1' stroke-linecap='round'/><path d='M-60 712 L620 712' stroke='#FFFFFF' stroke-width='3' stroke-dasharray='14 18'/>",
+   "fx": [
+    "stars",
+    {
+     "type": "dust",
+     "n": 30,
+     "speed": 1.2,
+     "color": "#FF6B9A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "cap",
+     "x": -100,
+     "y": 560,
+     "svg": "<path d='M-40 30 L-20 -40 L20 -40 L40 30 Z' fill='#E8E4FF' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><rect x='-36' y='30' width='72' height='60' fill='#C9C5D8' stroke='#141218' stroke-width='6'/><path d='M-24 90 L-34 120 L34 120 L24 90 Z' fill='#6B6880' stroke='#141218' stroke-width='5'/><path d='M-20 124 Q0 190 20 124 Z' fill='#FFB547'/><circle cx='0' cy='-6' r='9' fill='#7FD1FF' stroke='#141218' stroke-width='3'/>",
+     "scale": 0.8,
+     "rot": 90,
+     "keys": [
+      {
+       "at": "Apollo astronauts raced",
+       "x": 700,
+       "dur": 1.6,
+       "ease": "in",
+       "sfx": "whoosh"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 200,
+     "y": 700,
+     "scale": 1.0,
+     "pose": "walk_a",
+     "face": "worried",
+     "shadow": false,
+     "look": 0.3,
+     "keys": [
+      {
+       "at": "walking through them",
+       "x": 300,
+       "dur": 3.0,
+       "cycle": "walk"
+      },
+      {
+       "at": "had better be good",
+       "cycle": null,
+       "pose": "shrug",
+       "face": "worried",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Day three hundred",
+   "bg": "night_city",
+   "camera": "tilt_up",
+   "from_y": 640,
+   "to_y": 450,
+   "zoom": 1.3,
+   "transition": "whip",
+   "props": "<path d='M140 480 L140 760' stroke='#C8FF4D' stroke-width='4' stroke-dasharray='10 12' opacity='0.8'/><path d='M400 480 L400 760' stroke='#C8FF4D' stroke-width='4' stroke-dasharray='10 12' opacity='0.8'/>",
+   "fx": [
+    "stars",
+    {
+     "type": "pulse",
+     "x": 140,
+     "y": 480,
+     "r": 40,
+     "period": 1.0,
+     "color": "#C8FF4D"
+    }
+   ],
+   "objects": [
+    {
+     "id": "s1",
+     "x": 140,
+     "y": 480,
+     "svg": "<rect x='-22' y='-22' width='44' height='44' rx='6' fill='#FFD27A' stroke='#141218' stroke-width='5'/><rect x='-92' y='-14' width='62' height='28' fill='#3A5AD5' stroke='#141218' stroke-width='4'/><rect x='30' y='-14' width='62' height='28' fill='#3A5AD5' stroke='#141218' stroke-width='4'/><path d='M0 22 L0 40' stroke='#141218' stroke-width='4'/><circle cx='0' cy='44' r='7' fill='#F4F1FF' stroke='#141218' stroke-width='3'/>",
+     "scale": 0.8,
+     "anim": {
+      "bob": 4,
+      "period": 1.5
+     }
+    },
+    {
+     "id": "s2",
+     "x": 400,
+     "y": 480,
+     "svg": "<rect x='-22' y='-22' width='44' height='44' rx='6' fill='#FFD27A' stroke='#141218' stroke-width='5'/><rect x='-92' y='-14' width='62' height='28' fill='#3A5AD5' stroke='#141218' stroke-width='4'/><rect x='30' y='-14' width='62' height='28' fill='#3A5AD5' stroke='#141218' stroke-width='4'/><path d='M0 22 L0 40' stroke='#141218' stroke-width='4'/><circle cx='0' cy='44' r='7' fill='#F4F1FF' stroke='#141218' stroke-width='3'/>",
+     "scale": 0.8,
+     "anim": {
+      "bob": 4,
+      "period": 1.8
+     }
+    }
+   ]
+  },
+  {
+   "start": "Out here",
+   "bg": "lab",
+   "camera": "push",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 20,
+     "speed": 0.4
+    }
+   ],
+   "objects": [
+    {
+     "id": "sug",
+     "x": 400,
+     "y": 760,
+     "svg": "<path d='M-46 -70 L46 -70 L52 70 L-52 70 Z' fill='#F4F1FF' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><path d='M-46 -70 L-30 -92 L30 -92 L46 -70' fill='#E8E4FF' stroke='#141218' stroke-width='5'/><text x='0' y='-10' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='24' fill='#5A6BD5'>SUGAR</text><text x='0' y='30' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='32' fill='#141218'>1 KG</text>",
+     "scale": 1.0,
+     "anim": {
+      "bob": 6,
+      "period": 1.6
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 170,
+     "y": 830,
+     "scale": 1.1,
+     "pose": "idle",
+     "face": "happy",
+     "shadow": false,
+     "keys": [
+      {
+       "at": "Every step is",
+       "lift": 120,
+       "pose": "jump",
+       "dur": 1.0,
+       "ease": "out"
+      },
+      {
+       "at": "floaty bounce",
+       "lift": 0,
+       "pose": "walk_a",
+       "dur": 1.0,
+       "ease": "inout"
+      },
+      {
+       "at": "floaty bounce+1.0",
+       "lift": 120,
+       "pose": "jump",
+       "dur": 1.0,
+       "ease": "out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "and your bones start",
+   "bg": "cool_interior",
+   "camera": "zoom_in",
+   "cx": 270,
+   "cy": 600,
+   "zoom": 1.25,
+   "transition": "flash",
+   "props": "<rect x='90' y='430' width='360' height='330' rx='14' fill='#0E1A2A' stroke='#141218' stroke-width='8'/><rect x='104' y='444' width='332' height='302' rx='8' fill='#12324A'/>",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 595,
+     "r": 120,
+     "period": 1.0,
+     "color": "#5BE7FF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "bone",
+     "x": 270,
+     "y": 595,
+     "svg": "<rect x='-26' y='-120' width='52' height='240' rx='20' fill='#EAF6FF'/><circle cx='-26' cy='-128' r='30' fill='#EAF6FF'/><circle cx='26' cy='-128' r='30' fill='#EAF6FF'/><circle cx='-26' cy='128' r='30' fill='#EAF6FF'/><circle cx='26' cy='128' r='30' fill='#EAF6FF'/><circle cx='-8' cy='-60' r='7' fill='#12324A'/><circle cx='10' cy='-20' r='7' fill='#12324A'/><circle cx='-6' cy='30' r='7' fill='#12324A'/><circle cx='12' cy='70' r='7' fill='#12324A'/><circle cx='0' cy='100' r='7' fill='#12324A'/><circle cx='-12' cy='-100' r='7' fill='#12324A'/>",
+     "scale": 0.9,
+     "rot": 20,
+     "anim": {
+      "pulse": 0.03,
+      "period": 0.8
+     },
+     "keys": [
+      {
+       "at": "about one percent",
+       "opacity": 0.55,
+       "dur": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "So every night",
+   "bg": "earth_orbit",
+   "camera": "static",
+   "transition": "cut",
+   "props": "<path d='M-60 712 L620 712' stroke='#7FD1FF' stroke-width='62.4' opacity='0.18' stroke-linecap='round'/><path d='M-60 712 L620 712' stroke='#3A6BD5' stroke-width='26' stroke-linecap='round'/><path d='M-60 712 L620 712' stroke='#BFF6FF' stroke-width='9.1' stroke-linecap='round'/><path d='M-60 712 L620 712' stroke='#FFFFFF' stroke-width='3' stroke-dasharray='14 18'/>",
+   "fx": [
+    "stars"
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 260,
+     "y": 700,
+     "scale": 1.25,
+     "pose": "idle",
+     "face": "determined",
+     "shadow": false,
+     "keys": [
+      {
+       "at": "you do squats",
+       "pose": "crouch",
+       "dur": 0.3
+      },
+      {
+       "at": "you do squats+0.4",
+       "pose": "cheer",
+       "dur": 0.3
+      },
+      {
+       "at": "you do squats+0.8",
+       "pose": "crouch",
+       "dur": 0.3
+      },
+      {
+       "at": "on the road",
+       "pose": "cheer",
+       "dur": 0.3
+      },
+      {
+       "at": "on the road+0.4",
+       "pose": "crouch",
+       "dur": 0.3
+      },
+      {
+       "at": "on the road+0.8",
+       "pose": "idle",
+       "dur": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Year one",
+   "bg": "night_city",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 2.2,
+   "transition": "cut",
+   "fx": [
+    "stars"
+   ],
+   "objects": [
+    {
+     "id": "map",
+     "x": 300,
+     "y": 690,
+     "svg": "<rect x='-60' y='-44' width='120' height='88' rx='6' fill='#FFF3D6' stroke='#141218' stroke-width='5'/><circle cx='-38' cy='10' r='12' fill='#4F9BFF' stroke='#141218' stroke-width='3'/><circle cx='40' cy='-12' r='8' fill='#CFCBDA' stroke='#141218' stroke-width='3'/><path d='M-26 6 L32 -10' stroke='#FF6B6B' stroke-width='3' stroke-dasharray='5 5'/>",
+     "front": true,
+     "scale": 0.9,
+     "anim": {
+      "sway": 3,
+      "period": 1.2
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 250,
+     "y": 812,
+     "scale": 1.3,
+     "pose": "hold",
+     "face": "neutral",
+     "shadow": false,
+     "look": 0.4,
+     "keys": [
+      {
+       "at": "your heart sinks",
+       "face": "shocked",
+       "dur": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "The Moon is three hundred",
+   "bg": "void",
+   "camera": "pan_right",
+   "transition": "zoom",
+   "props": "<path d='M110 600 L450 600' stroke='#F4F1FF' stroke-width='5' stroke-dasharray='12 12' opacity='0.8'/><path d='M110 600 L146 600' stroke='#C8FF4D' stroke-width='12' stroke-linecap='round'/><text x='128' y='660' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='22' fill='#C8FF4D'>YEAR 1</text><text x='450' y='690' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='22' fill='#F4F1FF'>MOON</text>",
+   "fx": [
+    "stars"
+   ],
+   "objects": [
+    {
+     "id": "e14",
+     "x": 90,
+     "y": 600,
+     "svg": "<circle r='42.5' fill='#7FD1FF' opacity='0.15'/><circle r='34' fill='#4F9BFF' stroke='#141218' stroke-width='7'/><path d='M-20.4 -13.600000000000001 Q-6.800000000000001 -25.5 5.1 -15.3 Q1.7000000000000002 -3.4000000000000004 -10.2 -1.7000000000000002 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/><path d='M6.800000000000001 1.7000000000000002 Q23.799999999999997 -1.7000000000000002 20.4 15.3 Q8.5 23.799999999999997 3.4000000000000004 11.899999999999999 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/><path d='M-23.799999999999997 10.2 Q-13.600000000000001 6.800000000000001 -10.2 18.700000000000003 Q-20.4 20.4 -23.799999999999997 10.2 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/>",
+     "anim": {
+      "spin": 30
+     }
+    },
+    {
+     "id": "m14",
+     "x": 455,
+     "y": 600,
+     "svg": "<circle r='36.4' fill='#F4F1FF' opacity='0.12'/><circle r='28' fill='#CFCBDA' stroke='#141218' stroke-width='7'/><circle cx='-8.4' cy='-8.4' r='5.6000000000000005' fill='#A8A3B8' stroke='#141218' stroke-width='4'/><circle cx='10.080000000000002' cy='5.6000000000000005' r='7.280000000000001' fill='#A8A3B8' stroke='#141218' stroke-width='4'/><circle cx='-5.6000000000000005' cy='14.000000000000002' r='3.3600000000000003' fill='#A8A3B8' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "bob": 3,
+      "period": 2.0
+     }
+    },
+    {
+     "id": "d14",
+     "x": 110,
+     "y": 600,
+     "svg": "<circle r='12' fill='#C8FF4D' stroke='#141218' stroke-width='4'/>",
+     "keys": [
+      {
+       "at": "only done about a tenth",
+       "x": 146,
+       "dur": 1.0
+      }
+     ],
+     "anim": {
+      "pulse": 0.25,
+      "period": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "start": "Year four",
+   "bg": "space",
+   "camera": "push",
+   "transition": "whip",
+   "fx": [
+    "stars"
+   ],
+   "objects": [
+    {
+     "id": "e15",
+     "x": 270,
+     "y": 560,
+     "svg": "<circle r='50.0' fill='#7FD1FF' opacity='0.15'/><circle r='40' fill='#4F9BFF' stroke='#141218' stroke-width='7'/><path d='M-24.0 -16.0 Q-8.0 -30.0 6.0 -18.0 Q2.0 -4.0 -12.0 -2.0 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/><path d='M8.0 2.0 Q28.0 -2.0 24.0 18.0 Q10.0 28.0 4.0 14.0 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/><path d='M-28.0 12.0 Q-16.0 8.0 -12.0 22.0 Q-24.0 24.0 -28.0 12.0 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/>",
+     "anim": {
+      "spin": 15
+     }
+    },
+    {
+     "id": "glv",
+     "x": 270,
+     "y": 1100,
+     "svg": "<path d='M-70 160 L-70 -10 Q-70 -40 -48 -40 L-48 -120 Q-48 -140 -30 -140 Q-12 -140 -12 -120 L-12 -150 Q-12 -170 6 -170 Q24 -170 24 -150 L24 -130 Q24 -148 42 -148 Q60 -148 60 -128 L60 -96 Q60 -112 76 -112 Q92 -112 92 -92 L92 40 Q92 110 40 160 Z' fill='#F4F1FF' stroke='#141218' stroke-width='8' stroke-linejoin='round'/><rect x='-80' y='130' width='180' height='60' rx='14' fill='#FFB547' stroke='#141218' stroke-width='7'/>",
+     "scale": 0.9,
+     "front": true,
+     "keys": [
+      {
+       "at": "hide behind your hand",
+       "y": 660,
+       "dur": 0.8,
+       "ease": "out"
+      },
+      {
+       "at": "fewer than thirty",
+       "y": 1100,
+       "dur": 0.8,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "id": "rk",
+     "x": -60,
+     "y": 700,
+     "svg": "<path d='M0 -60 Q24 -30 21 30 L-21 30 Q-24 -30 0 -60 Z' fill='#F4F1FF' stroke='#141218' stroke-width='5'/><circle cy='-14' r='9' fill='#7FD1FF' stroke='#141218' stroke-width='4'/><path d='M-21 30 L-36 52 L-15 40 M21 30 L36 52 L15 40' fill='#FF6B6B' stroke='#141218' stroke-width='4'/><path d='M-9 42 Q0 86 9 42 Z' fill='#FFB547'/>",
+     "rot": 60,
+     "scale": 1.0,
+     "keys": [
+      {
+       "at": "needed a rocket",
+       "x": 620,
+       "y": 380,
+       "dur": 1.8,
+       "ease": "in",
+       "sfx": "whoosh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Year eight",
+   "bg": "void",
+   "camera": "drift",
+   "transition": "flash",
+   "fx": [
+    {
+     "type": "glitch"
+    },
+    "stars"
+   ],
+   "objects": [
+    {
+     "id": "m16",
+     "x": 380,
+     "y": 560,
+     "svg": "<circle r='195.0' fill='#F4F1FF' opacity='0.12'/><circle r='150' fill='#CFCBDA' stroke='#141218' stroke-width='7'/><circle cx='-45.0' cy='-45.0' r='30.0' fill='#A8A3B8' stroke='#141218' stroke-width='4'/><circle cx='54.0' cy='30.0' r='39.0' fill='#A8A3B8' stroke='#141218' stroke-width='4'/><circle cx='-30.0' cy='75.0' r='18.0' fill='#A8A3B8' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "spin": 4,
+      "pulse": 0.02,
+      "period": 1.5
+     }
+    },
+    {
+     "id": "e16",
+     "x": 70,
+     "y": 760,
+     "svg": "<circle r='32.5' fill='#7FD1FF' opacity='0.15'/><circle r='26' fill='#4F9BFF' stroke='#141218' stroke-width='7'/><path d='M-15.6 -10.4 Q-5.2 -19.5 3.9 -11.700000000000001 Q1.3 -2.6 -7.8 -1.3 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/><path d='M5.2 1.3 Q18.2 -1.3 15.6 11.700000000000001 Q6.5 18.2 2.6 9.1 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/><path d='M-18.2 7.8 Q-10.4 5.2 -7.8 14.3 Q-15.6 15.6 -18.2 7.8 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/>",
+     "anim": {
+      "spin": 30
+     }
+    },
+    {
+     "id": "ar",
+     "x": 180,
+     "y": 480,
+     "svg": "<path d='M-60 -14 L30 -14 L30 -40 L80 0 L30 40 L30 14 L-60 14 Z' fill='#C8FF4D' stroke='#141218' stroke-width='6' stroke-linejoin='round'/>",
+     "scale": 0.9,
+     "opacity": 0,
+     "rot": 0,
+     "keys": [
+      {
+       "at": "The Moon's pull",
+       "opacity": 1,
+       "dur": 0.3,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 6,
+      "period": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "start": "So you run",
+   "bg": "earth_orbit",
+   "camera": "pan_right",
+   "transition": "cut",
+   "props": "<path d='M-60 560 L620 820' stroke='#7FD1FF' stroke-width='62.4' opacity='0.18' stroke-linecap='round'/><path d='M-60 560 L620 820' stroke='#3A6BD5' stroke-width='26' stroke-linecap='round'/><path d='M-60 560 L620 820' stroke='#BFF6FF' stroke-width='9.1' stroke-linecap='round'/><path d='M-60 560 L620 820' stroke='#FFFFFF' stroke-width='3' stroke-dasharray='14 18'/>",
+   "fx": [
+    {
+     "type": "speedlines",
+     "dir": "right",
+     "speed": 2.0
+    },
+    "stars"
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 80,
+     "y": 600,
+     "scale": 1.0,
+     "pose": "run_a",
+     "face": "happy",
+     "shadow": false,
+     "rot": 20,
+     "keys": [
+      {
+       "at": "So you run",
+       "x": 420,
+       "y": 728,
+       "dur": 2.0,
+       "cycle": "run"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Then after about half",
+   "bg": "mars",
+   "camera": "reveal",
+   "focus": "hero",
+   "zoom": 2.0,
+   "transition": "flash",
+   "props": "<path d='M-60 690 L250 690' stroke='#7FD1FF' stroke-width='62.4' opacity='0.18' stroke-linecap='round'/><path d='M-60 690 L250 690' stroke='#3A6BD5' stroke-width='26' stroke-linecap='round'/><path d='M-60 690 L250 690' stroke='#BFF6FF' stroke-width='9.1' stroke-linecap='round'/><path d='M-60 690 L250 690' stroke='#FFFFFF' stroke-width='3' stroke-dasharray='14 18'/>",
+   "front_props": "",
+   "fx": [
+    "stars",
+    {
+     "type": "dust",
+     "n": 16,
+     "speed": 0.4,
+     "color": "#E8E4FF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "mg",
+     "x": 320,
+     "y": 0,
+     "svg": "<rect x='0' y='700' width='600' height='300' rx='60' fill='#A8A3B8'/><path d='M0 960 L0 760 Q0 700 60 700 Q160 684 260 700 T600 694' fill='none' stroke='#141218' stroke-width='7'/><ellipse cx='90' cy='780' rx='40' ry='14.0' fill='#8C88A0' stroke='#141218' stroke-width='4'/><ellipse cx='330' cy='820' rx='56' ry='19.599999999999998' fill='#8C88A0' stroke='#141218' stroke-width='4'/><ellipse cx='470' cy='750' rx='26' ry='9.1' fill='#8C88A0' stroke='#141218' stroke-width='4'/><ellipse cx='200' cy='900' rx='34' ry='11.899999999999999' fill='#8C88A0' stroke='#141218' stroke-width='4'/>",
+     "keys": [
+      {
+       "at": "Because while you walked",
+       "x": 390,
+       "dur": 5.0,
+       "ease": "linear"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 200,
+     "y": 690,
+     "scale": 1.05,
+     "pose": "walk_a",
+     "face": "determined",
+     "shadow": false,
+     "keys": [
+      {
+       "at": "the road just ends",
+       "cycle": null,
+       "pose": "idle",
+       "face": "shocked",
+       "dur": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "So after nine years",
+   "bg": "space",
+   "camera": "pull",
+   "transition": "cut",
+   "props": "<path d='M40 900 L400 470' stroke='#7FD1FF' stroke-width='62.4' opacity='0.18' stroke-linecap='round'/><path d='M40 900 L400 470' stroke='#3A6BD5' stroke-width='26' stroke-linecap='round'/><path d='M40 900 L400 470' stroke='#BFF6FF' stroke-width='9.1' stroke-linecap='round'/><path d='M40 900 L400 470' stroke='#FFFFFF' stroke-width='3' stroke-dasharray='14 18'/>",
+   "fx": [
+    "stars",
+    {
+     "type": "pulse",
+     "x": 410,
+     "y": 460,
+     "r": 90,
+     "period": 1.4,
+     "color": "#F4F1FF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "m19",
+     "x": 410,
+     "y": 450,
+     "svg": "<circle r='123.5' fill='#F4F1FF' opacity='0.12'/><circle r='95' fill='#CFCBDA' stroke='#141218' stroke-width='7'/><circle cx='-28.5' cy='-28.5' r='19.0' fill='#A8A3B8' stroke='#141218' stroke-width='4'/><circle cx='34.199999999999996' cy='19.0' r='24.7' fill='#A8A3B8' stroke='#141218' stroke-width='4'/><circle cx='-19.0' cy='47.5' r='11.399999999999999' fill='#A8A3B8' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "bob": 5,
+      "period": 3.0,
+      "spin": 3
+     }
+    },
+    {
+     "id": "hs19",
+     "x": 60,
+     "y": 920,
+     "svg": "<rect x='-90' y='-120' width='180' height='120' fill='#F4E3C8' stroke='#141218' stroke-width='6'/><path d='M-110 -116 L0 -200 L110 -116 Z' fill='#C9503A' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><rect x='-22' y='-74' width='44' height='74' fill='#6B4A3A' stroke='#141218' stroke-width='5'/><circle cx='12' cy='-36' r='4' fill='#FFD27A'/><rect x='-72' y='-96' width='36' height='32' fill='#FFE9A8' stroke='#141218' stroke-width='4'/><rect x='38' y='-96' width='36' height='32' fill='#FFE9A8' stroke='#141218' stroke-width='4'/>",
+     "scale": 0.45
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 360,
+     "y": 520,
+     "scale": 0.5,
+     "pose": "crouch",
+     "face": "determined",
+     "shadow": false,
+     "keys": [
+      {
+       "at": "is a jump",
+       "x": 405,
+       "y": 365,
+       "arc": 60,
+       "pose": "jump",
+       "face": "happy",
+       "dur": 0.7,
+       "ease": "out",
+       "sfx": "boing"
+      },
+      {
+       "at": "is a jump+0.8",
+       "pose": "cheer",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
   }
  ],
- "hud": []
+ "hud": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "until": "A glowing road runs",
+   "small": "WHAT IF YOU COULD",
+   "text": "WALK TO THE MOON?",
+   "color": "#C8FF4D",
+   "size": 52,
+   "top": 150
+  },
+  {
+   "type": "marker",
+   "at": "Hour two",
+   "until": "higher than Mount",
+   "label": "HOUR",
+   "text": "2",
+   "color": "#C8FF4D"
+  },
+  {
+   "type": "title",
+   "at": "higher than Mount",
+   "until": "full of people",
+   "small": "HIGHER THAN EVEREST",
+   "text": "10 KM",
+   "color": "#FFD27A",
+   "size": 90,
+   "captions": true
+  },
+  {
+   "type": "marker",
+   "at": "Hour twenty",
+   "until": "turns black",
+   "label": "HOURS",
+   "text": "20",
+   "color": "#C8FF4D"
+  },
+  {
+   "type": "title",
+   "at": "one hundred kilometers",
+   "until": "Day four",
+   "small": "SPACE BEGINS",
+   "text": "100 KM",
+   "color": "#C8FF4D",
+   "size": 90,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "twenty-eight thousand",
+   "until": "You're doing five",
+   "small": "SPACE STATION",
+   "text": "28,000 KM/H",
+   "color": "#FF6B6B",
+   "size": 64,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "You're doing five",
+   "until": "Week two",
+   "small": "YOU",
+   "text": "5 KM/H",
+   "color": "#C8FF4D",
+   "size": 90,
+   "sfx": "thud"
+  },
+  {
+   "type": "marker",
+   "at": "Day three hundred",
+   "until": "thirty-six thousand",
+   "label": "DAY",
+   "text": "300",
+   "color": "#C8FF4D"
+  },
+  {
+   "type": "title",
+   "at": "bag of sugar",
+   "until": "and your bones",
+   "small": "YOU WEIGH ABOUT",
+   "text": "1 KG",
+   "color": "#C8FF4D",
+   "size": 96,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "about one percent",
+   "until": "So every night",
+   "small": "BONE LOSS",
+   "text": "-1% A MONTH",
+   "color": "#5BE7FF",
+   "size": 64,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "three hundred eighty-four",
+   "until": "only done about",
+   "small": "TO THE MOON",
+   "text": "384,000 KM",
+   "color": "#F4F1FF",
+   "size": 70,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "almost nine years",
+   "until": "Year four",
+   "small": "NONSTOP WALKING",
+   "text": "9 YEARS",
+   "color": "#FFD27A",
+   "size": 96,
+   "captions": true
+  },
+  {
+   "type": "marker",
+   "at": "Year eight",
+   "until": "The Moon's pull",
+   "label": "YEAR",
+   "text": "8",
+   "color": "#C8FF4D"
+  },
+  {
+   "type": "title",
+   "at": "walking downhill",
+   "until": "Then after about",
+   "text": "DOWNHILL",
+   "color": "#C8FF4D",
+   "size": 84,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "almost four centimeters",
+   "until": "So after nine years",
+   "small": "THE MOON DRIFTS",
+   "text": "+3.8 CM A YEAR",
+   "color": "#FFD27A",
+   "size": 58,
+   "captions": true
+  }
+ ],
+ "music": [
+  {
+   "track": "music/the-forest-awakes.mp3",
+   "at": 0
+  },
+  {
+   "track": "music/surreptitious.mp3",
+   "at": "Week two"
+  },
+  {
+   "track": "music/from-here.mp3",
+   "at": "Year eight"
+  }
+ ],
+ "music_db_below_voice": 20,
+ "thumbnail": "Hour twenty+1.5",
+ "accent": "#C8FF4D",
+ "show_ep": false,
+ "highlights": {
+  "Mount Everest": "amber",
+  "one hundred kilometers": "green",
+  "twenty-eight thousand": "red",
+  "radiation": "red",
+  "bag of sugar": "green",
+  "nine years": "amber",
+  "downhill": "green",
+  "a jump": "green"
+ },
+ "shakes": [
+  {
+   "at": "a jet roars past",
+   "amp": 12,
+   "dur": 0.6
+  },
+  {
+   "at": "something flips",
+   "amp": 14,
+   "dur": 0.5
+  },
+  {
+   "at": "the road just ends",
+   "amp": 8,
+   "dur": 0.3,
+   "sfx": "thud"
+  }
+ ],
+ "flashes": [
+  {
+   "at": "is a jump+0.5",
+   "dur": 0.15,
+   "color": "#fff"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "glitch",
+   "at": "something flips",
+   "gain": 0.6
+  }
+ ]
 }

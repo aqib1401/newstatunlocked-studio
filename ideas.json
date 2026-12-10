@@ -1792,5 +1792,15 @@
   "premise": "A watch drops you into any year, past or future, for exactly one hour.",
   "science": "Cleopatra closer to the Moon landing than to the Great Pyramid; 372-day years in the T. rex era; the Moon drifts 3.8 cm a year; oceans boil off in about a billion years.",
   "twist": "One trip left: Earth's first sunrise or its last?"
+ },
+ {
+  "title": "What If You Could Walk to the Moon?",
+  "lane": "WORLD",
+  "v": 2,
+  "status": "used",
+  "ep": 80,
+  "premise": "A glowing road runs from your front door to the Moon, and you walk it.",
+  "science": "100 km = space in 20 hours of walking; ISS at 28,000 km/h; Van Allen belts; 2% gravity at geostationary height; 1%/month bone loss; 384,400 km = almost 9 years; the Moon's pull wins for the last tenth; the Moon drifts 3.8 cm a year.",
+  "twist": "The Moon drifted away while you walked, so the last step is a jump."
  }
 ]
