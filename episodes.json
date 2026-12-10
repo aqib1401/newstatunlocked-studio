@@ -2820,5 +2820,23 @@
    "doc_id": "1F7LMNnQxM_dRHXr_hHgjjApG2P89x4zkvduwN1_S-iM",
    "doc_link": "https://docs.google.com/document/d/1F7LMNnQxM_dRHXr_hHgjjApG2P89x4zkvduwN1_S-iM/edit"
   }
+ },
+ {
+  "ep": 70,
+  "v": 2,
+  "title": "What If You Were Stuck on Mars for a Year?",
+  "lane": "WORLD",
+  "shape": "B timeline",
+  "ending": "twist",
+  "duration_s": 78.3,
+  "status": "rendered",
+  "video": "videos/ep70.mp4",
+  "rendered_at": "2026-12-10T00:50:23Z",
+  "critic": "REVISE 6.9 (draft) -> one rewrite applied",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  },
+  "batch": true
  }
 ]

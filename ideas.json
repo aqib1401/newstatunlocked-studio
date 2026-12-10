@@ -1454,12 +1454,13 @@
  {
   "id": 89,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Lived on Mars for a Year?",
   "lane": "WORLD",
   "premise": "A year living on Mars.",
   "science": "Mars gravity is about 38% of Earth's; a year there is 687 Earth days; no magnetic field.",
-  "twist": "Coming home is the hardest part: your body forgot Earth."
+  "twist": "Coming home is the hardest part: your body forgot Earth.",
+  "ep": 70
  },
  {
   "id": 90,
