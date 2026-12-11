@@ -1,5 +1,7 @@
 # DAILY PIPELINE: New Stat Unlocked (v2)
 
+> **PAUSED from Dec 11 to Dec 25, 2026 (Aqib's 2-week growth experiment).** Aqib handed the channel to a single Claude task that is testing a new format; old-format runs would muddy the test. If you are a scheduled run reading this before Dec 26, 2026 (Asia/Karachi), **stop now**: make no episode, upload nothing to Drive, post nothing to Facebook, commit nothing, and end with the one-line report "Paused for the growth experiment until Dec 26." The experiment's own work lives in `experiment/`.
+
 This file is the complete instruction for each scheduled run. Nobody is watching: don't ask questions, don't wait for approval. Make the most reasonable call, keep going, and report at the end.
 
 Two runs happen every day at different times. Each run:
