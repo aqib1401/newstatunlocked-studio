@@ -1,0 +1,587 @@
+{
+ "ep": "x01",
+ "script": "Counting to one billion would take you thirty-one years. One number every second. No sleep, no breaks, no birthdays. Counting to a trillion? Thirty-one thousand years. You'd have to start before humans invented farming. And it's actually worse, because a number like seven hundred seventy-seven million, seven hundred seventy-seven thousand, seven hundred seventy-seven takes about five seconds to say. So you'd still be counting.",
+ "voiceover": "voiceover.wav",
+ "scenes": [
+  {
+   "bg": "void",
+   "transition": "none",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 560,
+     "spin": 8,
+     "opacity": 0.16,
+     "color": "#C8FF4D"
+    },
+    {
+     "type": "dust",
+     "n": 26,
+     "color": "#C8FF4D"
+    }
+   ],
+   "cam_start": {
+    "zoom": 1.3,
+    "cx": 270,
+    "cy": 560
+   },
+   "cam": [
+    {
+     "at": 0,
+     "zoom": 1.0,
+     "cx": 270,
+     "cy": 540,
+     "dur": 2.4,
+     "ease": "out"
+    }
+   ],
+   "objects": [
+    {
+     "id": "ctr",
+     "x": 270,
+     "y": 560,
+     "svg": "<rect x='-230' y='-70' width='460' height='140' rx='22' fill='#1E1A2B' stroke='#141218' stroke-width='8'/><rect x='-218' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='-174' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='-130' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='-86' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='-42' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='2' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='46' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='90' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='134' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='178' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><text y='23' font-size='66' font-weight='900' text-anchor='middle' font-family='Arial' fill='#C8FF4D'>1,000,000,000</text>",
+     "anim": {
+      "pulse": 0.03,
+      "period": 1.0
+     }
+    },
+    {
+     "id": "clk",
+     "x": 270,
+     "y": 720,
+     "svg": "<circle r='110' fill='#FFD27A' opacity='0.08'/><circle r='82' fill='#FFD27A' opacity='0.08'/><circle r='55' fill='#FFD27A' opacity='0.08'/><circle r='60' fill='#F4F1FF' stroke='#141218' stroke-width='10'/><rect x='-4' y='-48' width='8' height='24' rx='3' fill='#141218' transform='rotate(0)'/><rect x='-4' y='-48' width='8' height='12' rx='3' fill='#141218' transform='rotate(30)'/><rect x='-4' y='-48' width='8' height='12' rx='3' fill='#141218' transform='rotate(60)'/><rect x='-4' y='-48' width='8' height='24' rx='3' fill='#141218' transform='rotate(90)'/><rect x='-4' y='-48' width='8' height='12' rx='3' fill='#141218' transform='rotate(120)'/><rect x='-4' y='-48' width='8' height='12' rx='3' fill='#141218' transform='rotate(150)'/><rect x='-4' y='-48' width='8' height='24' rx='3' fill='#141218' transform='rotate(180)'/><rect x='-4' y='-48' width='8' height='12' rx='3' fill='#141218' transform='rotate(210)'/><rect x='-4' y='-48' width='8' height='12' rx='3' fill='#141218' transform='rotate(240)'/><rect x='-4' y='-48' width='8' height='24' rx='3' fill='#141218' transform='rotate(270)'/><rect x='-4' y='-48' width='8' height='12' rx='3' fill='#141218' transform='rotate(300)'/><rect x='-4' y='-48' width='8' height='12' rx='3' fill='#141218' transform='rotate(330)'/><rect x='-7' y='-30' width='14' height='30' rx='6' fill='#141218' transform='rotate(-60)'/><rect x='-5' y='-43' width='10' height='43' rx='5' fill='#141218' transform='rotate(40)'/>",
+     "scale": 0.9,
+     "anim": {
+      "sway": 3,
+      "period": 2
+     }
+    },
+    {
+     "id": "sec",
+     "x": 270,
+     "y": 720,
+     "svg": "<rect x='-3' y='-51' width='6' height='73' rx='3' fill='#FF4D4D'/><circle r='12' fill='#FF4D4D' stroke='#141218' stroke-width='4'/>",
+     "scale": 0.9,
+     "anim": {
+      "spin": 360
+     },
+     "front": true
+    }
+   ]
+  },
+  {
+   "start": "One number every second",
+   "bg": "warm_interior",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 20
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 170,
+     "y": 810,
+     "scale": 1.3,
+     "pose": "point",
+     "face": "focused"
+    }
+   ],
+   "objects": [
+    {
+     "id": "wclk",
+     "x": 370,
+     "y": 520,
+     "svg": "<circle r='130' fill='#FFD27A' opacity='0.08'/><circle r='98' fill='#FFD27A' opacity='0.08'/><circle r='65' fill='#FFD27A' opacity='0.08'/><circle r='80' fill='#F4F1FF' stroke='#141218' stroke-width='10'/><rect x='-4' y='-68' width='8' height='24' rx='3' fill='#141218' transform='rotate(0)'/><rect x='-4' y='-68' width='8' height='12' rx='3' fill='#141218' transform='rotate(30)'/><rect x='-4' y='-68' width='8' height='12' rx='3' fill='#141218' transform='rotate(60)'/><rect x='-4' y='-68' width='8' height='24' rx='3' fill='#141218' transform='rotate(90)'/><rect x='-4' y='-68' width='8' height='12' rx='3' fill='#141218' transform='rotate(120)'/><rect x='-4' y='-68' width='8' height='12' rx='3' fill='#141218' transform='rotate(150)'/><rect x='-4' y='-68' width='8' height='24' rx='3' fill='#141218' transform='rotate(180)'/><rect x='-4' y='-68' width='8' height='12' rx='3' fill='#141218' transform='rotate(210)'/><rect x='-4' y='-68' width='8' height='12' rx='3' fill='#141218' transform='rotate(240)'/><rect x='-4' y='-68' width='8' height='24' rx='3' fill='#141218' transform='rotate(270)'/><rect x='-4' y='-68' width='8' height='12' rx='3' fill='#141218' transform='rotate(300)'/><rect x='-4' y='-68' width='8' height='12' rx='3' fill='#141218' transform='rotate(330)'/><rect x='-7' y='-40' width='14' height='40' rx='6' fill='#141218' transform='rotate(-60)'/><rect x='-5' y='-57' width='10' height='57' rx='5' fill='#141218' transform='rotate(40)'/>",
+     "anim": {
+      "sway": 2,
+      "period": 1
+     }
+    },
+    {
+     "id": "wsec",
+     "x": 370,
+     "y": 520,
+     "svg": "<rect x='-3' y='-68' width='6' height='90' rx='3' fill='#FF4D4D'/><circle r='12' fill='#FF4D4D' stroke='#141218' stroke-width='4'/>",
+     "anim": {
+      "spin": 60
+     },
+     "front": true
+    },
+    {
+     "id": "bub",
+     "x": 230,
+     "y": 470,
+     "svg": "<rect x='-150' y='-44' width='300' height='88' rx='40' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><path d='M-60 42 L-90 84 L-24 42 Z' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><rect x='-66' y='32' width='48' height='14' fill='#F4F1FF'/><text y='14' font-size='40' font-weight='900' text-anchor='middle' font-family='Arial' fill='#141218'>4,018,227...</text>",
+     "front": true,
+     "scale": 0.8,
+     "anim": {
+      "bob": 4,
+      "period": 1
+     }
+    }
+   ]
+  },
+  {
+   "start": "No sleep",
+   "bg": "warm_interior",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 2.0,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 40,
+     "speed": 0.3
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 170,
+     "y": 810,
+     "scale": 1.3,
+     "pose": "tired",
+     "face": "bored",
+     "keys": [
+      {
+       "at": "no birthdays",
+       "face": "sad",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "id": "c0",
+     "x": 90,
+     "y": 430,
+     "svg": "<rect x='-38' y='-44' width='76' height='88' rx='6' fill='#F4F1FF' stroke='#141218' stroke-width='4'/><rect x='-38' y='-44' width='76' height='22' rx='6' fill='#FF6B6B' stroke='#141218' stroke-width='4'/><text y='28' font-size='30' font-weight='900' text-anchor='middle' font-family='Arial' fill='#141218'>2026</text>",
+     "front": true,
+     "anim": {
+      "drift": [
+       25,
+       45
+      ],
+      "spin": -50,
+      "bob": 6,
+      "period": 1.1
+     }
+    },
+    {
+     "id": "c1",
+     "x": 200,
+     "y": 500,
+     "svg": "<rect x='-38' y='-44' width='76' height='88' rx='6' fill='#F4F1FF' stroke='#141218' stroke-width='4'/><rect x='-38' y='-44' width='76' height='22' rx='6' fill='#FF6B6B' stroke='#141218' stroke-width='4'/><text y='28' font-size='30' font-weight='900' text-anchor='middle' font-family='Arial' fill='#141218'>2035</text>",
+     "front": true,
+     "anim": {
+      "drift": [
+       10,
+       45
+      ],
+      "spin": 50,
+      "bob": 6,
+      "period": 1.1
+     }
+    },
+    {
+     "id": "c2",
+     "x": 310,
+     "y": 430,
+     "svg": "<rect x='-38' y='-44' width='76' height='88' rx='6' fill='#F4F1FF' stroke='#141218' stroke-width='4'/><rect x='-38' y='-44' width='76' height='22' rx='6' fill='#FF6B6B' stroke='#141218' stroke-width='4'/><text y='28' font-size='30' font-weight='900' text-anchor='middle' font-family='Arial' fill='#141218'>2046</text>",
+     "front": true,
+     "anim": {
+      "drift": [
+       -5,
+       45
+      ],
+      "spin": -50,
+      "bob": 6,
+      "period": 1.1
+     }
+    },
+    {
+     "id": "c3",
+     "x": 420,
+     "y": 500,
+     "svg": "<rect x='-38' y='-44' width='76' height='88' rx='6' fill='#F4F1FF' stroke='#141218' stroke-width='4'/><rect x='-38' y='-44' width='76' height='22' rx='6' fill='#FF6B6B' stroke='#141218' stroke-width='4'/><text y='28' font-size='30' font-weight='900' text-anchor='middle' font-family='Arial' fill='#141218'>2057</text>",
+     "front": true,
+     "anim": {
+      "drift": [
+       -20,
+       45
+      ],
+      "spin": 50,
+      "bob": 6,
+      "period": 1.1
+     }
+    }
+   ]
+  },
+  {
+   "start": "Counting to a trillion",
+   "bg": "space",
+   "camera": "static",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "warp",
+     "x": 270,
+     "y": 540,
+     "n": 80,
+     "speed": 1.4
+    },
+    "stars"
+   ],
+   "objects": [
+    {
+     "id": "big",
+     "x": 270,
+     "y": 560,
+     "svg": "<text y='16' font-size='46' font-weight='900' text-anchor='middle' font-family='Arial' fill='#7FE0FF' stroke='#141218' stroke-width='5' paint-order='stroke'>1,000,000,000,000</text>",
+     "anim": {
+      "pulse": 0.05,
+      "period": 0.8
+     },
+     "keys": [
+      {
+       "at": "Thirty-one thousand years",
+       "scale": 1.15,
+       "dur": 0.3,
+       "ease": "back"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "You'd have to start",
+   "bg": "dusk",
+   "camera": "pan_left",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "embers",
+     "n": 30
+    }
+   ],
+   "props": "<g transform='translate(380 790)'><g transform='translate(-120 0)'><path d='M0 0 L0 -70' stroke='#C9A24A' stroke-width='5'/><ellipse cy='-80' rx='9' ry='20' fill='#E8C45C' stroke='#141218' stroke-width='3'/></g><g transform='translate(-80 0)'><path d='M0 0 L0 -70' stroke='#C9A24A' stroke-width='5'/><ellipse cy='-80' rx='9' ry='20' fill='#E8C45C' stroke='#141218' stroke-width='3'/></g><g transform='translate(-40 0)'><path d='M0 0 L0 -70' stroke='#C9A24A' stroke-width='5'/><ellipse cy='-80' rx='9' ry='20' fill='#E8C45C' stroke='#141218' stroke-width='3'/></g><g transform='translate(0 0)'><path d='M0 0 L0 -70' stroke='#C9A24A' stroke-width='5'/><ellipse cy='-80' rx='9' ry='20' fill='#E8C45C' stroke='#141218' stroke-width='3'/></g><g transform='translate(40 0)'><path d='M0 0 L0 -70' stroke='#C9A24A' stroke-width='5'/><ellipse cy='-80' rx='9' ry='20' fill='#E8C45C' stroke='#141218' stroke-width='3'/></g><g transform='translate(80 0)'><path d='M0 0 L0 -70' stroke='#C9A24A' stroke-width='5'/><ellipse cy='-80' rx='9' ry='20' fill='#E8C45C' stroke='#141218' stroke-width='3'/></g><g transform='translate(120 0)'><path d='M0 0 L0 -70' stroke='#C9A24A' stroke-width='5'/><ellipse cy='-80' rx='9' ry='20' fill='#E8C45C' stroke='#141218' stroke-width='3'/></g></g>",
+   "actors": [
+    {
+     "id": "cave",
+     "char": "extra",
+     "shirt": "#8B5E3C",
+     "x": 150,
+     "y": 815,
+     "scale": 1.3,
+     "pose": "point",
+     "face": "happy"
+    }
+   ],
+   "objects": [
+    {
+     "id": "fire",
+     "x": 260,
+     "y": 790,
+     "svg": "<path d='M-50 30 L50 0 M-50 0 L50 30' stroke='#6B4A3A' stroke-width='16' stroke-linecap='round'/><path d='M0 -80 Q40 -30 24 10 Q0 30 -24 10 Q-40 -30 0 -80 Z' fill='#FF8A3D' stroke='#141218' stroke-width='5'/><path d='M0 -40 Q18 -14 10 6 Q0 14 -10 6 Q-18 -14 0 -40 Z' fill='#FFD27A'/>",
+     "anim": {
+      "flicker": 0.25,
+      "sway": 3,
+      "period": 0.5
+     }
+    },
+    {
+     "id": "no",
+     "x": 380,
+     "y": 700,
+     "svg": "<circle r='120' fill='none' stroke='#FF4D4D' stroke-width='16'/><path d='M-85 -85 L85 85' stroke='#FF4D4D' stroke-width='16'/>",
+     "front": true,
+     "opacity": 0,
+     "scale": 0.6,
+     "keys": [
+      {
+       "at": "invented farming",
+       "opacity": 1,
+       "scale": 0.8,
+       "dur": 0.25,
+       "ease": "back",
+       "sfx": "thud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "And it's actually worse",
+   "bg": "cool_interior",
+   "camera": "push",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 20
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 150,
+     "y": 810,
+     "scale": 1.3,
+     "pose": "think",
+     "face": "worried"
+    }
+   ],
+   "objects": [
+    {
+     "id": "lng",
+     "x": 640,
+     "y": 500,
+     "svg": "<text y='32' font-size='92' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFB547' stroke='#141218' stroke-width='10' paint-order='stroke'>777,777,777</text>",
+     "front": true,
+     "keys": [
+      {
+       "at": "seven hundred seventy-seven million",
+       "x": 300,
+       "dur": 1.0,
+       "ease": "out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "seven hundred seventy-seven thousand",
+   "bg": "void",
+   "camera": "zoom_in",
+   "zoom": 1.2,
+   "cx": 270,
+   "cy": 560,
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "speedlines",
+     "dir": "left",
+     "n": 26,
+     "speed": 1.6
+    },
+    "glitch"
+   ],
+   "objects": [
+    {
+     "id": "n1",
+     "x": 270,
+     "y": 480,
+     "svg": "<text y='29' font-size='84' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFB547' stroke='#141218' stroke-width='9' paint-order='stroke'>777,777,777</text>",
+     "anim": {
+      "sway": 2,
+      "period": 0.6
+     }
+    },
+    {
+     "id": "n2",
+     "x": 270,
+     "y": 600,
+     "svg": "<text y='10' font-size='30' font-weight='900' text-anchor='middle' font-family='Arial' fill='#F4F1FF' stroke='#141218' stroke-width='4' paint-order='stroke'>SEVEN HUNDRED SEVENTY-SEVEN</text>",
+     "anim": {
+      "drift": [
+       -40,
+       0
+      ]
+     }
+    },
+    {
+     "id": "n3",
+     "x": 300,
+     "y": 660,
+     "svg": "<text y='10' font-size='30' font-weight='900' text-anchor='middle' font-family='Arial' fill='#F4F1FF' stroke='#141218' stroke-width='4' paint-order='stroke'>MILLION, SEVEN HUNDRED...</text>",
+     "anim": {
+      "drift": [
+       -55,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "start": "takes about five seconds",
+   "bg": "cool_interior",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 2.3,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 180,
+     "y": 560,
+     "r": 90,
+     "period": 0.8,
+     "color": "#FF6B6B"
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 170,
+     "y": 810,
+     "scale": 1.3,
+     "pose": "facepalm",
+     "face": "shocked"
+    }
+   ]
+  },
+  {
+   "start": "So you'd still be counting",
+   "bg": "void",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 560,
+     "spin": 8,
+     "opacity": 0.16,
+     "color": "#C8FF4D"
+    },
+    {
+     "type": "dust",
+     "n": 26,
+     "color": "#C8FF4D"
+    }
+   ],
+   "cam_start": {
+    "zoom": 1.3,
+    "cx": 270,
+    "cy": 560
+   },
+   "cam": [
+    {
+     "at": "So you'd still be counting",
+     "zoom": 1.0,
+     "cx": 270,
+     "cy": 540,
+     "dur": 2.4,
+     "ease": "out"
+    }
+   ],
+   "objects": [
+    {
+     "id": "ctr2",
+     "x": 270,
+     "y": 560,
+     "svg": "<rect x='-230' y='-70' width='460' height='140' rx='22' fill='#1E1A2B' stroke='#141218' stroke-width='8'/><rect x='-218' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='-174' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='-130' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='-86' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='-42' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='2' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='46' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='90' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='134' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><rect x='178' y='-54' width='38' height='108' rx='8' fill='#2A2540'/><text y='23' font-size='66' font-weight='900' text-anchor='middle' font-family='Arial' fill='#C8FF4D'>1,000,000,000</text>",
+     "anim": {
+      "pulse": 0.03,
+      "period": 1.0
+     }
+    },
+    {
+     "id": "clk2",
+     "x": 270,
+     "y": 720,
+     "svg": "<circle r='110' fill='#FFD27A' opacity='0.08'/><circle r='82' fill='#FFD27A' opacity='0.08'/><circle r='55' fill='#FFD27A' opacity='0.08'/><circle r='60' fill='#F4F1FF' stroke='#141218' stroke-width='10'/><rect x='-4' y='-48' width='8' height='24' rx='3' fill='#141218' transform='rotate(0)'/><rect x='-4' y='-48' width='8' height='12' rx='3' fill='#141218' transform='rotate(30)'/><rect x='-4' y='-48' width='8' height='12' rx='3' fill='#141218' transform='rotate(60)'/><rect x='-4' y='-48' width='8' height='24' rx='3' fill='#141218' transform='rotate(90)'/><rect x='-4' y='-48' width='8' height='12' rx='3' fill='#141218' transform='rotate(120)'/><rect x='-4' y='-48' width='8' height='12' rx='3' fill='#141218' transform='rotate(150)'/><rect x='-4' y='-48' width='8' height='24' rx='3' fill='#141218' transform='rotate(180)'/><rect x='-4' y='-48' width='8' height='12' rx='3' fill='#141218' transform='rotate(210)'/><rect x='-4' y='-48' width='8' height='12' rx='3' fill='#141218' transform='rotate(240)'/><rect x='-4' y='-48' width='8' height='24' rx='3' fill='#141218' transform='rotate(270)'/><rect x='-4' y='-48' width='8' height='12' rx='3' fill='#141218' transform='rotate(300)'/><rect x='-4' y='-48' width='8' height='12' rx='3' fill='#141218' transform='rotate(330)'/><rect x='-7' y='-30' width='14' height='30' rx='6' fill='#141218' transform='rotate(-60)'/><rect x='-5' y='-43' width='10' height='43' rx='5' fill='#141218' transform='rotate(40)'/>",
+     "scale": 0.9,
+     "anim": {
+      "sway": 3,
+      "period": 2
+     }
+    },
+    {
+     "id": "sec2",
+     "x": 270,
+     "y": 720,
+     "svg": "<rect x='-3' y='-51' width='6' height='73' rx='3' fill='#FF4D4D'/><circle r='12' fill='#FF4D4D' stroke='#141218' stroke-width='4'/>",
+     "scale": 0.9,
+     "anim": {
+      "spin": 360
+     },
+     "front": true
+    }
+   ]
+  }
+ ],
+ "hud": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "until": "One number every second",
+   "small": "COUNTING TO ONE BILLION",
+   "text": "31 YEARS",
+   "color": "#C8FF4D",
+   "size": 92,
+   "top": 150
+  },
+  {
+   "type": "title",
+   "at": "Thirty-one thousand years",
+   "until": "You'd have to start",
+   "small": "TO A TRILLION",
+   "text": "31,000 YEARS",
+   "color": "#7FE0FF",
+   "size": 74,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "before humans",
+   "until": "And it's actually worse",
+   "text": "BEFORE FARMING",
+   "color": "#FFB547",
+   "size": 62,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "takes about five seconds",
+   "until": "So you'd still be counting",
+   "small": "TO SAY ONE NUMBER",
+   "text": "5 SECONDS",
+   "color": "#FF6B6B",
+   "size": 80,
+   "captions": true
+  }
+ ],
+ "thumbnail": 1.0,
+ "accent": "#C8FF4D",
+ "show_ep": false,
+ "highlights": {
+  "thirty-one years": "green",
+  "Thirty-one thousand years": "green",
+  "farming": "amber",
+  "five seconds": "amber"
+ },
+ "music": [
+  {
+   "track": "music/syntheticity.mp3",
+   "at": 0
+  },
+  {
+   "track": "music/now-or-never.mp3",
+   "at": "And it's actually worse"
+  }
+ ],
+ "music_db_below_voice": 20,
+ "shakes": [
+  {
+   "at": "Thirty-one thousand years",
+   "amp": 10,
+   "dur": 0.35
+  }
+ ]
+}

@@ -1,0 +1,437 @@
+{
+ "ep": "x05",
+ "script": "One million dollars right now... or one penny that doubles every day for a month. Most people grab the million. And after three weeks, the penny is only at ten thousand dollars, so you feel pretty smart. Then it explodes. Day twenty-eight: one point three million. Day twenty-nine: two point seven. Day thirty: five point four million dollars. Even in February, the penny still wins. So which one did you pick?",
+ "voiceover": "voiceover.wav",
+ "scenes": [
+  {
+   "bg": "void",
+   "transition": "none",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 580,
+     "spin": 8,
+     "opacity": 0.14,
+     "color": "#6BCB77"
+    },
+    {
+     "type": "dust",
+     "n": 24,
+     "color": "#FFD27A"
+    }
+   ],
+   "cam_start": {
+    "zoom": 1.3,
+    "cx": 270,
+    "cy": 580
+   },
+   "cam": [
+    {
+     "at": 0,
+     "zoom": 1.0,
+     "cx": 270,
+     "cy": 540,
+     "dur": 2.2,
+     "ease": "out"
+    }
+   ],
+   "objects": [
+    {
+     "id": "stack",
+     "x": 140,
+     "y": 680,
+     "svg": "<g><g transform='translate(-4 0)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(4 -18)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(-4 -36)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(4 -54)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(-4 -72)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(4 -90)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(-4 -108)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(4 -126)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(-4 -144)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g></g>",
+     "anim": {
+      "bob": 6,
+      "period": 1.2
+     }
+    },
+    {
+     "id": "vs",
+     "x": 270,
+     "y": 600,
+     "svg": "<text y='22' font-size='64' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FF6B6B' stroke='#141218' stroke-width='7' paint-order='stroke'>VS</text>",
+     "anim": {
+      "pulse": 0.08,
+      "period": 0.6
+     }
+    },
+    {
+     "id": "penny",
+     "x": 400,
+     "y": 600,
+     "svg": "<circle r='86' fill='#FFD27A' opacity='0.12'/><circle r='64' fill='#FFD27A' opacity='0.12'/><circle r='43' fill='#FFD27A' opacity='0.12'/><circle r='56' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='44' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='15' font-size='44' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='4' paint-order='stroke'>1¢</text>",
+     "anim": {
+      "spin": 0,
+      "bob": 8,
+      "sway": 8,
+      "period": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "start": "Most people grab",
+   "bg": "cool_interior",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "confetti",
+     "n": 20
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 180,
+     "y": 810,
+     "scale": 1.3,
+     "pose": "cheer",
+     "face": "happy"
+    }
+   ],
+   "objects": [
+    {
+     "id": "stk",
+     "x": 360,
+     "y": 760,
+     "svg": "<g><g transform='translate(-4 0)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(4 -18)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(-4 -36)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(4 -54)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(-4 -72)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(4 -90)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(-4 -108)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(4 -126)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(-4 -144)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(4 -162)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(-4 -180)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(4 -198)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g></g>",
+     "anim": {
+      "bob": 3,
+      "period": 0.8
+     }
+    }
+   ]
+  },
+  {
+   "start": "And after three weeks",
+   "bg": "cool_interior",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 1.8,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 20
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 180,
+     "y": 810,
+     "scale": 1.3,
+     "pose": "shrug",
+     "face": "smug"
+    }
+   ],
+   "objects": [
+    {
+     "id": "small",
+     "x": 360,
+     "y": 600,
+     "svg": "<g transform='scale(.6)'><g transform='translate(70 -79) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-4 -25) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-120 -64) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-7 -73) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-30 -74) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-55 -77) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g></g>",
+     "anim": {
+      "bob": 4,
+      "period": 1.4
+     }
+    }
+   ]
+  },
+  {
+   "start": "Then it explodes",
+   "bg": "void",
+   "camera": "pull",
+   "transition": "flash",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 600,
+     "spin": 20,
+     "opacity": 0.2,
+     "color": "#FFD27A"
+    },
+    {
+     "type": "confetti",
+     "n": 40
+    }
+   ],
+   "objects": [
+    {
+     "id": "pile",
+     "x": 270,
+     "y": 760,
+     "svg": "<g transform='translate(-20 -169) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-225 -54) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(222 -128) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-178 -67) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(182 -85) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-226 -172) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-178 -123) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(57 -88) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(222 -34) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(50 -22) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(223 -28) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(6 -160) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(184 -19) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(181 -162) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-88 -145) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-131 -30) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-162 -59) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(157 -89) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(235 -172) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-139 -83) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-209 -112) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(52 -112) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-197 -117) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-186 -161) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-19 -19) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(230 -181) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-81 -178) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-103 -102) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(35 -152) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-206 -7) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-169 -74) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(142 -139) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-188 -141) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-149 -4) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-10 -175) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(195 -85) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(143 -37) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-163 -184) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(82 -33) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-78 -148) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g>",
+     "scale": 0.4,
+     "keys": [
+      {
+       "at": "Then it explodes",
+       "scale": 1.0,
+       "dur": 0.6,
+       "ease": "back",
+       "sfx": "boom"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Day twenty-eight",
+   "bg": "night_city",
+   "camera": "tilt_up",
+   "from_y": 700,
+   "to_y": 520,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "confetti",
+     "n": 30
+    },
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 600,
+     "r": 160,
+     "period": 0.8,
+     "color": "#C8FF4D"
+    }
+   ],
+   "objects": [
+    {
+     "id": "chest",
+     "x": 270,
+     "y": 700,
+     "svg": "<rect x='-90' y='-40' width='180' height='90' rx='10' fill='#8B5E3C' stroke='#141218' stroke-width='7'/><path d='M-90 -40 Q0 -110 90 -40 Z' fill='#A0703F' stroke='#141218' stroke-width='7'/><rect x='-14' y='-30' width='28' height='34' rx='4' fill='#FFD27A' stroke='#141218' stroke-width='4'/>",
+     "scale": 1.3,
+     "anim": {
+      "bob": 6,
+      "period": 0.6
+     }
+    },
+    {
+     "id": "rain",
+     "x": 270,
+     "y": 420,
+     "svg": "<g transform='translate(-157 -112) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(61 -150) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-92 -41) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(94 -105) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-79 -109) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-41 -124) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-153 -36) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(161 -57) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-96 -129) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(53 -24) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(21 -106) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-134 -104) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-151 -54) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g><g transform='translate(-167 -33) scale(.5)'><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='68' fill='#FFD27A' opacity='0.12'/><circle r='45' fill='#FFD27A' opacity='0.12'/><circle r='60' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='48' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='17' font-size='48' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='5' paint-order='stroke'>1¢</text></g>",
+     "scale": 0.7,
+     "anim": {
+      "drift": [
+       0,
+       60
+      ],
+      "sway": 4,
+      "period": 1
+     }
+    }
+   ]
+  },
+  {
+   "start": "Day thirty",
+   "bg": "sky",
+   "camera": "reveal",
+   "cx": 270,
+   "cy": 560,
+   "zoom": 2.2,
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "speedlines",
+     "dir": "left",
+     "n": 20,
+     "speed": 1.2
+    },
+    {
+     "type": "confetti",
+     "n": 40
+    }
+   ],
+   "objects": [
+    {
+     "id": "giant",
+     "x": 270,
+     "y": 600,
+     "svg": "<circle r='180' fill='#FFD27A' opacity='0.12'/><circle r='135' fill='#FFD27A' opacity='0.12'/><circle r='90' fill='#FFD27A' opacity='0.12'/><circle r='150' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='138' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='42' font-size='120' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='13' paint-order='stroke'>1¢</text>",
+     "anim": {
+      "spin": 0,
+      "bob": 12,
+      "sway": 6,
+      "period": 1.4
+     }
+    }
+   ]
+  },
+  {
+   "start": "Even in February",
+   "bg": "warm_interior",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 20
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero3",
+     "char": "hero",
+     "x": 160,
+     "y": 810,
+     "scale": 1.3,
+     "pose": "facepalm",
+     "face": "shocked"
+    }
+   ],
+   "objects": [
+    {
+     "id": "feb",
+     "x": 360,
+     "y": 560,
+     "svg": "<rect x='-90' y='-100' width='180' height='200' rx='12' fill='#F4F1FF' stroke='#141218' stroke-width='7'/><rect x='-90' y='-100' width='180' height='50' rx='12' fill='#FF6B9A' stroke='#141218' stroke-width='7'/><text y='-63' font-size='34' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFFFFF'>FEB</text><text y='52' font-size='90' font-weight='900' text-anchor='middle' font-family='Arial' fill='#141218'>28</text>",
+     "anim": {
+      "sway": 4,
+      "period": 1.2
+     }
+    }
+   ]
+  },
+  {
+   "start": "So which one",
+   "bg": "void",
+   "camera": "static",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 580,
+     "spin": 8,
+     "opacity": 0.14,
+     "color": "#6BCB77"
+    }
+   ],
+   "objects": [
+    {
+     "id": "stack2",
+     "x": 140,
+     "y": 680,
+     "svg": "<g><g transform='translate(-4 0)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(4 -18)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(-4 -36)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(4 -54)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(-4 -72)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(4 -90)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(-4 -108)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(4 -126)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g><g transform='translate(-4 -144)'><rect x='-85' y='-10' width='170' height='26' rx='4' fill='#6BCB77' stroke='#141218' stroke-width='4'/><circle r='8' cy='3' fill='#4FA35A'/></g></g>",
+     "anim": {
+      "bob": 6,
+      "period": 1.2
+     }
+    },
+    {
+     "id": "vs2",
+     "x": 270,
+     "y": 600,
+     "svg": "<text y='22' font-size='64' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FF6B6B' stroke='#141218' stroke-width='7' paint-order='stroke'>VS</text>",
+     "anim": {
+      "pulse": 0.08,
+      "period": 0.6
+     }
+    },
+    {
+     "id": "penny2",
+     "x": 400,
+     "y": 600,
+     "svg": "<circle r='86' fill='#FFD27A' opacity='0.12'/><circle r='64' fill='#FFD27A' opacity='0.12'/><circle r='43' fill='#FFD27A' opacity='0.12'/><circle r='56' fill='#E8A85C' stroke='#141218' stroke-width='7'/><circle r='44' fill='none' stroke='#F7D69A' stroke-width='5'/><text y='15' font-size='44' font-weight='900' text-anchor='middle' font-family='Arial' fill='#FFF3D6' stroke='#141218' stroke-width='4' paint-order='stroke'>1¢</text>",
+     "anim": {
+      "bob": 8,
+      "sway": 8,
+      "period": 1.0
+     }
+    }
+   ]
+  }
+ ],
+ "hud": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "until": "Most people grab",
+   "small": "WHICH WOULD YOU TAKE?",
+   "text": "$1,000,000 OR 1¢",
+   "sub": "THAT DOUBLES DAILY FOR A MONTH",
+   "color": "#6BCB77",
+   "size": 62,
+   "top": 150
+  },
+  {
+   "type": "marker",
+   "at": "ten thousand dollars",
+   "until": "Then it explodes",
+   "label": "DAY 21",
+   "text": "$10,486",
+   "color": "#FFB547"
+  },
+  {
+   "type": "marker",
+   "at": "Day twenty-eight",
+   "until": "Day twenty-nine",
+   "label": "DAY 28",
+   "text": "$1.3 MILLION",
+   "color": "#C8FF4D",
+   "size": 64
+  },
+  {
+   "type": "marker",
+   "at": "Day twenty-nine",
+   "until": "Day thirty",
+   "label": "DAY 29",
+   "text": "$2.7 MILLION",
+   "color": "#C8FF4D",
+   "size": 64
+  },
+  {
+   "type": "marker",
+   "at": "Day thirty",
+   "until": "Even in February",
+   "label": "DAY 30",
+   "text": "$5.4 MILLION",
+   "color": "#6BCB77",
+   "size": 70
+  },
+  {
+   "type": "endcard",
+   "at": "So which one",
+   "text": "Which did you pick?",
+   "a": "$1M NOW",
+   "b": "THE PENNY"
+  }
+ ],
+ "thumbnail": 1.0,
+ "accent": "#6BCB77",
+ "show_ep": false,
+ "highlights": {
+  "ten thousand dollars": "amber",
+  "five point four million dollars": "green",
+  "still wins": "green"
+ },
+ "music": [
+  {
+   "track": "music/daybreak.mp3",
+   "at": 0
+  },
+  {
+   "track": "music/crossroads.mp3",
+   "at": "Then it explodes"
+  }
+ ],
+ "music_db_below_voice": 20,
+ "shakes": [
+  {
+   "at": "Then it explodes",
+   "amp": 14,
+   "dur": 0.45
+  }
+ ]
+}
