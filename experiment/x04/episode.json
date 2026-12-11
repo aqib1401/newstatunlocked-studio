@@ -365,46 +365,54 @@
    "top": 150
   },
   {
-   "type": "marker",
+   "type": "title",
    "at": "Number five",
    "until": "Number four",
-   "label": "#5 LAVA",
+   "small": "#5 LAVA",
    "text": "1,200 °C",
-   "color": "#FF8A3D"
+   "color": "#FF8A3D",
+   "size": 80,
+   "captions": true
   },
   {
-   "type": "marker",
+   "type": "title",
    "at": "Number four",
    "until": "Number three",
-   "label": "#4 SUN'S SURFACE",
+   "small": "#4 SUN'S SURFACE",
    "text": "5,500 °C",
-   "color": "#FFD27A"
+   "color": "#FFD27A",
+   "size": 80,
+   "captions": true
   },
   {
-   "type": "marker",
+   "type": "title",
    "at": "Number three",
    "until": "That's five times",
-   "label": "#3 LIGHTNING",
+   "small": "#3 LIGHTNING",
    "text": "30,000 °C",
-   "color": "#FFF3A8"
+   "color": "#FFF3A8",
+   "size": 80,
+   "captions": true
   },
   {
-   "type": "marker",
+   "type": "title",
    "at": "Number two",
    "until": "And number one",
-   "label": "#2 SUN'S CORE",
+   "small": "#2 SUN'S CORE",
    "text": "15,000,000 °C",
    "color": "#FFB547",
-   "size": 58
+   "size": 58,
+   "captions": true
   },
   {
-   "type": "marker",
+   "type": "title",
    "at": "five and a half trillion",
    "until": "and it lasted",
-   "label": "#1 CERN, 2012",
+   "small": "#1 CERN, 2012",
    "text": "5.5 TRILLION °C",
    "color": "#FF6BD6",
-   "size": 58
+   "size": 58,
+   "captions": true
   }
  ],
  "thumbnail": "five and a half trillion+0.8",

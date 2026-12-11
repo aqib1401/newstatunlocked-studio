@@ -32,9 +32,9 @@ def clock_scene(start=None, h=-1, m=-2):
     s = {"bg": "void", "transition": "none" if not start else "zoom",
          "fx": [{"type": "rays", "x": 270, "y": 580, "spin": 6, "opacity": 0.14, "color": "#FF6B9A"}, {"type": "pulse", "x": 270, "y": 580, "r": 180, "period": 1.0, "color": "#FF6B9A"}],
          "cam_start": {"zoom": 1.3, "cx": 270, "cy": 580}, "cam": [{"at": start or 0, "zoom": 1.0, "cx": 270, "cy": 540, "dur": 2.2, "ease": "out"}],
-         "objects": [{"id": "clk" + k, "x": 270, "y": 580, "svg": clock(170, h, m)},
-                     {"id": "sec" + k, "x": 270, "y": 580, "svg": hand(170), "rot": -40, "anim": {"spin": 6}, "front": True},
-                     {"id": "tiny" + k, "x": 270, "y": 430, "svg": text("YOU ARE HERE", 22, "#FF6B9A", 0), "front": True, "anim": {"bob": 4, "period": 0.8}}]}
+         "objects": [{"id": "clk" + k, "x": 270, "y": 650, "svg": clock(150, h, m)},
+                     {"id": "sec" + k, "x": 270, "y": 650, "svg": hand(150), "rot": -40, "anim": {"spin": 6}, "front": True},
+]}
     if start:
         s["start"] = start
     return s
@@ -73,10 +73,10 @@ scenes = [
 ]
 
 hud = [
-    {"type": "title", "at": 0.05, "until": "Life starts", "small": "IF EARTH'S HISTORY WAS 1 DAY", "text": "HUMANS: 11:59:54 PM", "color": "#FF6B9A", "size": 56, "top": 150},
+    {"type": "title", "at": 0.05, "until": "Life starts", "small": "IF EARTH WAS ONE DAY OLD", "text": "11:59:54 PM", "sub": "HUMANS SHOW UP", "color": "#FF6B9A", "size": 70, "top": 150},
     {"type": "title", "at": "about four in the morning", "until": "Then it's just", "text": "4:00 AM", "small": "FIRST LIFE", "color": "#6BCB77", "size": 80, "captions": True},
     {"type": "title", "at": "for seventeen hours", "until": "Animals finally", "text": "17 HOURS OF CELLS", "color": "#C8FF4D", "size": 54, "captions": True},
-    {"type": "title", "at": "ten forty-seven", "until": "and they're gone", "small": "DINOSAURS", "text": "10:47 PM", "color": "#FFB547", "size": 80, "captions": True},
+    {"type": "title", "at": "ten forty-seven", "until": "and they're gone", "small": "DINOSAURS", "text": "10:47 PM", "color": "#C8FF4D", "size": 80, "captions": True},
     {"type": "title", "at": "the last tenth", "until": 99, "small": "ALL OF HISTORY", "text": "0.1 SECONDS", "color": "#FF6B9A", "size": 80, "captions": True},
 ]
 

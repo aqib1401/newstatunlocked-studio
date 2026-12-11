@@ -26,9 +26,9 @@ def choice_scene(start=None):
     s = {"bg": "void", "transition": "none" if not start else "zoom",
          "fx": [{"type": "rays", "x": 270, "y": 580, "spin": 6, "opacity": 0.12, "color": "#7FE0FF"}, {"type": "dust", "n": 20}],
          "cam_start": {"zoom": 1.3, "cx": 270, "cy": 580}, "cam": [{"at": start or 0, "zoom": 1.0, "cx": 270, "cy": 540, "dur": 2.2, "ease": "out"}],
-         "objects": [{"id": "pz" + k, "x": 140, "y": 600, "svg": PAUSE, "anim": {"bob": 8, "period": 1.4}},
+         "objects": [{"id": "pz" + k, "x": 125, "y": 600, "svg": PAUSE, "scale": 0.8, "anim": {"bob": 8, "period": 1.4}},
                      {"id": "vs" + k, "x": 270, "y": 600, "svg": text("OR", 50, "#F4F1FF", 0), "anim": {"pulse": 0.08, "period": 0.6}},
-                     {"id": "rw" + k, "x": 400, "y": 600, "svg": REW, "anim": {"bob": 8, "period": 1.6}}]}
+                     {"id": "rw" + k, "x": 415, "y": 600, "svg": REW, "scale": 0.8, "anim": {"bob": 8, "period": 1.6}}]}
     if start:
         s["start"] = start
     return s
@@ -60,7 +60,7 @@ scenes = [
      "fx": [{"type": "speedlines", "dir": "left", "n": 20, "speed": 1.6}],
      "actors": [{"id": "hero5", "char": "hero", "x": 180, "y": 815, "scale": 1.3, "pose": "catch", "face": "happy",
                  "keys": [{"at": "never send the wrong text", "pose": "hold", "face": "smug", "dur": 0.2}]}],
-     "objects": [{"id": "rw3", "x": 400, "y": 480, "svg": REW, "scale": 0.6, "anim": {"spin": -120}},
+     "objects": [{"id": "rw3", "x": 400, "y": 480, "svg": REW, "scale": 0.6, "anim": {"bob": 8, "pulse": 0.06, "period": 0.8}},
                  {"id": "ph", "x": "hero5.hand", "y": 0, "svg": PHONE, "front": True, "scale": 0.5, "opacity": 0,
                   "keys": [{"at": "never send the wrong text", "opacity": 1, "attach": "hero5.hand", "dx": 0, "dy": -20, "dur": 0.1}]}]},
     choice_scene(start="So#2"),

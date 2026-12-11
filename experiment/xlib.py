@@ -59,6 +59,10 @@ def speech(t, w, size=48):
 
 
 def save(E, ep):
+    # markers' small labels read too small on a phone: show them as title cards instead
+    ep["hud"] = [({"type": "title", "at": h["at"], "until": h["until"], "small": h.get("label", ""), "text": h["text"],
+                   "color": h.get("color", "#C8FF4D"), "size": min(h.get("size", 80), 80), "captions": True}
+                  if h["type"] == "marker" else h) for h in ep["hud"]]
     (E / "episode.json").write_text(json.dumps(ep, indent=1, ensure_ascii=False))
     (E / "voice_request.json").write_text(json.dumps({"engine": "qwen3_clone", "text": ep["script"], "speed": ep.get("qwen_speed", 1.0)}, indent=1))
     print(E.name, "scenes", len(ep["scenes"]), "hud", len(ep["hud"]), "words", len(ep["script"].split()))

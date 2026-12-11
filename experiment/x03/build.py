@@ -65,7 +65,7 @@ scenes = [
 ]
 
 hud = [
-    {"type": "title", "at": 0.05, "until": "Most people last", "small": "RIGHT NOW", "text": "HOLD YOUR BREATH", "color": "#7FE0FF", "size": 62, "top": 150},
+    {"type": "title", "at": 0.05, "until": "Most people last", "small": "RIGHT NOW", "text": "HOLD YOUR BREATH", "color": "#FFD27A", "size": 62, "top": 150},
     {"type": "marker", "at": "Number five", "until": "Number four", "label": "#5 SEA OTTER", "text": "5 MIN", "color": "#C49A6C"},
     {"type": "marker", "at": "Number four", "until": "Number three", "label": "#4 BEAVER", "text": "15 MIN", "color": "#FFB547"},
     {"type": "marker", "at": "Number three", "until": "Number two", "label": "#3 SPERM WHALE", "text": "90 MIN", "color": "#7FE0FF"},

@@ -45,7 +45,7 @@ scenes = [
     {"start": "Day twenty-eight", "bg": "night_city", "camera": "tilt_up", "from_y": 700, "to_y": 520, "transition": "cut",
      "fx": [{"type": "confetti", "n": 30}, {"type": "pulse", "x": 270, "y": 600, "r": 160, "period": 0.8, "color": "#C8FF4D"}],
      "objects": [{"id": "chest", "x": 270, "y": 700, "svg": CHEST, "scale": 1.3, "anim": {"bob": 6, "period": 0.6}},
-                 {"id": "rain", "x": 270, "y": 420, "svg": coins(14, 200), "scale": 0.7, "anim": {"drift": [0, 60], "sway": 4, "period": 1}}]},
+                 {"id": "rain", "x": 270, "y": 560, "svg": coins(14, 200), "scale": 0.7, "anim": {"drift": [0, 60], "sway": 4, "period": 1}}]},
     {"start": "Day thirty", "bg": "sky", "camera": "reveal", "cx": 270, "cy": 560, "zoom": 2.2, "transition": "zoom",
      "fx": [{"type": "speedlines", "dir": "left", "n": 20, "speed": 1.2}, {"type": "confetti", "n": 40}],
      "objects": [{"id": "giant", "x": 270, "y": 600, "svg": coin(150, "1¢"), "anim": {"spin": 0, "bob": 12, "sway": 6, "period": 1.4}}]},
@@ -61,11 +61,11 @@ scenes = [
 ]
 
 hud = [
-    {"type": "title", "at": 0.05, "until": "Most people grab", "small": "WHICH WOULD YOU TAKE?", "text": "$1,000,000 OR 1¢", "sub": "THAT DOUBLES DAILY FOR A MONTH", "color": "#6BCB77", "size": 62, "top": 150},
+    {"type": "title", "at": 0.05, "until": "Most people grab", "small": "WHICH WOULD YOU TAKE?", "text": "$1,000,000 OR 1¢", "sub": "THAT DOUBLES DAILY FOR A MONTH", "color": "#6BCB77", "size": 48, "top": 150},
     {"type": "marker", "at": "ten thousand dollars", "until": "Then it explodes", "label": "DAY 21", "text": "$10,486", "color": "#FFB547"},
     {"type": "marker", "at": "Day twenty-eight", "until": "Day twenty-nine", "label": "DAY 28", "text": "$1.3 MILLION", "color": "#C8FF4D", "size": 64},
     {"type": "marker", "at": "Day twenty-nine", "until": "Day thirty", "label": "DAY 29", "text": "$2.7 MILLION", "color": "#C8FF4D", "size": 64},
-    {"type": "marker", "at": "Day thirty", "until": "Even in February", "label": "DAY 30", "text": "$5.4 MILLION", "color": "#6BCB77", "size": 70},
+    {"type": "marker", "at": "Day thirty", "until": "Even in February", "label": "DAY 30", "text": "$5.4 MILLION", "color": "#FFD27A", "size": 70},
     {"type": "endcard", "at": "So which one", "text": "Which did you pick?", "a": "$1M NOW", "b": "THE PENNY"},
 ]
 

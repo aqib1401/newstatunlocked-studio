@@ -338,50 +338,59 @@
    "until": "Most people last",
    "small": "RIGHT NOW",
    "text": "HOLD YOUR BREATH",
-   "color": "#7FE0FF",
+   "color": "#FFD27A",
    "size": 62,
    "top": 150
   },
   {
-   "type": "marker",
+   "type": "title",
    "at": "Number five",
    "until": "Number four",
-   "label": "#5 SEA OTTER",
+   "small": "#5 SEA OTTER",
    "text": "5 MIN",
-   "color": "#C49A6C"
+   "color": "#C49A6C",
+   "size": 80,
+   "captions": true
   },
   {
-   "type": "marker",
+   "type": "title",
    "at": "Number four",
    "until": "Number three",
-   "label": "#4 BEAVER",
+   "small": "#4 BEAVER",
    "text": "15 MIN",
-   "color": "#FFB547"
+   "color": "#FFB547",
+   "size": 80,
+   "captions": true
   },
   {
-   "type": "marker",
+   "type": "title",
    "at": "Number three",
    "until": "Number two",
-   "label": "#3 SPERM WHALE",
+   "small": "#3 SPERM WHALE",
    "text": "90 MIN",
-   "color": "#7FE0FF"
+   "color": "#7FE0FF",
+   "size": 80,
+   "captions": true
   },
   {
-   "type": "marker",
+   "type": "title",
    "at": "Number two",
    "until": "And number one",
-   "label": "#2 ELEPHANT SEAL",
+   "small": "#2 ELEPHANT SEAL",
    "text": "2 HOURS",
-   "color": "#C8FF4D"
+   "color": "#C8FF4D",
+   "size": 80,
+   "captions": true
   },
   {
-   "type": "marker",
+   "type": "title",
    "at": "Three hours",
    "until": "Okay",
-   "label": "#1 CUVIER'S BEAKED WHALE",
+   "small": "#1 CUVIER'S BEAKED WHALE",
    "text": "3 H 42 MIN",
    "color": "#FFD27A",
-   "size": 76
+   "size": 76,
+   "captions": true
   }
  ],
  "thumbnail": "Three hours+0.6",

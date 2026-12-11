@@ -38,9 +38,10 @@
    "objects": [
     {
      "id": "pz",
-     "x": 140,
+     "x": 125,
      "y": 600,
      "svg": "<circle r='140' fill='#7FE0FF' opacity='0.14'/><circle r='105' fill='#7FE0FF' opacity='0.14'/><circle r='70' fill='#7FE0FF' opacity='0.14'/><circle r='105' fill='#7FE0FF' stroke='#141218' stroke-width='9'/><rect x='-42' y='-50' width='28' height='100' rx='8' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><rect x='14' y='-50' width='28' height='100' rx='8' fill='#F4F1FF' stroke='#141218' stroke-width='6'/>",
+     "scale": 0.8,
      "anim": {
       "bob": 8,
       "period": 1.4
@@ -58,9 +59,10 @@
     },
     {
      "id": "rw",
-     "x": 400,
+     "x": 415,
      "y": 600,
      "svg": "<circle r='140' fill='#FFB547' opacity='0.14'/><circle r='105' fill='#FFB547' opacity='0.14'/><circle r='70' fill='#FFB547' opacity='0.14'/><circle r='105' fill='#FFB547' stroke='#141218' stroke-width='9'/><path d='M-8 -48 L-62 0 L-8 48 Z M50 -48 L-4 0 L50 48 Z' fill='#F4F1FF' stroke='#141218' stroke-width='6' stroke-linejoin='round'/>",
+     "scale": 0.8,
      "anim": {
       "bob": 8,
       "period": 1.6
@@ -282,7 +284,9 @@
      "svg": "<circle r='140' fill='#FFB547' opacity='0.14'/><circle r='105' fill='#FFB547' opacity='0.14'/><circle r='70' fill='#FFB547' opacity='0.14'/><circle r='105' fill='#FFB547' stroke='#141218' stroke-width='9'/><path d='M-8 -48 L-62 0 L-8 48 Z M50 -48 L-4 0 L50 48 Z' fill='#F4F1FF' stroke='#141218' stroke-width='6' stroke-linejoin='round'/>",
      "scale": 0.6,
      "anim": {
-      "spin": -120
+      "bob": 8,
+      "pulse": 0.06,
+      "period": 0.8
      }
     },
     {
@@ -341,9 +345,10 @@
    "objects": [
     {
      "id": "pz2",
-     "x": 140,
+     "x": 125,
      "y": 600,
      "svg": "<circle r='140' fill='#7FE0FF' opacity='0.14'/><circle r='105' fill='#7FE0FF' opacity='0.14'/><circle r='70' fill='#7FE0FF' opacity='0.14'/><circle r='105' fill='#7FE0FF' stroke='#141218' stroke-width='9'/><rect x='-42' y='-50' width='28' height='100' rx='8' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><rect x='14' y='-50' width='28' height='100' rx='8' fill='#F4F1FF' stroke='#141218' stroke-width='6'/>",
+     "scale": 0.8,
      "anim": {
       "bob": 8,
       "period": 1.4
@@ -361,9 +366,10 @@
     },
     {
      "id": "rw2",
-     "x": 400,
+     "x": 415,
      "y": 600,
      "svg": "<circle r='140' fill='#FFB547' opacity='0.14'/><circle r='105' fill='#FFB547' opacity='0.14'/><circle r='70' fill='#FFB547' opacity='0.14'/><circle r='105' fill='#FFB547' stroke='#141218' stroke-width='9'/><path d='M-8 -48 L-62 0 L-8 48 Z M50 -48 L-4 0 L50 48 Z' fill='#F4F1FF' stroke='#141218' stroke-width='6' stroke-linejoin='round'/>",
+     "scale": 0.8,
      "anim": {
       "bob": 8,
       "period": 1.6
