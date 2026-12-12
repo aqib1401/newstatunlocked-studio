@@ -1,0 +1,372 @@
+{
+ "ep": "x15",
+ "script": "The fastest animal on Earth is faster than a Formula One car. Number five: Usain Bolt, forty-four kilometers an hour. Number four: a greyhound, seventy-two. Number three: a racing quarter horse, eighty-eight. Number two: the cheetah, about one hundred ten. And number one... the peregrine falcon. Diving, it hits three hundred eighty-nine kilometers an hour. No car in a Formula One race has ever gone that fast.",
+ "voiceover": "voiceover.wav",
+ "scenes": [
+  {
+   "bg": "sky",
+   "transition": "none",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 3,
+     "opacity": 0.7
+    },
+    {
+     "type": "warp",
+     "x": 270,
+     "y": 420,
+     "n": 50,
+     "speed": 1.4
+    }
+   ],
+   "cam_start": {
+    "zoom": 1.35,
+    "cx": 270,
+    "cy": 620
+   },
+   "cam": [
+    {
+     "at": 0,
+     "zoom": 1.0,
+     "cx": 270,
+     "cy": 540,
+     "dur": 2.4,
+     "ease": "out"
+    }
+   ],
+   "objects": [
+    {
+     "id": "f0",
+     "x": 200,
+     "y": 620,
+     "svg": "<path d='M0 -110 Q28 -40 18 60 L0 110 L-18 60 Q-28 -40 0 -110 Z' fill='#6E6A86' stroke='#141218' stroke-width='6'/><path d='M10 -20 L120 40 L18 30 Z' fill='#55516A' stroke='#141218' stroke-width='5' stroke-linejoin='round'/><path d='M-10 -20 L-120 40 L-18 30 Z' fill='#55516A' stroke='#141218' stroke-width='5' stroke-linejoin='round'/><path d='M0 110 L-8 128 L8 128 Z' fill='#FFB547' stroke='#141218' stroke-width='4'/><circle cx='-7' cy='80' r='5' fill='#141218'/><circle cx='7' cy='80' r='5' fill='#141218'/><path d='M-14 -100 L-14 -150 M0 -112 L0 -170 M14 -100 L14 -150' stroke='#F4F1FF' stroke-width='5' opacity='0.5'/>",
+     "rot": -20,
+     "anim": {
+      "bob": 6,
+      "period": 0.6
+     }
+    },
+    {
+     "id": "c0",
+     "x": 380,
+     "y": 840,
+     "svg": "<path d='M-170 10 L-150 -24 L-40 -30 L-10 -60 L40 -60 L60 -30 L170 -20 L180 10 Z' fill='#FF4D4D' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><rect x='-190' y='-40' width='20' height='50' fill='#141218'/><rect x='170' y='-6' width='40' height='16' fill='#141218'/><circle cx='-110' cy='14' r='30' fill='#141218'/><circle cx='-110' cy='14' r='12' fill='#9AA3B5'/><circle cx='120' cy='14' r='30' fill='#141218'/><circle cx='120' cy='14' r='12' fill='#9AA3B5'/>",
+     "scale": 0.6,
+     "anim": {
+      "sway": 1,
+      "period": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "start": "Number five",
+   "bg": "stadium",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 30,
+     "speed": 1.4
+    }
+   ],
+   "objects": [],
+   "actors": [
+    {
+     "id": "bolt",
+     "char": "hero",
+     "x": 270,
+     "y": 822,
+     "scale": 1.3,
+     "pose": "run_a",
+     "face": "determined",
+     "cycle": "run"
+    }
+   ]
+  },
+  {
+   "start": "Number four",
+   "bg": "day_park",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 30,
+     "speed": 1.4
+    }
+   ],
+   "objects": [
+    {
+     "id": "dog",
+     "x": 250,
+     "y": 720,
+     "svg": "<path d='M-65 14 L-105 80' stroke='#C9B8A0' stroke-width='14' stroke-linecap='round'/><path d='M-65 14 L-105 80' stroke='#141218' stroke-width='3' fill='none' opacity='0.4'/><path d='M-41 14 L-21 80' stroke='#C9B8A0' stroke-width='14' stroke-linecap='round'/><path d='M-41 14 L-21 80' stroke='#141218' stroke-width='3' fill='none' opacity='0.4'/><path d='M41 14 L17 80' stroke='#C9B8A0' stroke-width='14' stroke-linecap='round'/><path d='M41 14 L17 80' stroke='#141218' stroke-width='3' fill='none' opacity='0.4'/><path d='M65 14 L105 80' stroke='#C9B8A0' stroke-width='14' stroke-linecap='round'/><path d='M65 14 L105 80' stroke='#141218' stroke-width='3' fill='none' opacity='0.4'/><ellipse rx='85' ry='22' fill='#C9B8A0' stroke='#141218' stroke-width='6'/><path d='M65 -11 L102 -56' stroke='#C9B8A0' stroke-width='30' stroke-linecap='round'/><ellipse cx='118' cy='-52' rx='30' ry='18' fill='#C9B8A0' stroke='#141218' stroke-width='5'/><circle cx='122' cy='-56' r='5' fill='#141218'/><path d='M-85 -8 Q-135 -32 -155 -8' stroke='#C9B8A0' stroke-width='10' fill='none' stroke-linecap='round'/>",
+     "anim": {
+      "bob": 8,
+      "period": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "start": "Number three",
+   "bg": "day_park",
+   "camera": "pan_left",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 30,
+     "speed": 1.4
+    }
+   ],
+   "objects": [
+    {
+     "id": "horse",
+     "x": 240,
+     "y": 680,
+     "svg": "<path d='M-80 23 L-120 113' stroke='#8A5E38' stroke-width='14' stroke-linecap='round'/><path d='M-80 23 L-120 113' stroke='#141218' stroke-width='3' fill='none' opacity='0.4'/><path d='M-56 23 L-36 113' stroke='#8A5E38' stroke-width='14' stroke-linecap='round'/><path d='M-56 23 L-36 113' stroke='#141218' stroke-width='3' fill='none' opacity='0.4'/><path d='M56 23 L32 113' stroke='#8A5E38' stroke-width='14' stroke-linecap='round'/><path d='M56 23 L32 113' stroke='#141218' stroke-width='3' fill='none' opacity='0.4'/><path d='M80 23 L120 113' stroke='#8A5E38' stroke-width='14' stroke-linecap='round'/><path d='M80 23 L120 113' stroke='#141218' stroke-width='3' fill='none' opacity='0.4'/><ellipse rx='100' ry='35' fill='#8A5E38' stroke='#141218' stroke-width='6'/><path d='M80 -18 L125 -85' stroke='#8A5E38' stroke-width='30' stroke-linecap='round'/><ellipse cx='141' cy='-81' rx='30' ry='18' fill='#8A5E38' stroke='#141218' stroke-width='5'/><circle cx='145' cy='-85' r='5' fill='#141218'/><path d='M90 -65 Q70 -41 60 -29' stroke='#5A3A22' stroke-width='12' fill='none' stroke-linecap='round'/><path d='M-100 -12 Q-150 -45 -170 -12' stroke='#8A5E38' stroke-width='10' fill='none' stroke-linecap='round'/>",
+     "anim": {
+      "bob": 8,
+      "period": 0.35
+     }
+    }
+   ]
+  },
+  {
+   "start": "Number two",
+   "bg": "desert",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 50,
+     "speed": 2.0,
+     "color": "#E8B84A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "cheetah",
+     "x": 240,
+     "y": 700,
+     "svg": "<path d='M-80 16 L-120 86' stroke='#E8B84A' stroke-width='14' stroke-linecap='round'/><path d='M-80 16 L-120 86' stroke='#141218' stroke-width='3' fill='none' opacity='0.4'/><path d='M-56 16 L-36 86' stroke='#E8B84A' stroke-width='14' stroke-linecap='round'/><path d='M-56 16 L-36 86' stroke='#141218' stroke-width='3' fill='none' opacity='0.4'/><path d='M56 16 L32 86' stroke='#E8B84A' stroke-width='14' stroke-linecap='round'/><path d='M56 16 L32 86' stroke='#141218' stroke-width='3' fill='none' opacity='0.4'/><path d='M80 16 L120 86' stroke='#E8B84A' stroke-width='14' stroke-linecap='round'/><path d='M80 16 L120 86' stroke='#141218' stroke-width='3' fill='none' opacity='0.4'/><ellipse rx='100' ry='25' fill='#E8B84A' stroke='#141218' stroke-width='6'/><circle cx='-50' cy='-6' r='6' fill='#141218'/><circle cx='-20' cy='8' r='6' fill='#141218'/><circle cx='10' cy='-10' r='6' fill='#141218'/><circle cx='40' cy='6' r='6' fill='#141218'/><circle cx='-36' cy='14' r='6' fill='#141218'/><circle cx='24' cy='14' r='6' fill='#141218'/><path d='M80 -13 L115 -55' stroke='#E8B84A' stroke-width='30' stroke-linecap='round'/><ellipse cx='131' cy='-51' rx='30' ry='18' fill='#E8B84A' stroke='#141218' stroke-width='5'/><circle cx='135' cy='-55' r='5' fill='#141218'/><path d='M-100 -9 Q-150 -35 -170 -9' stroke='#E8B84A' stroke-width='10' fill='none' stroke-linecap='round'/>",
+     "anim": {
+      "bob": 7,
+      "period": 0.25
+     }
+    }
+   ]
+  },
+  {
+   "start": "And number one",
+   "bg": "sky",
+   "camera": "reveal",
+   "cx": 270,
+   "cy": 620,
+   "zoom": 2.0,
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 4,
+     "opacity": 0.7
+    }
+   ],
+   "objects": [
+    {
+     "id": "f1",
+     "x": 270,
+     "y": 600,
+     "svg": "<path d='M0 -110 Q28 -40 18 60 L0 110 L-18 60 Q-28 -40 0 -110 Z' fill='#6E6A86' stroke='#141218' stroke-width='6'/><path d='M10 -20 L120 40 L18 30 Z' fill='#55516A' stroke='#141218' stroke-width='5' stroke-linejoin='round'/><path d='M-10 -20 L-120 40 L-18 30 Z' fill='#55516A' stroke='#141218' stroke-width='5' stroke-linejoin='round'/><path d='M0 110 L-8 128 L8 128 Z' fill='#FFB547' stroke='#141218' stroke-width='4'/><circle cx='-7' cy='80' r='5' fill='#141218'/><circle cx='7' cy='80' r='5' fill='#141218'/><path d='M-14 -100 L-14 -150 M0 -112 L0 -170 M14 -100 L14 -150' stroke='#F4F1FF' stroke-width='5' opacity='0.5'/>",
+     "anim": {
+      "bob": 4,
+      "period": 0.8
+     }
+    }
+   ]
+  },
+  {
+   "start": "Diving",
+   "bg": "sky",
+   "camera": "static",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "warp",
+     "x": 270,
+     "y": 900,
+     "n": 90,
+     "speed": 2.4
+    },
+    {
+     "type": "clouds",
+     "speed": 6,
+     "opacity": 0.6
+    }
+   ],
+   "objects": [
+    {
+     "id": "f2",
+     "x": 270,
+     "y": 480,
+     "svg": "<path d='M0 -110 Q28 -40 18 60 L0 110 L-18 60 Q-28 -40 0 -110 Z' fill='#6E6A86' stroke='#141218' stroke-width='6'/><path d='M10 -20 L120 40 L18 30 Z' fill='#55516A' stroke='#141218' stroke-width='5' stroke-linejoin='round'/><path d='M-10 -20 L-120 40 L-18 30 Z' fill='#55516A' stroke='#141218' stroke-width='5' stroke-linejoin='round'/><path d='M0 110 L-8 128 L8 128 Z' fill='#FFB547' stroke='#141218' stroke-width='4'/><circle cx='-7' cy='80' r='5' fill='#141218'/><circle cx='7' cy='80' r='5' fill='#141218'/><path d='M-14 -100 L-14 -150 M0 -112 L0 -170 M14 -100 L14 -150' stroke='#F4F1FF' stroke-width='5' opacity='0.5'/>",
+     "scale": 1.2,
+     "anim": {
+      "sway": 2,
+      "period": 0.2
+     },
+     "keys": [
+      {
+       "at": "three hundred eighty-nine",
+       "y": 680,
+       "dur": 0.6,
+       "ease": "in",
+       "sfx": "whoosh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "No car",
+   "bg": "stadium",
+   "camera": "pan_right",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 30,
+     "speed": 2.0
+    }
+   ],
+   "objects": [
+    {
+     "id": "car",
+     "x": 300,
+     "y": 800,
+     "svg": "<path d='M-170 10 L-150 -24 L-40 -30 L-10 -60 L40 -60 L60 -30 L170 -20 L180 10 Z' fill='#FF4D4D' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><rect x='-190' y='-40' width='20' height='50' fill='#141218'/><rect x='170' y='-6' width='40' height='16' fill='#141218'/><circle cx='-110' cy='14' r='30' fill='#141218'/><circle cx='-110' cy='14' r='12' fill='#9AA3B5'/><circle cx='120' cy='14' r='30' fill='#141218'/><circle cx='120' cy='14' r='12' fill='#9AA3B5'/>",
+     "scale": 0.9,
+     "anim": {
+      "sway": 1,
+      "period": 0.2
+     }
+    },
+    {
+     "id": "f3",
+     "x": 120,
+     "y": 560,
+     "svg": "<path d='M0 -110 Q28 -40 18 60 L0 110 L-18 60 Q-28 -40 0 -110 Z' fill='#6E6A86' stroke='#141218' stroke-width='6'/><path d='M10 -20 L120 40 L18 30 Z' fill='#55516A' stroke='#141218' stroke-width='5' stroke-linejoin='round'/><path d='M-10 -20 L-120 40 L-18 30 Z' fill='#55516A' stroke='#141218' stroke-width='5' stroke-linejoin='round'/><path d='M0 110 L-8 128 L8 128 Z' fill='#FFB547' stroke='#141218' stroke-width='4'/><circle cx='-7' cy='80' r='5' fill='#141218'/><circle cx='7' cy='80' r='5' fill='#141218'/><path d='M-14 -100 L-14 -150 M0 -112 L0 -170 M14 -100 L14 -150' stroke='#F4F1FF' stroke-width='5' opacity='0.5'/>",
+     "scale": 0.6,
+     "rot": 70,
+     "keys": [
+      {
+       "at": "ever gone",
+       "x": 470,
+       "dur": 0.6,
+       "ease": "in",
+       "sfx": "swish"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hud": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "until": "Number five",
+   "small": "THE FASTEST ANIMAL ALIVE",
+   "text": "BEATS AN F1 CAR",
+   "color": "#C8FF4D",
+   "size": 60,
+   "top": 150
+  },
+  {
+   "type": "title",
+   "at": "Number five",
+   "until": "Number four",
+   "small": "#5 USAIN BOLT",
+   "text": "44 KM/H",
+   "color": "#FFD27A",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Number four",
+   "until": "Number three",
+   "small": "#4 GREYHOUND",
+   "text": "72 KM/H",
+   "color": "#C9B8A0",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Number three",
+   "until": "Number two",
+   "small": "#3 QUARTER HORSE",
+   "text": "88 KM/H",
+   "color": "#FFB547",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Number two",
+   "until": "And number one",
+   "small": "#2 CHEETAH",
+   "text": "110 KM/H",
+   "color": "#E8B84A",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "three hundred eighty-nine",
+   "until": "No car",
+   "small": "#1 PEREGRINE FALCON",
+   "text": "389 KM/H",
+   "color": "#C8FF4D",
+   "size": 80,
+   "captions": true
+  }
+ ],
+ "thumbnail": "three hundred eighty-nine+0.6",
+ "accent": "#C8FF4D",
+ "show_ep": false,
+ "highlights": {
+  "faster than a Formula One car": "green",
+  "peregrine falcon": "green",
+  "three hundred eighty-nine": "amber"
+ },
+ "music": [
+  {
+   "track": "music/now-or-never.mp3",
+   "at": 0
+  },
+  {
+   "track": "music/fate.mp3",
+   "at": "And number one"
+  }
+ ],
+ "music_db_below_voice": 20,
+ "shakes": [
+  {
+   "at": "three hundred eighty-nine",
+   "amp": 12,
+   "dur": 0.4
+  }
+ ]
+}

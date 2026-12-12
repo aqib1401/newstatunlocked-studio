@@ -1,0 +1,336 @@
+{
+ "ep": "x13",
+ "script": "If Earth were a basketball, the Moon would be a tennis ball, seven meters away. That's the whole gap only twenty-four people have ever crossed. The Sun? A ball twenty-six meters wide, almost three kilometers down the road. And the nearest star? Seven hundred fifty thousand kilometers away. That's farther than the real Moon.",
+ "voiceover": "voiceover.wav",
+ "scenes": [
+  {
+   "bg": "space",
+   "transition": "none",
+   "fx": [
+    "stars"
+   ],
+   "cam_start": {
+    "zoom": 1.3,
+    "cx": 200,
+    "cy": 640
+   },
+   "cam": [
+    {
+     "at": 0,
+     "zoom": 1.0,
+     "cx": 270,
+     "cy": 540,
+     "dur": 2.4,
+     "ease": "out"
+    }
+   ],
+   "objects": [
+    {
+     "id": "ball",
+     "x": 130,
+     "y": 640,
+     "svg": "<circle r='110' fill='#4DA3FF' opacity='0.1'/><circle r='82' fill='#4DA3FF' opacity='0.1'/><circle r='55' fill='#4DA3FF' opacity='0.1'/><circle r='80' fill='#3E8EDE' stroke='#141218' stroke-width='7'/><path d='M-48 -24 Q-16 -48 8 -28 Q24 -8 -4 8 Q-36 4 -48 -24 Z' fill='#6BCB77' stroke='#141218' stroke-width='4'/><path d='M20 20 Q48 12 44 40 Q24 48 20 20 Z' fill='#6BCB77' stroke='#141218' stroke-width='4'/><path d='M-80 0 Q0 22 80 0 M0 -80 Q-22 0 0 80' stroke='#141218' stroke-width='4' fill='none' opacity='0.55'/>",
+     "anim": {
+      "spin": 10
+     }
+    },
+    {
+     "id": "mn",
+     "x": 440,
+     "y": 640,
+     "svg": "<circle r='64' fill='#E8E4F4' opacity='0.08'/><circle r='48' fill='#E8E4F4' opacity='0.08'/><circle r='32' fill='#E8E4F4' opacity='0.08'/><circle r='24' fill='#CFCBD8' stroke='#141218' stroke-width='7'/><circle cx='-7' cy='-5' r='4' fill='#B4AFC2'/><circle cx='8' cy='2' r='3' fill='#B4AFC2'/><circle cx='-1' cy='11' r='2' fill='#B4AFC2'/>",
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "tennis ball",
+       "opacity": 1,
+       "dur": 0.25,
+       "ease": "back",
+       "sfx": "thud"
+      }
+     ]
+    },
+    {
+     "id": "gap",
+     "x": 315,
+     "y": 720,
+     "svg": "<path d='M-110 0 L110 0' stroke='#C8FF4D' stroke-width='6' stroke-dasharray='14 10'/><path d='M-110 -16 L-110 16 M110 -16 L110 16' stroke='#C8FF4D' stroke-width='6'/>",
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "seven meters",
+       "opacity": 1,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "g7",
+     "x": 315,
+     "y": 790,
+     "svg": "<text y='20' font-size='56' font-weight='900' text-anchor='middle' font-family='Arial' fill='#C8FF4D' stroke='#141218' stroke-width='6' paint-order='stroke'>7 M</text>",
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "seven meters",
+       "opacity": 1,
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "That's the whole gap",
+   "bg": "space",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    "stars"
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 180,
+     "y": 822,
+     "scale": 1.3,
+     "pose": "point",
+     "face": "shocked"
+    }
+   ],
+   "objects": [
+    {
+     "id": "mn2",
+     "x": 400,
+     "y": 560,
+     "svg": "<circle r='80' fill='#E8E4F4' opacity='0.08'/><circle r='60' fill='#E8E4F4' opacity='0.08'/><circle r='40' fill='#E8E4F4' opacity='0.08'/><circle r='40' fill='#CFCBD8' stroke='#141218' stroke-width='7'/><circle cx='-12' cy='-8' r='7' fill='#B4AFC2'/><circle cx='14' cy='4' r='5' fill='#B4AFC2'/><circle cx='-2' cy='18' r='4' fill='#B4AFC2'/>",
+     "anim": {
+      "bob": 5,
+      "period": 2
+     }
+    }
+   ]
+  },
+  {
+   "start": "The Sun?",
+   "bg": "city_day",
+   "camera": "zoom_out",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 300,
+     "y": 660,
+     "spin": 6,
+     "opacity": 0.16,
+     "color": "#FFD27A"
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero2",
+     "char": "hero",
+     "x": 90,
+     "y": 830,
+     "scale": 0.8,
+     "pose": "shrug",
+     "face": "shocked"
+    }
+   ],
+   "objects": [
+    {
+     "id": "sun1",
+     "x": 320,
+     "y": 650,
+     "svg": "<circle r='152' fill='#FFB547' opacity='0.16'/><circle r='114' fill='#FFB547' opacity='0.16'/><circle r='76' fill='#FFB547' opacity='0.16'/><circle r='95' fill='#FFD27A' stroke='#141218' stroke-width='7'/>",
+     "scale": 0.6,
+     "keys": [
+      {
+       "at": "twenty-six meters",
+       "scale": 2.0,
+       "dur": 0.6,
+       "ease": "back",
+       "sfx": "thud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "almost three kilometers",
+   "bg": "day_park",
+   "camera": "pan_right",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 1,
+     "opacity": 0.5
+    }
+   ],
+   "objects": [
+    {
+     "id": "ball2",
+     "x": 120,
+     "y": 760,
+     "svg": "<circle r='70' fill='#4DA3FF' opacity='0.1'/><circle r='52' fill='#4DA3FF' opacity='0.1'/><circle r='35' fill='#4DA3FF' opacity='0.1'/><circle r='40' fill='#3E8EDE' stroke='#141218' stroke-width='7'/><path d='M-24 -12 Q-8 -24 4 -14 Q12 -4 -2 4 Q-18 2 -24 -12 Z' fill='#6BCB77' stroke='#141218' stroke-width='4'/><path d='M10 10 Q24 6 22 20 Q12 24 10 10 Z' fill='#6BCB77' stroke='#141218' stroke-width='4'/><path d='M-40 0 Q0 11 40 0 M0 -40 Q-11 0 0 40' stroke='#141218' stroke-width='4' fill='none' opacity='0.55'/>",
+     "anim": {
+      "spin": 8
+     }
+    },
+    {
+     "id": "sun2",
+     "x": 430,
+     "y": 560,
+     "svg": "<circle r='152' fill='#FFB547' opacity='0.16'/><circle r='114' fill='#FFB547' opacity='0.16'/><circle r='76' fill='#FFB547' opacity='0.16'/><circle r='95' fill='#FFD27A' stroke='#141218' stroke-width='7'/>",
+     "scale": 0.45,
+     "anim": {
+      "pulse": 0.04,
+      "period": 1
+     }
+    }
+   ]
+  },
+  {
+   "start": "And the nearest star",
+   "bg": "space",
+   "camera": "zoom_out",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    "stars",
+    {
+     "type": "warp",
+     "x": 270,
+     "y": 620,
+     "n": 60,
+     "speed": 1.0
+    }
+   ],
+   "objects": [
+    {
+     "id": "st",
+     "x": 270,
+     "y": 640,
+     "svg": "<circle r='70' fill='#FFF3D6' opacity='0.16'/><circle r='52' fill='#FFF3D6' opacity='0.16'/><circle r='35' fill='#FFF3D6' opacity='0.16'/><circle r='26' fill='#FFF3D6'/>",
+     "anim": {
+      "pulse": 0.08,
+      "period": 0.9
+     }
+    }
+   ]
+  },
+  {
+   "start": "That's farther",
+   "bg": "earth_orbit",
+   "camera": "push",
+   "transition": "cut",
+   "fx": [
+    "stars"
+   ],
+   "objects": [
+    {
+     "id": "mn3",
+     "x": 400,
+     "y": 560,
+     "svg": "<circle r='100' fill='#E8E4F4' opacity='0.08'/><circle r='75' fill='#E8E4F4' opacity='0.08'/><circle r='50' fill='#E8E4F4' opacity='0.08'/><circle r='60' fill='#CFCBD8' stroke='#141218' stroke-width='7'/><circle cx='-18' cy='-12' r='11' fill='#B4AFC2'/><circle cx='21' cy='6' r='7' fill='#B4AFC2'/><circle cx='-3' cy='27' r='6' fill='#B4AFC2'/>",
+     "anim": {
+      "bob": 4,
+      "period": 2.4
+     }
+    }
+   ]
+  }
+ ],
+ "hud": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "until": "That's the whole gap",
+   "small": "IF EARTH WERE A BASKETBALL",
+   "text": "MOON: 7 M AWAY",
+   "color": "#C8FF4D",
+   "size": 60,
+   "top": 150
+  },
+  {
+   "type": "title",
+   "at": "twenty-four",
+   "until": "The Sun?",
+   "small": "PEOPLE WHO HAVE CROSSED IT",
+   "text": "ONLY 24",
+   "color": "#7FE0FF",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "twenty-six meters",
+   "until": "almost three kilometers",
+   "small": "THE SUN",
+   "text": "26 M WIDE",
+   "color": "#FFD27A",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "almost three kilometers",
+   "until": "And the nearest star",
+   "small": "THE SUN",
+   "text": "2.8 KM AWAY",
+   "color": "#FFB547",
+   "size": 72,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Seven hundred fifty",
+   "until": "That's farther",
+   "small": "NEAREST STAR",
+   "text": "750,000 KM",
+   "color": "#F4F1FF",
+   "size": 70,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "That's farther",
+   "until": "end:real Moon",
+   "small": "THAT'S FARTHER THAN",
+   "text": "THE REAL MOON",
+   "color": "#C8FF4D",
+   "size": 64,
+   "captions": true
+  }
+ ],
+ "thumbnail": 1.0,
+ "accent": "#C8FF4D",
+ "show_ep": false,
+ "highlights": {
+  "seven meters away": "green",
+  "twenty-four people": "amber",
+  "three kilometers": "amber",
+  "farther than the real Moon": "green"
+ },
+ "music": [
+  {
+   "track": "music/the-forest-awakes.mp3",
+   "at": 0
+  },
+  {
+   "track": "music/from-here.mp3",
+   "at": "And the nearest star"
+  }
+ ],
+ "music_db_below_voice": 20,
+ "shakes": [
+  {
+   "at": "Seven hundred fifty",
+   "amp": 10,
+   "dur": 0.35
+  }
+ ]
+}
