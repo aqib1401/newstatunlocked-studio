@@ -20,9 +20,9 @@ VS = text("OR", 60, "#F4F1FF", 0)
 def choice_scene(start=None):
     s = {"bg": "void", "transition": "none" if not start else "zoom",
          "fx": [{"type": "rays", "x": 270, "y": 560, "spin": 6, "opacity": 0.14}],
-         "objects": [{"id": "a" + ("2" if start else ""), "x": 150, "y": 600, "svg": ant(1.4), "anim": {"bob": 4, "period": 0.5}},
-                     {"id": "o" + ("2" if start else ""), "x": 270, "y": 600, "svg": VS, "anim": {"pulse": 0.06, "period": 0.8}}],
-         "actors": [{"id": "g" + ("2" if start else ""), "char": "hero", "x": 400, "y": 840, "scale": 2.0, "pose": "stand", "face": "smug"}]}
+         "objects": [{"id": "a" + ("2" if start else ""), "x": 115, "y": 640, "svg": ant(1.2), "anim": {"bob": 4, "period": 0.5}},
+                     {"id": "o" + ("2" if start else ""), "x": 255, "y": 640, "svg": VS, "anim": {"pulse": 0.06, "period": 0.8}}],
+         "actors": [{"id": "g" + ("2" if start else ""), "char": "hero", "x": 390, "y": 840, "scale": 1.6, "pose": "stand", "face": "smug"}]}
     if start:
         s["start"] = start
     else:
@@ -43,7 +43,7 @@ scenes = [
                   "keys": [{"at": "eat all day", "opacity": 1, "dur": 0.2, "sfx": "swish"}]}]},
     {"start": "Ten times taller#2", "bg": "city_day", "camera": "zoom_out", "transition": "whip", "whip_dir": "right",
      "fx": [{"type": "clouds", "speed": 1, "opacity": 0.5}],
-     "actors": [{"id": "giant", "char": "hero", "x": 260, "y": 900, "scale": 3.4, "pose": "stand", "face": "happy",
+     "actors": [{"id": "giant", "char": "hero", "x": 260, "y": 880, "scale": 2.5, "pose": "stand", "face": "happy",
                  "keys": [{"at": "a thousand times more", "face": "worried", "dur": 0.2}]}]},
     {"start": "but your bones", "bg": "void", "camera": "push", "transition": "cut",
      "fx": [{"type": "pulse", "x": 270, "y": 560, "r": 120, "period": 0.8, "color": "#FF6B6B"}],
@@ -57,8 +57,8 @@ scenes = [
 ]
 
 hud = [
-    {"type": "title", "at": 0.05, "until": "Ant-sized, you could", "small": "PICK ONE", "text": "ANT OR GIANT?", "color": "#C8FF4D", "size": 72, "top": 150},
-    {"type": "title", "at": "walk away", "until": "But you'd lose heat", "text": "SURVIVE ANY FALL", "color": "#6BCB77", "size": 60, "captions": True},
+    {"type": "title", "at": 0.05, "until": "Ant-sized, you could", "small": "PICK ONE", "text": "ANT OR GIANT?", "color": "#C8FF4D", "size": 60, "top": 150},
+    {"type": "title", "at": "walk away", "until": "But you'd lose heat", "text": "SURVIVE ANY FALL", "color": "#6BCB77", "size": 50, "captions": True},
     {"type": "title", "at": "a thousand times more", "until": "but your bones", "small": "YOUR WEIGHT", "text": "×1,000", "color": "#FF6B6B", "size": 90, "captions": True},
     {"type": "title", "at": "hundred times stronger", "until": "Your very first step", "small": "YOUR BONES", "text": "×100", "color": "#FFB547", "size": 90, "captions": True},
     {"type": "endcard", "at": "ant or giant", "text": "Ant or giant?", "a": "ANT", "b": "GIANT"},

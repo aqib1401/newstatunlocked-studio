@@ -21,8 +21,8 @@ GALAXY = (GLOW(200, "#B48CFF", 0.10) + "".join(f"<ellipse rx='{r}' ry='{r*0.38:.
 scenes = [
     {"bg": "space", "transition": "none", "fx": ["stars", {"type": "dust", "n": 20, "color": "#7FE0FF"}],
      "cam_start": {"zoom": 1.35, "cx": 270, "cy": 700}, "cam": [{"at": 0, "zoom": 1.0, "cx": 270, "cy": 540, "dur": 2.6, "ease": "out"}],
-     "objects": [{"id": "moon0", "x": 300, "y": 440, "svg": moon(90), "anim": {"bob": 4, "period": 3}},
-                 {"id": "st0", "x": 270, "y": 980, "svg": strip(560), "anim": {"sway": 1, "period": 2}}]},
+     "objects": [{"id": "moon0", "x": 270, "y": 530, "svg": moon(90), "anim": {"bob": 4, "period": 3}},
+                 {"id": "st0", "x": 270, "y": 980, "svg": strip(360), "anim": {"sway": 1, "period": 2}}]},
     {"start": "Every fold doubles", "bg": "void", "camera": "push", "transition": "whip", "whip_dir": "left",
      "fx": [{"type": "rays", "x": 270, "y": 560, "spin": 6, "opacity": 0.12}],
      "objects": [{"id": "sh", "x": 270, "y": 560, "svg": SHEET, "scale": 1.2,
@@ -39,9 +39,9 @@ scenes = [
     {"start": "Thirty folds", "bg": "earth_orbit", "camera": "zoom_out", "transition": "cut", "fx": ["stars"],
      "objects": [{"id": "st2", "x": 270, "y": 1000, "svg": strip(560, 40), "anim": {"drift": [0, -30]}}]},
     {"start": "Forty-two folds", "bg": "space", "camera": "reveal", "cx": 270, "cy": 760, "zoom": 2.0, "transition": "zoom",
-     "fx": ["stars", {"type": "rays", "x": 300, "y": 440, "spin": 4, "opacity": 0.12, "color": "#E8E4F4"}],
-     "objects": [{"id": "moon1", "x": 300, "y": 440, "svg": moon(100), "anim": {"bob": 4, "period": 3}},
-                 {"id": "st3", "x": 290, "y": 1000, "svg": strip(470), "front": False}]},
+     "fx": ["stars", {"type": "rays", "x": 290, "y": 530, "spin": 4, "opacity": 0.12, "color": "#E8E4F4"}],
+     "objects": [{"id": "moon1", "x": 290, "y": 530, "svg": moon(100), "anim": {"bob": 4, "period": 3}},
+                 {"id": "st3", "x": 290, "y": 1000, "svg": strip(380), "front": False}]},
     {"start": "And at one hundred", "bg": "space", "camera": "static", "transition": "whip", "whip_dir": "left",
      "fx": [{"type": "warp", "x": 270, "y": 560, "n": 90, "speed": 1.5}, "stars"],
      "objects": [{"id": "gal", "x": 270, "y": 560, "svg": GALAXY, "scale": 0.5, "anim": {"spin": 12},
@@ -54,7 +54,7 @@ scenes = [
 ]
 
 hud = [
-    {"type": "title", "at": 0.05, "until": "Every fold doubles", "small": "FOLD PAPER 42 TIMES", "text": "IT REACHES THE MOON", "color": "#C8FF4D", "size": 54, "top": 150},
+    {"type": "title", "at": 0.05, "until": "Every fold doubles", "small": "FOLD PAPER 42 TIMES", "text": "TO THE MOON", "color": "#C8FF4D", "size": 72, "top": 150},
     {"type": "marker", "at": "Seven folds", "until": "Twenty-seven folds", "label": "7 FOLDS", "text": "1.3 CM", "color": "#FFB547"},
     {"type": "marker", "at": "Twenty-seven folds", "until": "Thirty folds", "label": "27 FOLDS", "text": "13 KM", "color": "#7FE0FF"},
     {"type": "marker", "at": "Thirty folds", "until": "Forty-two folds", "label": "30 FOLDS", "text": "107 KM", "color": "#B48CFF"},

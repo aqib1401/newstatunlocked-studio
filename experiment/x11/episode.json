@@ -18,9 +18,9 @@
    "objects": [
     {
      "id": "a",
-     "x": 150,
-     "y": 600,
-     "svg": "<g transform='scale(1.4)'><path d='M-14 0 L-28 26' stroke='#3A2A20' stroke-width='5' stroke-linecap='round'/><path d='M0 0 L0 26' stroke='#3A2A20' stroke-width='5' stroke-linecap='round'/><path d='M14 0 L28 26' stroke='#3A2A20' stroke-width='5' stroke-linecap='round'/><ellipse cx='-34' rx='22' ry='16' fill='#3A2A20' stroke='#141218' stroke-width='3'/><ellipse rx='14' ry='11' fill='#3A2A20' stroke='#141218' stroke-width='3'/><circle cx='26' cy='-4' r='13' fill='#3A2A20' stroke='#141218' stroke-width='3'/><path d='M32 -14 Q44 -36 54 -30 M26 -16 Q32 -40 42 -38' stroke='#3A2A20' stroke-width='3' fill='none'/></g>",
+     "x": 115,
+     "y": 640,
+     "svg": "<g transform='scale(1.2)'><path d='M-14 0 L-28 26' stroke='#3A2A20' stroke-width='5' stroke-linecap='round'/><path d='M0 0 L0 26' stroke='#3A2A20' stroke-width='5' stroke-linecap='round'/><path d='M14 0 L28 26' stroke='#3A2A20' stroke-width='5' stroke-linecap='round'/><ellipse cx='-34' rx='22' ry='16' fill='#3A2A20' stroke='#141218' stroke-width='3'/><ellipse rx='14' ry='11' fill='#3A2A20' stroke='#141218' stroke-width='3'/><circle cx='26' cy='-4' r='13' fill='#3A2A20' stroke='#141218' stroke-width='3'/><path d='M32 -14 Q44 -36 54 -30 M26 -16 Q32 -40 42 -38' stroke='#3A2A20' stroke-width='3' fill='none'/></g>",
      "anim": {
       "bob": 4,
       "period": 0.5
@@ -28,8 +28,8 @@
     },
     {
      "id": "o",
-     "x": 270,
-     "y": 600,
+     "x": 255,
+     "y": 640,
      "svg": "<text y='21' font-size='60' font-weight='900' text-anchor='middle' font-family='Arial' fill='#F4F1FF' stroke='#141218' stroke-width='6' paint-order='stroke'>OR</text>",
      "anim": {
       "pulse": 0.06,
@@ -41,9 +41,9 @@
     {
      "id": "g",
      "char": "hero",
-     "x": 400,
+     "x": 390,
      "y": 840,
-     "scale": 2.0,
+     "scale": 1.6,
      "pose": "stand",
      "face": "smug"
     }
@@ -163,8 +163,8 @@
      "id": "giant",
      "char": "hero",
      "x": 260,
-     "y": 900,
-     "scale": 3.4,
+     "y": 880,
+     "scale": 2.5,
      "pose": "stand",
      "face": "happy",
      "keys": [
@@ -265,9 +265,9 @@
    "objects": [
     {
      "id": "a2",
-     "x": 150,
-     "y": 600,
-     "svg": "<g transform='scale(1.4)'><path d='M-14 0 L-28 26' stroke='#3A2A20' stroke-width='5' stroke-linecap='round'/><path d='M0 0 L0 26' stroke='#3A2A20' stroke-width='5' stroke-linecap='round'/><path d='M14 0 L28 26' stroke='#3A2A20' stroke-width='5' stroke-linecap='round'/><ellipse cx='-34' rx='22' ry='16' fill='#3A2A20' stroke='#141218' stroke-width='3'/><ellipse rx='14' ry='11' fill='#3A2A20' stroke='#141218' stroke-width='3'/><circle cx='26' cy='-4' r='13' fill='#3A2A20' stroke='#141218' stroke-width='3'/><path d='M32 -14 Q44 -36 54 -30 M26 -16 Q32 -40 42 -38' stroke='#3A2A20' stroke-width='3' fill='none'/></g>",
+     "x": 115,
+     "y": 640,
+     "svg": "<g transform='scale(1.2)'><path d='M-14 0 L-28 26' stroke='#3A2A20' stroke-width='5' stroke-linecap='round'/><path d='M0 0 L0 26' stroke='#3A2A20' stroke-width='5' stroke-linecap='round'/><path d='M14 0 L28 26' stroke='#3A2A20' stroke-width='5' stroke-linecap='round'/><ellipse cx='-34' rx='22' ry='16' fill='#3A2A20' stroke='#141218' stroke-width='3'/><ellipse rx='14' ry='11' fill='#3A2A20' stroke='#141218' stroke-width='3'/><circle cx='26' cy='-4' r='13' fill='#3A2A20' stroke='#141218' stroke-width='3'/><path d='M32 -14 Q44 -36 54 -30 M26 -16 Q32 -40 42 -38' stroke='#3A2A20' stroke-width='3' fill='none'/></g>",
      "anim": {
       "bob": 4,
       "period": 0.5
@@ -275,8 +275,8 @@
     },
     {
      "id": "o2",
-     "x": 270,
-     "y": 600,
+     "x": 255,
+     "y": 640,
      "svg": "<text y='21' font-size='60' font-weight='900' text-anchor='middle' font-family='Arial' fill='#F4F1FF' stroke='#141218' stroke-width='6' paint-order='stroke'>OR</text>",
      "anim": {
       "pulse": 0.06,
@@ -288,9 +288,9 @@
     {
      "id": "g2",
      "char": "hero",
-     "x": 400,
+     "x": 390,
      "y": 840,
-     "scale": 2.0,
+     "scale": 1.6,
      "pose": "stand",
      "face": "smug"
     }
@@ -306,7 +306,7 @@
    "small": "PICK ONE",
    "text": "ANT OR GIANT?",
    "color": "#C8FF4D",
-   "size": 72,
+   "size": 60,
    "top": 150
   },
   {
@@ -315,7 +315,7 @@
    "until": "But you'd lose heat",
    "text": "SURVIVE ANY FALL",
    "color": "#6BCB77",
-   "size": 60,
+   "size": 50,
    "captions": true
   },
   {
