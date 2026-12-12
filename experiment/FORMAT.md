@@ -25,3 +25,6 @@ Old-format daily runs are paused (see PIPELINE.md). Old scheduled Shorts move to
 ## Log
 | id | arm | title | published | views 48h | stayed % | notes |
 |---|---|---|---|---|---|---|
+
+## Batch 2 (Dec 12)
+A: x07 paper folds to the Moon, x08 billion-dollar stack. B: x09 deepest places, x10 tallest things (Olympus Mons). C: x11 ant or giant, x12 Venus day or Mars year.
