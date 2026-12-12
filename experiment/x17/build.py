@@ -12,7 +12,7 @@ SCRIPT = ("Would you rather fly, or be invisible? Both have a catch. "
 
 WINGS = (f"<path d='M0 0 Q-90 -110 -170 -60 Q-120 -30 -150 10 Q-80 0 0 0 Z' fill='#F4F1FF' stroke='{INK}' stroke-width='6'/>"
          f"<path d='M0 0 Q90 -110 170 -60 Q120 -30 150 10 Q80 0 0 0 Z' fill='#F4F1FF' stroke='{INK}' stroke-width='6'/>")
-GHOST = (f"<path d='M-60 80 L-60 -30 Q-60 -100 0 -100 Q60 -100 60 -30 L60 80 L40 60 L20 80 L0 60 L-20 80 L-40 60 Z' fill='#F4F1FF' opacity='0.35' stroke='#F4F1FF' stroke-width='5' stroke-dasharray='12 10'/>"
+GHOST = (f"<path d='M-60 80 L-60 -30 Q-60 -100 0 -100 Q60 -100 60 -30 L60 80 L40 60 L20 80 L0 60 L-20 80 L-40 60 Z' fill='#F4F1FF' opacity='0.55' stroke='#F4F1FF' stroke-width='6' stroke-dasharray='12 10'/>"
          f"<circle cx='-20' cy='-40' r='9' fill='#F4F1FF' opacity='0.5'/><circle cx='20' cy='-40' r='9' fill='#F4F1FF' opacity='0.5'/>")
 EYE = (f"<ellipse rx='150' ry='80' fill='#F4F1FF' stroke='{INK}' stroke-width='9'/><circle r='54' fill='#4FA3FF' stroke='{INK}' stroke-width='6'/>"
        f"<circle r='24' fill='{INK}'/><circle cx='18' cy='-18' r='9' fill='#FFFFFF'/>")
@@ -24,10 +24,10 @@ VS = text("OR", 60, "#F4F1FF", 0)
 
 def choice_scene(start=None):
     k = "2" if start else ""
-    s = {"bg": "sky", "transition": "none" if not start else "zoom", "fx": [{"type": "clouds", "speed": 1, "opacity": 0.6}],
-         "objects": [{"id": "w" + k, "x": 130, "y": 600, "svg": WINGS, "scale": 0.7, "anim": {"bob": 8, "period": 1.2}},
-                     {"id": "o" + k, "x": 270, "y": 620, "svg": VS, "anim": {"pulse": 0.06, "period": 0.8}},
-                     {"id": "g" + k, "x": 410, "y": 620, "svg": GHOST, "anim": {"bob": 5, "period": 2.0}}]}
+    s = {"bg": "dusk", "transition": "none" if not start else "zoom", "fx": [{"type": "dust", "n": 20}],
+         "objects": [{"id": "w" + k, "x": 125, "y": 640, "svg": WINGS, "scale": 0.6, "anim": {"bob": 8, "period": 1.2}},
+                     {"id": "o" + k, "x": 270, "y": 650, "svg": VS, "anim": {"pulse": 0.06, "period": 0.8}},
+                     {"id": "g" + k, "x": 415, "y": 640, "svg": GHOST, "scale": 1.3, "anim": {"bob": 5, "period": 2.0}}]}
     if start:
         s["start"] = start
     else:
@@ -64,7 +64,7 @@ scenes = [
 ]
 
 hud = [
-    {"type": "title", "at": 0.05, "until": "Flying sounds", "small": "PICK ONE", "text": "FLY OR INVISIBLE?", "sub": "BOTH HAVE A CATCH", "color": "#C8FF4D", "size": 58, "top": 150},
+    {"type": "title", "at": 0.05, "until": "Flying sounds", "small": "PICK ONE", "text": "FLY OR INVISIBLE?", "sub": "BOTH HAVE A CATCH", "color": "#C8FF4D", "size": 46, "top": 150},
     {"type": "title", "at": "five and a half", "until": "Go much higher", "small": "ABOVE 5.5 KM", "text": "HALF THE OXYGEN", "color": "#7FE0FF", "size": 56, "captions": True},
     {"type": "title", "at": "your eyes have", "until": "If light passed", "small": "TO SEE, YOUR EYES MUST", "text": "CATCH LIGHT", "color": "#FFF3A8", "size": 64, "captions": True},
     {"type": "title", "at": "completely blind", "until": "So... fly, or", "small": "INVISIBLE MEANS", "text": "BLIND", "color": "#FF6B6B", "size": 100, "captions": True},
