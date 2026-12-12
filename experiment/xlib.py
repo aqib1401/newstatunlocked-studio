@@ -66,3 +66,61 @@ def save(E, ep):
     (E / "episode.json").write_text(json.dumps(ep, indent=1, ensure_ascii=False))
     (E / "voice_request.json").write_text(json.dumps({"engine": "qwen3_clone", "text": ep["script"], "speed": ep.get("qwen_speed", 1.0)}, indent=1))
     print(E.name, "scenes", len(ep["scenes"]), "hud", len(ep["hud"]), "words", len(ep["script"].split()))
+
+
+HEAD = """import sys
+from pathlib import Path
+E = Path(__file__).resolve().parent
+sys.path.insert(0, str(E.parent))
+from xlib import *  # noqa
+"""
+
+
+def moon(r=90):
+    return (GLOW(r + 40, "#E8E4F4", 0.08) + f"<circle r='{r}' fill='#CFCBD8' stroke='{INK}' stroke-width='7'/>"
+            f"<circle cx='{-r*.3:.0f}' cy='{-r*.2:.0f}' r='{r*.18:.0f}' fill='#B4AFC2'/><circle cx='{r*.35:.0f}' cy='{r*.1:.0f}' r='{r*.12:.0f}' fill='#B4AFC2'/>"
+            f"<circle cx='{-r*.05:.0f}' cy='{r*.45:.0f}' r='{r*.1:.0f}' fill='#B4AFC2'/>")
+
+
+def strip(h, w=56, color="#F4F1FF"):
+    lines = "".join(f"<path d='M{-w//2} {-y} L{w//2} {-y}' stroke='#C9C3D8' stroke-width='3'/>" for y in range(14, h, 14))
+    return f"<rect x='{-w//2}' y='{-h}' width='{w}' height='{h}' fill='{color}' stroke='{INK}' stroke-width='6'/>" + lines
+
+
+def mountain(w=300, h=260, snow=True, color="#6E6A86"):
+    cap = (f"<path d='M{-w*.12:.0f} {-h*.72:.0f} L0 {-h} L{w*.12:.0f} {-h*.72:.0f} L{w*.05:.0f} {-h*.66:.0f} L{-w*.03:.0f} {-h*.74:.0f} Z' fill='#F4F1FF'/>"
+           if snow else "")
+    return f"<path d='M{-w//2} 0 L0 {-h} L{w//2} 0 Z' fill='{color}' stroke='{INK}' stroke-width='7' stroke-linejoin='round'/>" + cap
+
+
+def tower(h=300):
+    return (f"<path d='M-70 0 Q-20 {-h*.4:.0f} -6 {-h} L6 {-h} Q20 {-h*.4:.0f} 70 0 L40 0 Q0 {-h*.25:.0f} -40 0 Z' fill='#B07A4A' stroke='{INK}' stroke-width='6' stroke-linejoin='round'/>"
+            f"<rect x='-46' y='{-h*.3:.0f}' width='92' height='10' fill='#8A5E38' stroke='{INK}' stroke-width='3'/>"
+            f"<rect x='-26' y='{-h*.6:.0f}' width='52' height='8' fill='#8A5E38' stroke='{INK}' stroke-width='3'/>")
+
+
+def needle(h=420):
+    return (f"<path d='M-46 0 L-30 {-h*.5:.0f} L-14 {-h*.8:.0f} L-3 {-h} L3 {-h} L14 {-h*.8:.0f} L30 {-h*.5:.0f} L46 0 Z' fill='#B9D4E8' stroke='{INK}' stroke-width='6' stroke-linejoin='round'/>"
+            + "".join(f"<path d='M{-40 + k*3} {-h*k/12:.0f} L{40 - k*3} {-h*k/12:.0f}' stroke='#7FA7C4' stroke-width='3'/>" for k in range(1, 10)))
+
+
+def statue(h=160):
+    return (f"<rect x='-40' y='-40' width='80' height='40' fill='#9C9682' stroke='{INK}' stroke-width='5'/>"
+            f"<path d='M-26 -40 L-18 {-h} L18 {-h} L26 -40 Z' fill='#6FB7A0' stroke='{INK}' stroke-width='5'/>"
+            f"<circle cy='{-h-18}' r='20' fill='#6FB7A0' stroke='{INK}' stroke-width='5'/>"
+            f"<path d='M14 {-h+10} L34 {-h-50}' stroke='#6FB7A0' stroke-width='12' stroke-linecap='round'/>"
+            f"<path d='M34 {-h-50} Q46 {-h-74} 34 {-h-84} Q22 {-h-70} 34 {-h-50} Z' fill='#FFB547' stroke='{INK}' stroke-width='3'/>")
+
+
+def planet(r, c1, c2, ring=False):
+    rg = f"<ellipse rx='{r*1.7:.0f}' ry='{r*.35:.0f}' fill='none' stroke='#E8D2B0' stroke-width='10' transform='rotate(-14)'/>" if ring else ""
+    return (GLOW(r + 40, c1, 0.12) + f"<circle r='{r}' fill='{c1}' stroke='{INK}' stroke-width='7'/>"
+            f"<path d='M{-r*.9:.0f} {-r*.2:.0f} Q0 {-r*.4:.0f} {r*.9:.0f} {-r*.1:.0f}' stroke='{c2}' stroke-width='{r*.14:.0f}' fill='none' opacity='0.7'/>"
+            f"<path d='M{-r*.8:.0f} {r*.35:.0f} Q0 {r*.15:.0f} {r*.8:.0f} {r*.4:.0f}' stroke='{c2}' stroke-width='{r*.1:.0f}' fill='none' opacity='0.6'/>" + rg)
+
+
+def ant(s=1.0, c="#3A2A20"):
+    legs = "".join(f"<path d='M{x} 0 L{x+dx} 26' stroke='{c}' stroke-width='5' stroke-linecap='round'/>" for x, dx in ((-14, -14), (0, 0), (14, 14)))
+    return (f"<g transform='scale({s})'>{legs}<ellipse cx='-34' rx='22' ry='16' fill='{c}' stroke='{INK}' stroke-width='3'/>"
+            f"<ellipse rx='14' ry='11' fill='{c}' stroke='{INK}' stroke-width='3'/><circle cx='26' cy='-4' r='13' fill='{c}' stroke='{INK}' stroke-width='3'/>"
+            f"<path d='M32 -14 Q44 -36 54 -30 M26 -16 Q32 -40 42 -38' stroke='{c}' stroke-width='3' fill='none'/></g>")

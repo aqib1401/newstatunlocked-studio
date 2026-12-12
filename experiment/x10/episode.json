@@ -1,0 +1,304 @@
+{
+ "ep": "x10",
+ "script": "There's a mountain two and a half times taller than Mount Everest. Number five: the Statue of Liberty, ninety-three meters. Number four: the Eiffel Tower, three hundred thirty meters. Number three: the Burj Khalifa, eight hundred twenty-eight meters. Number two: Mount Everest, almost nine kilometers. And number one... Olympus Mons, on Mars. Twenty-two kilometers high. It's so wide that if you stood on top, the edge would be hidden past the horizon.",
+ "voiceover": "voiceover.wav",
+ "scenes": [
+  {
+   "bg": "mars",
+   "transition": "none",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 40,
+     "color": "#FFB547"
+    }
+   ],
+   "cam_start": {
+    "zoom": 1.4,
+    "cx": 270,
+    "cy": 640
+   },
+   "cam": [
+    {
+     "at": 0,
+     "zoom": 1.0,
+     "cx": 270,
+     "cy": 540,
+     "dur": 2.6,
+     "ease": "out"
+    }
+   ],
+   "objects": [
+    {
+     "id": "oly0",
+     "x": 270,
+     "y": 830,
+     "svg": "<path d='M-300 0 Q-180 -150 -60 -190 L60 -190 Q180 -150 300 0 Z' fill='#C4553A' stroke='#141218' stroke-width='8' stroke-linejoin='round'/><ellipse cy='-190' rx='60' ry='12' fill='#8A3424' stroke='#141218' stroke-width='5'/>",
+     "scale": 1.0
+    },
+    {
+     "id": "ev0",
+     "x": 420,
+     "y": 830,
+     "svg": "<path d='M-55 0 L0 -80 L55 0 Z' fill='#6E6A86' stroke='#141218' stroke-width='7' stroke-linejoin='round'/><path d='M-13 -58 L0 -80 L13 -58 L6 -53 L-3 -59 Z' fill='#F4F1FF'/>",
+     "front": true
+    }
+   ]
+  },
+  {
+   "start": "Number five",
+   "bg": "city_day",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 1,
+     "opacity": 0.5
+    }
+   ],
+   "objects": [
+    {
+     "id": "lib",
+     "x": 260,
+     "y": 818,
+     "svg": "<rect x='-40' y='-40' width='80' height='40' fill='#9C9682' stroke='#141218' stroke-width='5'/><path d='M-26 -40 L-18 -200 L18 -200 L26 -40 Z' fill='#6FB7A0' stroke='#141218' stroke-width='5'/><circle cy='-218' r='20' fill='#6FB7A0' stroke='#141218' stroke-width='5'/><path d='M14 -190 L34 -250' stroke='#6FB7A0' stroke-width='12' stroke-linecap='round'/><path d='M34 -250 Q46 -274 34 -284 Q22 -270 34 -250 Z' fill='#FFB547' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "sway": 1,
+      "period": 2
+     }
+    }
+   ]
+  },
+  {
+   "start": "Number four",
+   "bg": "dusk",
+   "camera": "pan_right",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 1,
+     "opacity": 0.5
+    }
+   ],
+   "objects": [
+    {
+     "id": "eif",
+     "x": 260,
+     "y": 825,
+     "svg": "<path d='M-70 0 Q-20 -168 -6 -420 L6 -420 Q20 -168 70 0 L40 0 Q0 -105 -40 0 Z' fill='#B07A4A' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><rect x='-46' y='-126' width='92' height='10' fill='#8A5E38' stroke='#141218' stroke-width='3'/><rect x='-26' y='-252' width='52' height='8' fill='#8A5E38' stroke='#141218' stroke-width='3'/>"
+    }
+   ]
+  },
+  {
+   "start": "Number three",
+   "bg": "night_city",
+   "camera": "zoom_out",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 20
+    }
+   ],
+   "objects": [
+    {
+     "id": "burj",
+     "x": 260,
+     "y": 815,
+     "svg": "<path d='M-46 0 L-30 -280 L-14 -448 L-3 -560 L3 -560 L14 -448 L30 -280 L46 0 Z' fill='#B9D4E8' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><path d='M-37 -47 L37 -47' stroke='#7FA7C4' stroke-width='3'/><path d='M-34 -93 L34 -93' stroke='#7FA7C4' stroke-width='3'/><path d='M-31 -140 L31 -140' stroke='#7FA7C4' stroke-width='3'/><path d='M-28 -187 L28 -187' stroke='#7FA7C4' stroke-width='3'/><path d='M-25 -233 L25 -233' stroke='#7FA7C4' stroke-width='3'/><path d='M-22 -280 L22 -280' stroke='#7FA7C4' stroke-width='3'/><path d='M-19 -327 L19 -327' stroke='#7FA7C4' stroke-width='3'/><path d='M-16 -373 L16 -373' stroke='#7FA7C4' stroke-width='3'/><path d='M-13 -420 L13 -420' stroke='#7FA7C4' stroke-width='3'/>"
+    }
+   ]
+  },
+  {
+   "start": "Number two",
+   "bg": "snow",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "snow",
+     "n": 50,
+     "speed": 0.6
+    }
+   ],
+   "objects": [
+    {
+     "id": "ev",
+     "x": 270,
+     "y": 815,
+     "svg": "<path d='M-220 0 L0 -460 L220 0 Z' fill='#6E6A86' stroke='#141218' stroke-width='7' stroke-linejoin='round'/><path d='M-53 -331 L0 -460 L53 -331 L22 -304 L-13 -340 Z' fill='#F4F1FF'/>"
+    }
+   ]
+  },
+  {
+   "start": "And number one",
+   "bg": "mars",
+   "camera": "reveal",
+   "cx": 270,
+   "cy": 720,
+   "zoom": 2.2,
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 40,
+     "color": "#FFB547"
+    }
+   ],
+   "objects": [
+    {
+     "id": "oly",
+     "x": 270,
+     "y": 830,
+     "svg": "<path d='M-300 0 Q-180 -150 -60 -190 L60 -190 Q180 -150 300 0 Z' fill='#C4553A' stroke='#141218' stroke-width='8' stroke-linejoin='round'/><ellipse cy='-190' rx='60' ry='12' fill='#8A3424' stroke='#141218' stroke-width='5'/>",
+     "scale": 1.0
+    },
+    {
+     "id": "ev2",
+     "x": 420,
+     "y": 830,
+     "svg": "<path d='M-55 0 L0 -80 L55 0 Z' fill='#6E6A86' stroke='#141218' stroke-width='7' stroke-linejoin='round'/><path d='M-13 -58 L0 -80 L13 -58 L6 -53 L-3 -59 Z' fill='#F4F1FF'/>",
+     "front": true,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "Twenty-two kilometers",
+       "opacity": 1,
+       "dur": 0.3,
+       "sfx": "thud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "It's so wide",
+   "bg": "mars",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 1.8,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 30,
+     "color": "#FFB547"
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 200,
+     "y": 822,
+     "scale": 1.3,
+     "pose": "point",
+     "face": "focused",
+     "keys": [
+      {
+       "at": "hidden past the horizon",
+       "pose": "shrug",
+       "face": "shocked",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hud": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "until": "Number five",
+   "small": "TALLER THAN EVEREST",
+   "text": "2.5×",
+   "color": "#FF8A3D",
+   "size": 110,
+   "top": 150
+  },
+  {
+   "type": "title",
+   "at": "Number five",
+   "until": "Number four",
+   "small": "#5 STATUE OF LIBERTY",
+   "text": "93 M",
+   "color": "#6FB7A0",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Number four",
+   "until": "Number three",
+   "small": "#4 EIFFEL TOWER",
+   "text": "330 M",
+   "color": "#FFB547",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Number three",
+   "until": "Number two",
+   "small": "#3 BURJ KHALIFA",
+   "text": "828 M",
+   "color": "#7FE0FF",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Number two",
+   "until": "And number one",
+   "small": "#2 MOUNT EVEREST",
+   "text": "8.8 KM",
+   "color": "#F4F1FF",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Twenty-two kilometers",
+   "until": "It's so wide",
+   "small": "#1 OLYMPUS MONS, MARS",
+   "text": "22 KM",
+   "color": "#FF8A3D",
+   "size": 80,
+   "captions": true
+  }
+ ],
+ "thumbnail": "Twenty-two kilometers+0.6",
+ "accent": "#FF8A3D",
+ "show_ep": false,
+ "highlights": {
+  "two and a half times taller": "green",
+  "Olympus Mons": "amber",
+  "Twenty-two kilometers high": "green",
+  "past the horizon": "green"
+ },
+ "music": [
+  {
+   "track": "music/the-forest-awakes.mp3",
+   "at": 0
+  },
+  {
+   "track": "music/fate.mp3",
+   "at": "And number one"
+  }
+ ],
+ "music_db_below_voice": 20,
+ "shakes": [
+  {
+   "at": "Twenty-two kilometers",
+   "amp": 12,
+   "dur": 0.4
+  }
+ ]
+}
