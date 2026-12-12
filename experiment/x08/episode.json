@@ -14,9 +14,9 @@
     }
    ],
    "cam_start": {
-    "zoom": 1.4,
-    "cx": 270,
-    "cy": 760
+    "zoom": 1.25,
+    "cx": 300,
+    "cy": 640
    },
    "cam": [
     {
@@ -31,9 +31,9 @@
    "objects": [
     {
      "id": "bigstk",
-     "x": 300,
+     "x": 400,
      "y": 830,
-     "svg": "<circle r='90' fill='#6BCB77' opacity='0.08'/><circle r='68' fill='#6BCB77' opacity='0.08'/><circle r='45' fill='#6BCB77' opacity='0.08'/><rect x='-45' y='-420' width='90' height='420' fill='#6BCB77' stroke='#141218' stroke-width='6'/><path d='M-45 -10 L45 -10' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -22 L45 -22' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -34 L45 -34' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -46 L45 -46' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -58 L45 -58' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -70 L45 -70' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -82 L45 -82' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -94 L45 -94' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -106 L45 -106' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -118 L45 -118' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -130 L45 -130' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -142 L45 -142' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -154 L45 -154' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -166 L45 -166' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -178 L45 -178' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -190 L45 -190' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -202 L45 -202' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -214 L45 -214' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -226 L45 -226' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -238 L45 -238' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -250 L45 -250' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -262 L45 -262' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -274 L45 -274' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -286 L45 -286' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -298 L45 -298' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -310 L45 -310' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -322 L45 -322' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -334 L45 -334' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -346 L45 -346' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -358 L45 -358' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -370 L45 -370' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -382 L45 -382' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -394 L45 -394' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -406 L45 -406' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -418 L45 -418' stroke='#4FA35A' stroke-width='3'/>",
+     "svg": "<circle r='90' fill='#6BCB77' opacity='0.08'/><circle r='68' fill='#6BCB77' opacity='0.08'/><circle r='45' fill='#6BCB77' opacity='0.08'/><rect x='-45' y='-330' width='90' height='330' fill='#6BCB77' stroke='#141218' stroke-width='6'/><path d='M-45 -10 L45 -10' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -22 L45 -22' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -34 L45 -34' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -46 L45 -46' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -58 L45 -58' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -70 L45 -70' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -82 L45 -82' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -94 L45 -94' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -106 L45 -106' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -118 L45 -118' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -130 L45 -130' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -142 L45 -142' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -154 L45 -154' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -166 L45 -166' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -178 L45 -178' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -190 L45 -190' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -202 L45 -202' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -214 L45 -214' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -226 L45 -226' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -238 L45 -238' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -250 L45 -250' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -262 L45 -262' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -274 L45 -274' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -286 L45 -286' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -298 L45 -298' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -310 L45 -310' stroke='#4FA35A' stroke-width='3'/><path d='M-45 -322 L45 -322' stroke='#4FA35A' stroke-width='3'/>",
      "anim": {
       "sway": 1,
       "period": 2

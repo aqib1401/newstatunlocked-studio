@@ -18,8 +18,8 @@ BUILDING = (f"<rect x='-80' y='-420' width='160' height='420' fill='#5A6380' str
 
 scenes = [
     {"bg": "city_day", "transition": "none", "fx": [{"type": "clouds", "speed": 1, "opacity": 0.6}],
-     "cam_start": {"zoom": 1.4, "cx": 270, "cy": 760}, "cam": [{"at": 0, "zoom": 1.0, "cx": 270, "cy": 540, "dur": 2.6, "ease": "out"}],
-     "objects": [{"id": "bigstk", "x": 300, "y": 830, "svg": stack(420, 90), "anim": {"sway": 1, "period": 2}}]},
+     "cam_start": {"zoom": 1.25, "cx": 300, "cy": 640}, "cam": [{"at": 0, "zoom": 1.0, "cx": 270, "cy": 540, "dur": 2.6, "ease": "out"}],
+     "objects": [{"id": "bigstk", "x": 400, "y": 830, "svg": stack(330, 90), "anim": {"sway": 1, "period": 2}}]},
     {"start": "A stack of one million", "bg": "warm_interior", "camera": "push", "transition": "whip", "whip_dir": "left",
      "fx": [{"type": "dust", "n": 20}],
      "actors": [{"id": "hero", "char": "hero", "x": 170, "y": 812, "scale": 1.3, "pose": "point", "face": "happy",
