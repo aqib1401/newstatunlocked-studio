@@ -28,3 +28,6 @@ Old-format daily runs are paused (see PIPELINE.md). Old scheduled Shorts move to
 
 ## Batch 2 (Dec 12)
 A: x07 paper folds to the Moon, x08 billion-dollar stack. B: x09 deepest places, x10 tallest things (Olympus Mons). C: x11 ant or giant, x12 Venus day or Mars year.
+
+## Dec 13 baseline (old format, Zernio)
+- Views 813-1562 per Short over 5-8 days. Short/curiosity hooks (atom, weightless) beat the 110s life-backwards one. Experiment numbers still pending.
