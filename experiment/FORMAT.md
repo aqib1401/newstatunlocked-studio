@@ -31,3 +31,6 @@ A: x07 paper folds to the Moon, x08 billion-dollar stack. B: x09 deepest places,
 
 ## Dec 13 baseline (old format, Zernio)
 - Views 813-1562 per Short over 5-8 days. Short/curiosity hooks (atom, weightless) beat the 110s life-backwards one. Experiment numbers still pending.
+
+## Dec 16 first experiment read
+- x03 animal ranking, 23 s: 1,303 views in ~10 h vs old format ~1,000-1,500 over 5-8 days. Lean into short animal/nature rankings; test x15 next.
