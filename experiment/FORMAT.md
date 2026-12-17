@@ -34,3 +34,8 @@ A: x07 paper folds to the Moon, x08 billion-dollar stack. B: x09 deepest places,
 
 ## Dec 16 first experiment read
 - x03 animal ranking, 23 s: 1,303 views in ~10 h vs old format ~1,000-1,500 over 5-8 days. Lean into short animal/nature rankings; test x15 next.
+
+## Dec 17 daily
+- x03 breath ranking: 1,392 views, 14 likes, 2 comments ~36 h after going public. x15 falcon (public Dec 16 11 PM PKT) not readable via free API yet.
+- Niche check (free YouTube search): bite-force rankings strong and recent (two 1.3-1.4M view uploads in 2025-26, dog-breed bite force 1.3-1.5M); animal lifespan comparisons also huge (2.7M, 6.6M). Made x19 bite force ranking, 22 s.
+- Next candidates: animal lifespans ranked, dog breeds by bite force.
