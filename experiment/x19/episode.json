@@ -1,0 +1,388 @@
+{
+ "ep": "x19",
+ "script": "A crocodile bites twenty-three times harder than you. Number five: you, about one hundred sixty pounds per square inch. Number four: a lion, six hundred fifty. Number three: a grizzly bear, eleven hundred sixty. Number two: a hippo, eighteen hundred twenty. And number one... the saltwater crocodile. Three thousand seven hundred. The strongest bite ever measured in a living animal.",
+ "voiceover": "voiceover.wav",
+ "scenes": [
+  {
+   "bg": "dusk",
+   "transition": "none",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 30,
+     "speed": 0.6,
+     "color": "#FFB547"
+    }
+   ],
+   "cam_start": {
+    "zoom": 1.35,
+    "cx": 300,
+    "cy": 640
+   },
+   "cam": [
+    {
+     "at": 0,
+     "zoom": 1.0,
+     "cx": 270,
+     "cy": 540,
+     "dur": 2.4,
+     "ease": "out"
+    }
+   ],
+   "objects": [
+    {
+     "id": "c0",
+     "x": 300,
+     "y": 660,
+     "svg": "<path d='M-230 10 Q-260 0 -300 20 Q-260 30 -230 24 Z' fill='#4F7A3A' stroke='#141218' stroke-width='6'/><ellipse cx='-90' cy='10' rx='150' ry='44' fill='#5E8C45' stroke='#141218' stroke-width='7'/><path d='M-200 -30 L-190 -48 L-180 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-170 -30 L-160 -48 L-150 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-140 -30 L-130 -48 L-120 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-110 -30 L-100 -48 L-90 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-80 -30 L-70 -48 L-60 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-50 -30 L-40 -48 L-30 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-20 -30 L-10 -48 L0 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M10 -30 L20 -48 L30 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M40 -20 L230 -40 L240 -24 L50 6 Z' fill='#6E9C52' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><path d='M40 20 L230 50 L236 34 L50 6 Z' fill='#5E8C45' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><path d='M70 -16 L78 -2 L86 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M88 -16 L96 -2 L104 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M106 -16 L114 -2 L122 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M124 -16 L132 -2 L140 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M142 -16 L150 -2 L158 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M160 -16 L168 -2 L176 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M178 -16 L186 -2 L194 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M196 -16 L204 -2 L212 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M214 -16 L222 -2 L230 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M70 30 L78 16 L86 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M88 30 L96 16 L104 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M106 30 L114 16 L122 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M124 30 L132 16 L140 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M142 30 L150 16 L158 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M160 30 L168 16 L176 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M178 30 L186 16 L194 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M196 30 L204 16 L212 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M214 30 L222 16 L230 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><circle cx='60' cy='-34' r='16' fill='#FFD27A' stroke='#141218' stroke-width='4'/><rect x='57' y='-46' width='6' height='24' rx='3' fill='#141218'/><path d='M-170 48 L-180 80' stroke='#4F7A3A' stroke-width='16' stroke-linecap='round'/><path d='M-110 48 L-120 80' stroke='#4F7A3A' stroke-width='16' stroke-linecap='round'/><path d='M-40 48 L-50 80' stroke='#4F7A3A' stroke-width='16' stroke-linecap='round'/><path d='M0 48 L-10 80' stroke='#4F7A3A' stroke-width='16' stroke-linecap='round'/>",
+     "scale": 0.8,
+     "anim": {
+      "bob": 4,
+      "period": 1.2
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "h0",
+     "char": "hero",
+     "x": 110,
+     "y": 815,
+     "scale": 1.0,
+     "pose": "hold",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "start": "Number five",
+   "bg": "day_park",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 1,
+     "opacity": 0.6
+    }
+   ],
+   "objects": [],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 815,
+     "scale": 1.3,
+     "pose": "hold",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "pounds per square inch",
+       "face": "focused",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Number four",
+   "bg": "desert",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 40,
+     "speed": 1.2,
+     "color": "#E8B84A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "lion",
+     "x": 230,
+     "y": 690,
+     "svg": "<path d='M-76 23 L-82 93' stroke='#E8B84A' stroke-width='22' stroke-linecap='round'/><path d='M-44 23 L-38 93' stroke='#E8B84A' stroke-width='22' stroke-linecap='round'/><path d='M44 23 L38 93' stroke='#E8B84A' stroke-width='22' stroke-linecap='round'/><path d='M76 23 L82 93' stroke='#E8B84A' stroke-width='22' stroke-linecap='round'/><ellipse rx='100' ry='35' fill='#E8B84A' stroke='#141218' stroke-width='7'/><circle cx='130' cy='-48' r='56' fill='#A8642A' stroke='#141218' stroke-width='6'/><ellipse cx='130' cy='-48' rx='40' ry='34' fill='#E8B84A' stroke='#141218' stroke-width='6'/><ellipse cx='160' cy='-38' rx='20' ry='14' fill='#E8B84A' stroke='#141218' stroke-width='5'/><circle cx='134' cy='-56' r='6' fill='#141218'/><circle cx='174' cy='-42' r='4' fill='#141218'/>",
+     "anim": {
+      "bob": 5,
+      "period": 0.8
+     },
+     "keys": [
+      {
+       "at": "six hundred fifty",
+       "scale": 1.12,
+       "dur": 0.12,
+       "sfx": "swish"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Number three",
+   "bg": "forest",
+   "camera": "pan_left",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "rain",
+     "n": 30,
+     "speed": 0.8
+    }
+   ],
+   "objects": [
+    {
+     "id": "bear",
+     "x": 230,
+     "y": 700,
+     "svg": "<path d='M-91 33 L-97 93' stroke='#7A5232' stroke-width='22' stroke-linecap='round'/><path d='M-59 33 L-53 93' stroke='#7A5232' stroke-width='22' stroke-linecap='round'/><path d='M59 33 L53 93' stroke='#7A5232' stroke-width='22' stroke-linecap='round'/><path d='M91 33 L97 93' stroke='#7A5232' stroke-width='22' stroke-linecap='round'/><ellipse rx='115' ry='50' fill='#7A5232' stroke='#141218' stroke-width='7'/><circle cx='120' cy='-94' r='14' fill='#7A5232' stroke='#141218' stroke-width='5'/><circle cx='158' cy='-94' r='14' fill='#7A5232' stroke='#141218' stroke-width='5'/><ellipse cx='140' cy='-60' rx='40' ry='34' fill='#7A5232' stroke='#141218' stroke-width='6'/><ellipse cx='170' cy='-50' rx='20' ry='14' fill='#7A5232' stroke='#141218' stroke-width='5'/><circle cx='144' cy='-68' r='6' fill='#141218'/><circle cx='184' cy='-54' r='4' fill='#141218'/>",
+     "anim": {
+      "bob": 5,
+      "period": 1.0
+     },
+     "keys": [
+      {
+       "at": "eleven hundred sixty",
+       "scale": 1.12,
+       "dur": 0.12,
+       "sfx": "swish"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Number two",
+   "bg": "underwater",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "bubbles",
+     "n": 30
+    }
+   ],
+   "objects": [
+    {
+     "id": "hippo",
+     "x": 230,
+     "y": 680,
+     "svg": "<path d='M-106 36 L-112 80' stroke='#8E87A8' stroke-width='22' stroke-linecap='round'/><path d='M-74 36 L-68 80' stroke='#8E87A8' stroke-width='22' stroke-linecap='round'/><path d='M74 36 L68 80' stroke='#8E87A8' stroke-width='22' stroke-linecap='round'/><path d='M106 36 L112 80' stroke='#8E87A8' stroke-width='22' stroke-linecap='round'/><ellipse rx='130' ry='55' fill='#8E87A8' stroke='#141218' stroke-width='7'/><circle cx='130' cy='-95' r='14' fill='#8E87A8' stroke='#141218' stroke-width='5'/><circle cx='168' cy='-95' r='14' fill='#8E87A8' stroke='#141218' stroke-width='5'/><ellipse cx='150' cy='-61' rx='40' ry='34' fill='#8E87A8' stroke='#141218' stroke-width='6'/><ellipse cx='180' cy='-51' rx='20' ry='14' fill='#8E87A8' stroke='#141218' stroke-width='5'/><circle cx='154' cy='-69' r='6' fill='#141218'/><circle cx='194' cy='-55' r='4' fill='#141218'/>",
+     "anim": {
+      "bob": 8,
+      "period": 2.0
+     },
+     "keys": [
+      {
+       "at": "eighteen hundred twenty",
+       "scale": 1.12,
+       "dur": 0.12,
+       "sfx": "swish"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "And number one",
+   "bg": "void",
+   "camera": "static",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 560,
+     "spin": 10,
+     "opacity": 0.18,
+     "color": "#C8FF4D"
+    }
+   ],
+   "objects": [
+    {
+     "id": "c1",
+     "x": 300,
+     "y": 600,
+     "svg": "<path d='M-230 10 Q-260 0 -300 20 Q-260 30 -230 24 Z' fill='#4F7A3A' stroke='#141218' stroke-width='6'/><ellipse cx='-90' cy='10' rx='150' ry='44' fill='#5E8C45' stroke='#141218' stroke-width='7'/><path d='M-200 -30 L-190 -48 L-180 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-170 -30 L-160 -48 L-150 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-140 -30 L-130 -48 L-120 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-110 -30 L-100 -48 L-90 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-80 -30 L-70 -48 L-60 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-50 -30 L-40 -48 L-30 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-20 -30 L-10 -48 L0 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M10 -30 L20 -48 L30 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M40 -20 L230 -40 L240 -24 L50 6 Z' fill='#6E9C52' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><path d='M40 20 L230 50 L236 34 L50 6 Z' fill='#5E8C45' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><path d='M70 -16 L78 -2 L86 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M88 -16 L96 -2 L104 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M106 -16 L114 -2 L122 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M124 -16 L132 -2 L140 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M142 -16 L150 -2 L158 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M160 -16 L168 -2 L176 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M178 -16 L186 -2 L194 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M196 -16 L204 -2 L212 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M214 -16 L222 -2 L230 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M70 30 L78 16 L86 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M88 30 L96 16 L104 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M106 30 L114 16 L122 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M124 30 L132 16 L140 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M142 30 L150 16 L158 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M160 30 L168 16 L176 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M178 30 L186 16 L194 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M196 30 L204 16 L212 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M214 30 L222 16 L230 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><circle cx='60' cy='-34' r='16' fill='#FFD27A' stroke='#141218' stroke-width='4'/><rect x='57' y='-46' width='6' height='24' rx='3' fill='#141218'/><path d='M-170 48 L-180 80' stroke='#4F7A3A' stroke-width='16' stroke-linecap='round'/><path d='M-110 48 L-120 80' stroke='#4F7A3A' stroke-width='16' stroke-linecap='round'/><path d='M-40 48 L-50 80' stroke='#4F7A3A' stroke-width='16' stroke-linecap='round'/><path d='M0 48 L-10 80' stroke='#4F7A3A' stroke-width='16' stroke-linecap='round'/>",
+     "scale": 0.9,
+     "anim": {
+      "bob": 6,
+      "period": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "start": "Three thousand",
+   "bg": "dusk",
+   "camera": "reveal",
+   "cx": 400,
+   "cy": 600,
+   "zoom": 1.8,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 420,
+     "y": 620,
+     "r": 90,
+     "period": 0.6,
+     "color": "#C8FF4D"
+    }
+   ],
+   "objects": [
+    {
+     "id": "c2",
+     "x": 270,
+     "y": 640,
+     "svg": "<path d='M-230 10 Q-260 0 -300 20 Q-260 30 -230 24 Z' fill='#4F7A3A' stroke='#141218' stroke-width='6'/><ellipse cx='-90' cy='10' rx='150' ry='44' fill='#5E8C45' stroke='#141218' stroke-width='7'/><path d='M-200 -30 L-190 -48 L-180 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-170 -30 L-160 -48 L-150 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-140 -30 L-130 -48 L-120 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-110 -30 L-100 -48 L-90 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-80 -30 L-70 -48 L-60 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-50 -30 L-40 -48 L-30 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-20 -30 L-10 -48 L0 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M10 -30 L20 -48 L30 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M40 -20 L230 -40 L240 -24 L50 6 Z' fill='#6E9C52' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><path d='M40 20 L230 50 L236 34 L50 6 Z' fill='#5E8C45' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><path d='M70 -16 L78 -2 L86 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M88 -16 L96 -2 L104 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M106 -16 L114 -2 L122 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M124 -16 L132 -2 L140 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M142 -16 L150 -2 L158 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M160 -16 L168 -2 L176 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M178 -16 L186 -2 L194 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M196 -16 L204 -2 L212 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M214 -16 L222 -2 L230 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M70 30 L78 16 L86 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M88 30 L96 16 L104 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M106 30 L114 16 L122 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M124 30 L132 16 L140 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M142 30 L150 16 L158 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M160 30 L168 16 L176 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M178 30 L186 16 L194 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M196 30 L204 16 L212 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M214 30 L222 16 L230 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><circle cx='60' cy='-34' r='16' fill='#FFD27A' stroke='#141218' stroke-width='4'/><rect x='57' y='-46' width='6' height='24' rx='3' fill='#141218'/><path d='M-170 48 L-180 80' stroke='#4F7A3A' stroke-width='16' stroke-linecap='round'/><path d='M-110 48 L-120 80' stroke='#4F7A3A' stroke-width='16' stroke-linecap='round'/><path d='M-40 48 L-50 80' stroke='#4F7A3A' stroke-width='16' stroke-linecap='round'/><path d='M0 48 L-10 80' stroke='#4F7A3A' stroke-width='16' stroke-linecap='round'/>",
+     "anim": {
+      "bob": 4,
+      "period": 1.0
+     },
+     "keys": [
+      {
+       "at": "seven hundred",
+       "scale": 1.1,
+       "dur": 0.15,
+       "sfx": "whoosh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "The strongest bite",
+   "bg": "dusk",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 30,
+     "speed": 0.6,
+     "color": "#FFB547"
+    }
+   ],
+   "objects": [
+    {
+     "id": "c3",
+     "x": 300,
+     "y": 660,
+     "svg": "<path d='M-230 10 Q-260 0 -300 20 Q-260 30 -230 24 Z' fill='#4F7A3A' stroke='#141218' stroke-width='6'/><ellipse cx='-90' cy='10' rx='150' ry='44' fill='#5E8C45' stroke='#141218' stroke-width='7'/><path d='M-200 -30 L-190 -48 L-180 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-170 -30 L-160 -48 L-150 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-140 -30 L-130 -48 L-120 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-110 -30 L-100 -48 L-90 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-80 -30 L-70 -48 L-60 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-50 -30 L-40 -48 L-30 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M-20 -30 L-10 -48 L0 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M10 -30 L20 -48 L30 -30 Z' fill='#4F7A3A' stroke='#141218' stroke-width='3'/><path d='M40 -20 L230 -40 L240 -24 L50 6 Z' fill='#6E9C52' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><path d='M40 20 L230 50 L236 34 L50 6 Z' fill='#5E8C45' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><path d='M70 -16 L78 -2 L86 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M88 -16 L96 -2 L104 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M106 -16 L114 -2 L122 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M124 -16 L132 -2 L140 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M142 -16 L150 -2 L158 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M160 -16 L168 -2 L176 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M178 -16 L186 -2 L194 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M196 -16 L204 -2 L212 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M214 -16 L222 -2 L230 -16 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M70 30 L78 16 L86 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M88 30 L96 16 L104 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M106 30 L114 16 L122 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M124 30 L132 16 L140 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M142 30 L150 16 L158 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M160 30 L168 16 L176 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M178 30 L186 16 L194 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M196 30 L204 16 L212 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><path d='M214 30 L222 16 L230 30 Z' fill='#F4F1FF' stroke='#141218' stroke-width='2'/><circle cx='60' cy='-34' r='16' fill='#FFD27A' stroke='#141218' stroke-width='4'/><rect x='57' y='-46' width='6' height='24' rx='3' fill='#141218'/><path d='M-170 48 L-180 80' stroke='#4F7A3A' stroke-width='16' stroke-linecap='round'/><path d='M-110 48 L-120 80' stroke='#4F7A3A' stroke-width='16' stroke-linecap='round'/><path d='M-40 48 L-50 80' stroke='#4F7A3A' stroke-width='16' stroke-linecap='round'/><path d='M0 48 L-10 80' stroke='#4F7A3A' stroke-width='16' stroke-linecap='round'/>",
+     "scale": 0.8,
+     "anim": {
+      "bob": 4,
+      "period": 1.2
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "h3",
+     "char": "hero",
+     "x": 110,
+     "y": 815,
+     "scale": 1.0,
+     "pose": "hold",
+     "face": "worried"
+    }
+   ]
+  }
+ ],
+ "hud": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "until": "Number five",
+   "small": "A CROCODILE BITES",
+   "text": "23x HARDER THAN YOU",
+   "color": "#C8FF4D",
+   "size": 56,
+   "top": 150
+  },
+  {
+   "type": "title",
+   "at": "Number five",
+   "until": "Number four",
+   "small": "#5 YOU",
+   "text": "160 PSI",
+   "color": "#FFD27A",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Number four",
+   "until": "Number three",
+   "small": "#4 LION",
+   "text": "650 PSI",
+   "color": "#E8B84A",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Number three",
+   "until": "Number two",
+   "small": "#3 GRIZZLY BEAR",
+   "text": "1,160 PSI",
+   "color": "#C49A6C",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Number two",
+   "until": "And number one",
+   "small": "#2 HIPPO",
+   "text": "1,820 PSI",
+   "color": "#B8B0D8",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Three thousand",
+   "until": "The strongest bite",
+   "small": "#1 SALTWATER CROCODILE",
+   "text": "3,700 PSI",
+   "color": "#C8FF4D",
+   "size": 76,
+   "captions": true
+  }
+ ],
+ "thumbnail": "Three thousand+0.6",
+ "accent": "#C8FF4D",
+ "show_ep": false,
+ "highlights": {
+  "twenty-three times harder": "green",
+  "saltwater crocodile": "green",
+  "Three thousand seven hundred": "amber"
+ },
+ "music": [
+  {
+   "track": "music/now-or-never.mp3",
+   "at": 0
+  },
+  {
+   "track": "music/fate.mp3",
+   "at": "And number one"
+  }
+ ],
+ "music_db_below_voice": 20,
+ "shakes": [
+  {
+   "at": "seven hundred",
+   "amp": 12,
+   "dur": 0.4
+  }
+ ]
+}
