@@ -39,3 +39,8 @@ A: x07 paper folds to the Moon, x08 billion-dollar stack. B: x09 deepest places,
 - x03 breath ranking: 1,392 views, 14 likes, 2 comments ~36 h after going public. x15 falcon (public Dec 16 11 PM PKT) not readable via free API yet.
 - Niche check (free YouTube search): bite-force rankings strong and recent (two 1.3-1.4M view uploads in 2025-26, dog-breed bite force 1.3-1.5M); animal lifespan comparisons also huge (2.7M, 6.6M). Made x19 bite force ranking, 22 s.
 - Next candidates: animal lifespans ranked, dog breeds by bite force.
+
+## Dec 18 daily
+- Numbers (Monid free, ~05:38Z): x19 crocodile 1,080 views / 7 likes / 0 comments ~12 h after public; x15 falcon 1,316 / 18 / 0 at ~36 h; x03 breath 1,403 / 14 / 2 at ~60 h. Pattern: each ranking reaches ~1.1-1.3K in the first 12 h, then flattens (same ~1K test pool as the old format). Comments near zero.
+- Adjustment: keep the 22-25 s ranking, bigger topic (lifespans: 6.6M, 4.0M, 2.7M long-form 2025-26), and end on a direct question with an on-screen "WHICH ONE?" to test comments.
+- Made x20 "This Shark Can Live 400 Years" (dog 12, you 73, giant tortoise 190, bowhead 200+, Greenland shark ~400), 23 s, voice check OK.
