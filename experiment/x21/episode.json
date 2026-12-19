@@ -1,0 +1,468 @@
+{
+ "ep": "x21",
+ "script": "A blue whale is as long as seventeen of you. Number five: you, about one point seven meters. Number four: a great white shark, up to six meters. Number three: an orca, about nine. Number two: a whale shark, the biggest fish, up to eighteen. And number one... the blue whale. Up to thirty meters. The biggest animal that has ever lived. Which one would you swim next to?",
+ "voiceover": "voiceover.wav",
+ "scenes": [
+  {
+   "bg": "underwater",
+   "transition": "none",
+   "fx": [
+    {
+     "type": "bubbles",
+     "n": 24,
+     "speed": 0.6
+    },
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 120,
+     "spin": 2,
+     "opacity": 0.12
+    }
+   ],
+   "cam_start": {
+    "zoom": 1.35,
+    "cx": 250,
+    "cy": 620
+   },
+   "cam": [
+    {
+     "at": 0,
+     "zoom": 1.0,
+     "cx": 270,
+     "cy": 540,
+     "dur": 2.4,
+     "ease": "out"
+    }
+   ],
+   "objects": [
+    {
+     "id": "b0",
+     "x": 290,
+     "y": 640,
+     "svg": "<path d='M-200 0 Q-200 -70 -80 -70 L120 -50 Q170 -40 180 -10 L240 -50 L230 10 L250 50 L180 20 Q160 50 100 50 L-120 50 Q-200 50 -200 0 Z' fill='#4F78A8' stroke='#141218' stroke-width='8' stroke-linejoin='round'/><path d='M-196 12 Q-120 52 40 46 L-120 50 Q-196 48 -196 12 Z' fill='#8FB3D9'/><path d='M-180 28 L-120 34' stroke='#141218' stroke-width='3' opacity='0.5'/><path d='M-160 28 L-100 34' stroke='#141218' stroke-width='3' opacity='0.5'/><path d='M-140 28 L-80 34' stroke='#141218' stroke-width='3' opacity='0.5'/><path d='M60 -52 L76 -70 L96 -50 Z' fill='#4F78A8' stroke='#141218' stroke-width='5'/><circle cx='-150' cy='-20' r='7' fill='#141218'/>",
+     "scale": 0.95,
+     "anim": {
+      "bob": 8,
+      "sway": 2,
+      "period": 3,
+      "drift": [
+       -10,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "start": "Number five",
+   "bg": "dusk",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 30,
+     "speed": 0.6,
+     "color": "#FFB547"
+    }
+   ],
+   "objects": [],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 815,
+     "scale": 1.3,
+     "pose": "hold",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "one point seven",
+       "face": "worried",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Number four",
+   "bg": "underwater",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "bubbles",
+     "n": 24,
+     "speed": 0.6
+    },
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 120,
+     "spin": 2,
+     "opacity": 0.12
+    }
+   ],
+   "objects": [
+    {
+     "id": "gw",
+     "x": 290,
+     "y": 640,
+     "svg": "<path d='M-230 0 Q-200 -60 -40 -62 Q120 -64 200 -20 L280 -70 L262 0 L284 64 L200 22 Q120 62 -40 60 Q-200 58 -230 0 Z' fill='#7D8A96' stroke='#141218' stroke-width='8' stroke-linejoin='round'/><path d='M-20 -60 L30 -120 L60 -62 Z' fill='#66727D' stroke='#141218' stroke-width='7' stroke-linejoin='round'/><path d='M-40 40 L0 96 L30 46 Z' fill='#66727D' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><path d='M-226 6 Q-100 50 120 30 Q160 24 200 20 Q120 62 -40 60 Q-200 58 -226 6 Z' fill='#F2F2F2'/><path d='M-200 18 L-188 28 L-176 18 L-164 28 L-152 18' stroke='#141218' stroke-width='4' fill='#FFFFFF'/><path d='M-120 -20 Q-114 0 -120 20' stroke='#141218' stroke-width='4' fill='none'/><path d='M-104 -20 Q-98 0 -104 20' stroke='#141218' stroke-width='4' fill='none'/><path d='M-88 -20 Q-82 0 -88 20' stroke='#141218' stroke-width='4' fill='none'/><circle cx='-178' cy='-16' r='9' fill='#E8F4FF' stroke='#141218' stroke-width='3'/><circle cx='-178' cy='-16' r='4' fill='#141218'/>",
+     "scale": 0.85,
+     "anim": {
+      "bob": 8,
+      "period": 2.4,
+      "drift": [
+       -12,
+       0
+      ]
+     },
+     "keys": [
+      {
+       "at": "six meters",
+       "scale": 1.12,
+       "dur": 0.12,
+       "sfx": "swish"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Number three",
+   "bg": "snow",
+   "camera": "pan_left",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "snow",
+     "n": 40,
+     "speed": 0.6
+    }
+   ],
+   "objects": [
+    {
+     "id": "orca",
+     "x": 290,
+     "y": 640,
+     "svg": "<path d='M-200 0 Q-200 -70 -80 -70 L120 -50 Q170 -40 180 -10 L240 -50 L230 10 L250 50 L180 20 Q160 50 100 50 L-120 50 Q-200 50 -200 0 Z' fill='#1C1F26' stroke='#141218' stroke-width='8' stroke-linejoin='round'/><path d='M-196 12 Q-120 52 40 46 L-120 50 Q-196 48 -196 12 Z' fill='#F4F4F4'/><ellipse cx='-120' cy='-30' rx='30' ry='14' fill='#F4F4F4' stroke='#141218' stroke-width='3'/><path d='M-10 -66 L10 -150 L50 -60 Z' fill='#1C1F26' stroke='#141218' stroke-width='7' stroke-linejoin='round'/><circle cx='-150' cy='-14' r='6' fill='#141218'/>",
+     "anim": {
+      "bob": 10,
+      "period": 2.6,
+      "drift": [
+       -12,
+       0
+      ]
+     },
+     "keys": [
+      {
+       "at": "about nine",
+       "scale": 1.12,
+       "dur": 0.12,
+       "sfx": "swish"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Number two",
+   "bg": "underwater",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "bubbles",
+     "n": 24,
+     "speed": 0.6
+    },
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 120,
+     "spin": 2,
+     "opacity": 0.12
+    }
+   ],
+   "objects": [
+    {
+     "id": "ws",
+     "x": 290,
+     "y": 640,
+     "svg": "<path d='M-230 0 Q-200 -60 -40 -62 Q120 -64 200 -20 L280 -70 L262 0 L284 64 L200 22 Q120 62 -40 60 Q-200 58 -230 0 Z' fill='#3F5D7A' stroke='#141218' stroke-width='8' stroke-linejoin='round'/><path d='M-20 -60 L30 -120 L60 -62 Z' fill='#33506B' stroke='#141218' stroke-width='7' stroke-linejoin='round'/><path d='M-40 40 L0 96 L30 46 Z' fill='#33506B' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><circle cx='-160' cy='-34' r='7' fill='#EAF3FF'/><circle cx='-160' cy='-6' r='7' fill='#EAF3FF'/><circle cx='-120' cy='-34' r='7' fill='#EAF3FF'/><circle cx='-120' cy='-6' r='7' fill='#EAF3FF'/><circle cx='-120' cy='22' r='7' fill='#EAF3FF'/><circle cx='-80' cy='-34' r='7' fill='#EAF3FF'/><circle cx='-80' cy='-6' r='7' fill='#EAF3FF'/><circle cx='-80' cy='22' r='7' fill='#EAF3FF'/><circle cx='-40' cy='-34' r='7' fill='#EAF3FF'/><circle cx='-40' cy='-6' r='7' fill='#EAF3FF'/><circle cx='-40' cy='22' r='7' fill='#EAF3FF'/><circle cx='0' cy='-34' r='7' fill='#EAF3FF'/><circle cx='0' cy='-6' r='7' fill='#EAF3FF'/><circle cx='0' cy='22' r='7' fill='#EAF3FF'/><circle cx='40' cy='-34' r='7' fill='#EAF3FF'/><circle cx='40' cy='-6' r='7' fill='#EAF3FF'/><circle cx='40' cy='22' r='7' fill='#EAF3FF'/><circle cx='80' cy='-34' r='7' fill='#EAF3FF'/><circle cx='80' cy='-6' r='7' fill='#EAF3FF'/><circle cx='80' cy='22' r='7' fill='#EAF3FF'/><circle cx='120' cy='-34' r='7' fill='#EAF3FF'/><circle cx='120' cy='-6' r='7' fill='#EAF3FF'/><circle cx='120' cy='22' r='7' fill='#EAF3FF'/><circle cx='160' cy='-34' r='7' fill='#EAF3FF'/><circle cx='160' cy='-6' r='7' fill='#EAF3FF'/><circle cx='160' cy='22' r='7' fill='#EAF3FF'/><path d='M-228 4 Q-200 12 -170 6' stroke='#141218' stroke-width='6' fill='none' stroke-linecap='round'/><path d='M-120 -20 Q-114 0 -120 20' stroke='#141218' stroke-width='4' fill='none'/><path d='M-104 -20 Q-98 0 -104 20' stroke='#141218' stroke-width='4' fill='none'/><path d='M-88 -20 Q-82 0 -88 20' stroke='#141218' stroke-width='4' fill='none'/><circle cx='-178' cy='-16' r='9' fill='#E8F4FF' stroke='#141218' stroke-width='3'/><circle cx='-178' cy='-16' r='4' fill='#141218'/>",
+     "anim": {
+      "bob": 8,
+      "period": 3,
+      "drift": [
+       -12,
+       0
+      ]
+     },
+     "keys": [
+      {
+       "at": "up to eighteen",
+       "scale": 1.12,
+       "dur": 0.12,
+       "sfx": "swish"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "And number one",
+   "bg": "void",
+   "camera": "static",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 560,
+     "spin": 10,
+     "opacity": 0.18,
+     "color": "#7FB8FF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "b1",
+     "x": 290,
+     "y": 600,
+     "svg": "<path d='M-200 0 Q-200 -70 -80 -70 L120 -50 Q170 -40 180 -10 L240 -50 L230 10 L250 50 L180 20 Q160 50 100 50 L-120 50 Q-200 50 -200 0 Z' fill='#4F78A8' stroke='#141218' stroke-width='8' stroke-linejoin='round'/><path d='M-196 12 Q-120 52 40 46 L-120 50 Q-196 48 -196 12 Z' fill='#8FB3D9'/><path d='M-180 28 L-120 34' stroke='#141218' stroke-width='3' opacity='0.5'/><path d='M-160 28 L-100 34' stroke='#141218' stroke-width='3' opacity='0.5'/><path d='M-140 28 L-80 34' stroke='#141218' stroke-width='3' opacity='0.5'/><path d='M60 -52 L76 -70 L96 -50 Z' fill='#4F78A8' stroke='#141218' stroke-width='5'/><circle cx='-150' cy='-20' r='7' fill='#141218'/>",
+     "scale": 0.9,
+     "anim": {
+      "bob": 6,
+      "period": 1.6
+     }
+    }
+   ]
+  },
+  {
+   "start": "Up to thirty",
+   "bg": "underwater",
+   "camera": "reveal",
+   "cx": 180,
+   "cy": 600,
+   "zoom": 1.8,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "bubbles",
+     "n": 24,
+     "speed": 0.6
+    },
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 120,
+     "spin": 2,
+     "opacity": 0.12
+    },
+    {
+     "type": "pulse",
+     "x": 160,
+     "y": 620,
+     "r": 90,
+     "period": 0.6,
+     "color": "#7FB8FF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "b2",
+     "x": 290,
+     "y": 640,
+     "svg": "<path d='M-200 0 Q-200 -70 -80 -70 L120 -50 Q170 -40 180 -10 L240 -50 L230 10 L250 50 L180 20 Q160 50 100 50 L-120 50 Q-200 50 -200 0 Z' fill='#4F78A8' stroke='#141218' stroke-width='8' stroke-linejoin='round'/><path d='M-196 12 Q-120 52 40 46 L-120 50 Q-196 48 -196 12 Z' fill='#8FB3D9'/><path d='M-180 28 L-120 34' stroke='#141218' stroke-width='3' opacity='0.5'/><path d='M-160 28 L-100 34' stroke='#141218' stroke-width='3' opacity='0.5'/><path d='M-140 28 L-80 34' stroke='#141218' stroke-width='3' opacity='0.5'/><path d='M60 -52 L76 -70 L96 -50 Z' fill='#4F78A8' stroke='#141218' stroke-width='5'/><circle cx='-150' cy='-20' r='7' fill='#141218'/>",
+     "scale": 1.1,
+     "anim": {
+      "bob": 8,
+      "period": 3,
+      "drift": [
+       -12,
+       0
+      ]
+     },
+     "keys": [
+      {
+       "at": "thirty meters",
+       "scale": 1.18,
+       "dur": 0.15,
+       "sfx": "whoosh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "The biggest animal",
+   "bg": "underwater",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "bubbles",
+     "n": 24,
+     "speed": 0.6
+    },
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 120,
+     "spin": 2,
+     "opacity": 0.12
+    }
+   ],
+   "objects": [
+    {
+     "id": "b3",
+     "x": 290,
+     "y": 640,
+     "svg": "<path d='M-200 0 Q-200 -70 -80 -70 L120 -50 Q170 -40 180 -10 L240 -50 L230 10 L250 50 L180 20 Q160 50 100 50 L-120 50 Q-200 50 -200 0 Z' fill='#4F78A8' stroke='#141218' stroke-width='8' stroke-linejoin='round'/><path d='M-196 12 Q-120 52 40 46 L-120 50 Q-196 48 -196 12 Z' fill='#8FB3D9'/><path d='M-180 28 L-120 34' stroke='#141218' stroke-width='3' opacity='0.5'/><path d='M-160 28 L-100 34' stroke='#141218' stroke-width='3' opacity='0.5'/><path d='M-140 28 L-80 34' stroke='#141218' stroke-width='3' opacity='0.5'/><path d='M60 -52 L76 -70 L96 -50 Z' fill='#4F78A8' stroke='#141218' stroke-width='5'/><circle cx='-150' cy='-20' r='7' fill='#141218'/>",
+     "scale": 1.0,
+     "anim": {
+      "bob": 8,
+      "sway": 2,
+      "period": 3,
+      "drift": [
+       -10,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "start": "Which one",
+   "bg": "day_park",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 1,
+     "opacity": 0.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "h4",
+     "char": "hero",
+     "x": 270,
+     "y": 815,
+     "scale": 1.3,
+     "pose": "hold",
+     "face": "focused"
+    }
+   ]
+  }
+ ],
+ "hud": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "until": "Number five",
+   "small": "A BLUE WHALE IS AS LONG AS",
+   "text": "17 OF YOU",
+   "color": "#7FB8FF",
+   "size": 72,
+   "top": 150
+  },
+  {
+   "type": "title",
+   "at": "Number five",
+   "until": "Number four",
+   "small": "#5 YOU",
+   "text": "1.7 M",
+   "color": "#FFD27A",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Number four",
+   "until": "Number three",
+   "small": "#4 GREAT WHITE SHARK",
+   "text": "UP TO 6 M",
+   "color": "#C9D3DC",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Number three",
+   "until": "Number two",
+   "small": "#3 ORCA",
+   "text": "~9 M",
+   "color": "#F4F4F4",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Number two",
+   "until": "And number one",
+   "small": "#2 WHALE SHARK",
+   "text": "UP TO 18 M",
+   "color": "#9FC4E8",
+   "size": 80,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Up to thirty",
+   "until": "Which one",
+   "small": "#1 BLUE WHALE",
+   "text": "UP TO 30 M",
+   "color": "#7FB8FF",
+   "size": 76,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Which one",
+   "until": 99,
+   "small": "COMMENT BELOW",
+   "text": "WHICH ONE?",
+   "color": "#C8FF4D",
+   "size": 72,
+   "top": 150
+  }
+ ],
+ "thumbnail": "Up to thirty+0.6",
+ "accent": "#7FB8FF",
+ "show_ep": false,
+ "highlights": {
+  "seventeen of you": "green",
+  "blue whale": "green",
+  "ever lived": "amber"
+ },
+ "music": [
+  {
+   "track": "music/lost-islands.mp3",
+   "at": 0
+  },
+  {
+   "track": "music/fate.mp3",
+   "at": "And number one"
+  }
+ ],
+ "music_db_below_voice": 20,
+ "shakes": [
+  {
+   "at": "thirty meters",
+   "amp": 10,
+   "dur": 0.4
+  }
+ ]
+}
