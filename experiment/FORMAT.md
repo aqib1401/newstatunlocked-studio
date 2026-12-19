@@ -44,3 +44,7 @@ A: x07 paper folds to the Moon, x08 billion-dollar stack. B: x09 deepest places,
 - Numbers (Monid free, ~05:38Z): x19 crocodile 1,080 views / 7 likes / 0 comments ~12 h after public; x15 falcon 1,316 / 18 / 0 at ~36 h; x03 breath 1,403 / 14 / 2 at ~60 h. Pattern: each ranking reaches ~1.1-1.3K in the first 12 h, then flattens (same ~1K test pool as the old format). Comments near zero.
 - Adjustment: keep the 22-25 s ranking, bigger topic (lifespans: 6.6M, 4.0M, 2.7M long-form 2025-26), and end on a direct question with an on-screen "WHICH ONE?" to test comments.
 - Made x20 "This Shark Can Live 400 Years" (dog 12, you 73, giant tortoise 190, bowhead 200+, Greenland shark ~400), 23 s, voice check OK.
+
+## Dec 19 daily
+- Shark lifespan (question ending): 1,277 views, 20 likes, 2 comments at ~12 h. Best ranking so far and first with comments; crocodile 1,144/0, falcon 1,322/0 at 1.5-2.5 days.
+- Keep the question ending. Niche: ocean size comparisons 16-53M views. x21 = ocean giants by length vs you, 20 s.
