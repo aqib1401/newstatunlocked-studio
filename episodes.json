@@ -2769,14 +2769,18 @@
   "shape": "C spiral",
   "ending": "fact",
   "duration_s": 54.3,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep66.mp4",
   "rendered_at": "2026-12-09T20:49:03Z",
   "critic": "REVISE 6.7 (revised once)",
   "batch": true,
   "posted": {
    "youtube": null,
-   "facebook": null
+   "facebook": {
+    "at": "2026-12-25T22:38:55Z",
+    "zernio_post": "6b2ef0697750c1f681db3c98",
+    "first_comment": null
+   }
   },
   "drive": {
    "at": "2026-12-09T20:49:29Z",
@@ -3163,6 +3167,13 @@
   "posted": {
    "youtube": null,
    "facebook": null
+  },
+  "drive": {
+   "at": "2026-12-25T22:38:18Z",
+   "video_id": "1WfZeoBouIup7y6oP8dDxhWdWBbIP1Ofd",
+   "video_link": "https://drive.google.com/file/d/1WfZeoBouIup7y6oP8dDxhWdWBbIP1Ofd/view?usp=drivesdk",
+   "doc_id": "1NAnWVcdPN0rL1pObZmf_Dke-1Cfr58piOGGNQKRtV2U",
+   "doc_link": "https://docs.google.com/document/d/1NAnWVcdPN0rL1pObZmf_Dke-1Cfr58piOGGNQKRtV2U/edit"
   }
  }
 ]
