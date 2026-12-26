@@ -2810,13 +2810,17 @@
   "shape": "B timeline",
   "ending": "twist",
   "duration_s": 75.3,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep67.mp4",
   "rendered_at": "2026-12-09T22:00:43+00:00",
   "critic": "REVISE 7.0 (premise 7, hook 8, momentum 7, surprise 6, clarity 8, visual 8, ending 6, freshness 6, accuracy 7, length 7), revised once",
   "posted": {
    "youtube": null,
-   "facebook": null
+   "facebook": {
+    "at": "2026-12-26T22:43:00Z",
+    "zernio_post": "6b30424bd00ba73d0f90ff3f",
+    "first_comment": null
+   }
   },
   "batch": true,
   "drive": {
