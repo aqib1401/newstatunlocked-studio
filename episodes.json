@@ -3187,5 +3187,22 @@
    "doc_link": "https://docs.google.com/document/d/1NAnWVcdPN0rL1pObZmf_Dke-1Cfr58piOGGNQKRtV2U/edit"
   },
   "length_bucket": "under 60 s"
+ },
+ {
+  "ep": 82,
+  "v": 2,
+  "title": "What If Earth's History Was One Day?",
+  "lane": "TIME",
+  "shape": "B timeline",
+  "ending": "punchline",
+  "duration_s": 62.2,
+  "status": "rendered",
+  "video": "videos/ep82.mp4",
+  "rendered_at": "2026-12-26T22:39:22Z",
+  "critic": "REVISE 6.9 (draft), revised once",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  }
  }
 ]
