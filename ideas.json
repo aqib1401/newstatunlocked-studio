@@ -1803,5 +1803,16 @@
   "premise": "A glowing road runs from your front door to the Moon, and you walk it.",
   "science": "100 km = space in 20 hours of walking; ISS at 28,000 km/h; Van Allen belts; 2% gravity at geostationary height; 1%/month bone loss; 384,400 km = almost 9 years; the Moon's pull wins for the last tenth; the Moon drifts 3.8 cm a year.",
   "twist": "The Moon drifted away while you walked, so the last step is a jump."
+ },
+ {
+  "id": 120,
+  "v": 2,
+  "status": "used",
+  "ep": 82,
+  "title": "What If Earth's History Was One Day?",
+  "lane": "TIME",
+  "premise": "All 4.5 billion years of Earth's history play out in one day while you watch; one rule: don't blink at the end.",
+  "science": "~52,000 years per second; Moon-forming impact ~10 min; life ~5 am; Snowball Earth ~8 pm; Cambrian ~9 pm; dinosaurs 10:47-11:39 pm; humans last ~6 s; recorded history last ~0.1 s (a blink).",
+  "twist": "All of human history lasts one blink, and you sneeze."
  }
 ]
