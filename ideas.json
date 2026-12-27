@@ -1202,12 +1202,13 @@
  {
   "id": 66,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If Everyone Could Hear Your Thoughts?",
   "lane": "MIND",
   "premise": "Your inner voice is on speaker for the whole world.",
   "science": "Most people have an inner voice, but not everyone; some think mostly in pictures.",
-  "twist": "The reveal: everyone else's thoughts are just as weird as yours."
+  "twist": "The reveal: everyone else's thoughts are just as weird as yours.",
+  "ep": 83
  },
  {
   "id": 67,

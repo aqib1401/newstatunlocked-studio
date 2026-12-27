@@ -4,8 +4,1499 @@
  "voiceover": "voiceover.wav",
  "scenes": [
   {
-   "bg": "void"
+   "bg": "void",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 440,
+     "r": 70,
+     "period": 0.9,
+     "color": "#FFD27A"
+    },
+    {
+     "type": "dust",
+     "n": 16,
+     "color": "#FFD27A"
+    }
+   ],
+   "camera": "zoom_in",
+   "cx": 270,
+   "cy": 560,
+   "zoom": 1.12,
+   "objects": [
+    {
+     "id": "ah",
+     "x": 270,
+     "y": 610,
+     "svg": "<circle r='150' fill='#3D7BF0' opacity='0.15'/><circle r='120' fill='#F4F1FF' stroke='#141218' stroke-width='10'/><ellipse cx='-40' cy='-10' rx='14' ry='20' fill='#141218'/><ellipse cx='40' cy='-10' rx='14' ry='20' fill='#141218'/><ellipse cx='0' cy='55' rx='34' ry='22' fill='#141218'/><ellipse cx='0' cy='64' rx='18' ry='8' fill='#FF6B6B'/><g transform='translate(0 -170) rotate(-90)'><g transform='scale(2.0)'><path d='M-14 -10 L0 -10 L22 -30 L22 30 L0 10 L-14 10 Z' fill='#FFD27A' stroke='#141218' stroke-width='5' stroke-linejoin='round'/><path d='M32 -16 Q42 0 32 16 M42 -26 Q58 0 42 26' fill='none' stroke='#FFD27A' stroke-width='5' stroke-linecap='round'/></g></g>",
+     "anim": {
+      "bob": 8,
+      "period": 1.6,
+      "sway": 2
+     }
+    },
+    {
+     "id": "at0",
+     "x": 130,
+     "y": 820,
+     "svg": "<rect x='-93.0' y='-42.0' width='186' height='84' rx='40' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-53.0' cy='58.0' r='12' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='-71.0' cy='80.0' r='7' fill='#FFFFFF' stroke='#141218' stroke-width='4'/><text x='0' y='10' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='28' fill='#141218'>HMM</text>",
+     "scale": 0.7,
+     "anim": {
+      "drift": [
+       10,
+       -45
+      ],
+      "bob": 6,
+      "period": 1.3
+     }
+    },
+    {
+     "id": "at1",
+     "x": 410,
+     "y": 800,
+     "svg": "<rect x='-99.0' y='-42.0' width='198' height='84' rx='40' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-59.0' cy='58.0' r='12' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='-77.0' cy='80.0' r='7' fill='#FFFFFF' stroke='#141218' stroke-width='4'/><text x='0' y='10' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='28' fill='#141218'>OOPS</text>",
+     "scale": 0.7,
+     "anim": {
+      "drift": [
+       -10,
+       -45
+      ],
+      "bob": 6,
+      "period": 1.5
+     }
+    },
+    {
+     "id": "at2",
+     "x": 150,
+     "y": 700,
+     "svg": "<rect x='-117.0' y='-42.0' width='234' height='84' rx='40' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-77.0' cy='58.0' r='12' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='-95.0' cy='80.0' r='7' fill='#FFFFFF' stroke='#141218' stroke-width='4'/><text x='0' y='10' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='28' fill='#141218'>WAIT...</text>",
+     "scale": 0.7,
+     "anim": {
+      "drift": [
+       10,
+       -45
+      ],
+      "bob": 6,
+      "period": 1.7000000000000002
+     }
+    },
+    {
+     "id": "at3",
+     "x": 400,
+     "y": 690,
+     "svg": "<rect x='-93.0' y='-42.0' width='186' height='84' rx='40' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-53.0' cy='58.0' r='12' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='-71.0' cy='80.0' r='7' fill='#FFFFFF' stroke='#141218' stroke-width='4'/><text x='0' y='10' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='28' fill='#141218'>UGH</text>",
+     "scale": 0.7,
+     "anim": {
+      "drift": [
+       -10,
+       -45
+      ],
+      "bob": 6,
+      "period": 1.9000000000000001
+     }
+    }
+   ]
+  },
+  {
+   "start": "Out loud, like a speaker",
+   "bg": "city_day",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 1.8,
+   "focus_y": 600,
+   "transition": "whip",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 0.6,
+     "opacity": 0.5
+    }
+   ],
+   "objects": [
+    {
+     "id": "sp2",
+     "x": 0,
+     "y": 0,
+     "svg": "<g transform='scale(1.2)'><path d='M-14 -10 L0 -10 L22 -30 L22 30 L0 10 L-14 10 Z' fill='#FFD27A' stroke='#141218' stroke-width='5' stroke-linejoin='round'/><path d='M32 -16 Q42 0 32 16 M42 -26 Q58 0 42 26' fill='none' stroke='#FFD27A' stroke-width='5' stroke-linecap='round'/></g>",
+     "keys": [
+      {
+       "at": 0,
+       "attach": "hero.head",
+       "dx": 0,
+       "dy": -95
+      }
+     ],
+     "anim": {
+      "pulse": 0.15,
+      "period": 0.35
+     },
+     "front": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 250,
+     "y": 815,
+     "scale": 1.2,
+     "pose": "shrug",
+     "face": "shocked"
+    }
+   ]
+  },
+  {
+   "start": "It starts at breakfast",
+   "bg": "warm_interior",
+   "camera": "static",
+   "transition": "cut",
+   "props": "<rect x='330' y='420' width='130' height='150' rx='8' fill='#BDE7FF' stroke='#141218' stroke-width='7'/><path d='M395 420 L395 570 M330 495 L460 495' stroke='#141218' stroke-width='6'/><circle cx='360' cy='450' r='16' fill='#FFE9A8'/><rect x='60' y='690' width='420' height='18' rx='6' fill='#6B4A3A' stroke='#141218' stroke-width='6'/><rect x='90' y='706' width='16' height='110' fill='#6B4A3A' stroke='#141218' stroke-width='5'/><rect x='434' y='706' width='16' height='110' fill='#6B4A3A' stroke='#141218' stroke-width='5'/><ellipse cx='200' cy='684' rx='40' ry='9' fill='#F4F1FF' stroke='#141218' stroke-width='4'/><ellipse cx='340' cy='684' rx='40' ry='9' fill='#F4F1FF' stroke='#141218' stroke-width='4'/>",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 12,
+     "speed": 0.3
+    }
+   ],
+   "cam_start": {
+    "zoom": 1.0,
+    "cx": 270,
+    "cy": 560
+   },
+   "cam": [
+    {
+     "at": "You look at your mom's",
+     "zoom": 1.7,
+     "cx": 360,
+     "cy": 560,
+     "dur": 1.2,
+     "ease": "inout"
+    }
+   ],
+   "objects": [
+    {
+     "id": "hair3",
+     "x": 0,
+     "y": 0,
+     "svg": "<path d='M-46 4 L-60 -40 L-34 -26 L-36 -76 L-12 -40 L0 -96 L14 -40 L38 -80 L34 -26 L62 -46 L46 6 Q0 -30 -46 4 Z' fill='#C8FF4D' stroke='#141218' stroke-width='5' stroke-linejoin='round'/>",
+     "keys": [
+      {
+       "at": 0,
+       "attach": "mom.head",
+       "dx": 0,
+       "dy": -18
+      }
+     ],
+     "anim": {
+      "sway": 4,
+      "period": 0.8
+     }
+    },
+    {
+     "id": "sp3",
+     "x": 0,
+     "y": 0,
+     "svg": "<g transform='scale(0.8)'><path d='M-14 -10 L0 -10 L22 -30 L22 30 L0 10 L-14 10 Z' fill='#FFD27A' stroke='#141218' stroke-width='5' stroke-linejoin='round'/><path d='M32 -16 Q42 0 32 16 M42 -26 Q58 0 42 26' fill='none' stroke='#FFD27A' stroke-width='5' stroke-linecap='round'/></g>",
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": 0,
+       "attach": "hero.head",
+       "dx": 0,
+       "dy": -80
+      },
+      {
+       "at": "and the whole kitchen",
+       "opacity": 1,
+       "dur": 0.15
+      }
+     ],
+     "anim": {
+      "pulse": 0.2,
+      "period": 0.3
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 170,
+     "y": 812,
+     "scale": 1.15,
+     "pose": "sit",
+     "face": "happy",
+     "look": 0.6,
+     "keys": [
+      {
+       "at": "You look at your mom's",
+       "face": "smug"
+      }
+     ]
+    },
+    {
+     "id": "mom",
+     "char": "mom",
+     "x": 370,
+     "y": 812,
+     "scale": 1.2,
+     "pose": "hold",
+     "face": "happy",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "start": "hmm",
+   "bg": "lab",
+   "camera": "static",
+   "transition": "flash",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 600,
+     "r": 120,
+     "period": 0.8,
+     "color": "#C8FF4D"
+    }
+   ],
+   "objects": [
+    {
+     "id": "hd4",
+     "x": 270,
+     "y": 640,
+     "svg": "<path d='M-46 4 L-60 -40 L-34 -26 L-36 -76 L-12 -40 L0 -96 L14 -40 L38 -80 L34 -26 L62 -46 L46 6 Q0 -30 -46 4 Z' fill='#C8FF4D' stroke='#141218' stroke-width='5' stroke-linejoin='round'/>",
+     "scale": 2.6,
+     "anim": {
+      "sway": 6,
+      "period": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "start": "Mom mumbles",
+   "bg": "warm_interior",
+   "camera": "drift",
+   "transition": "cut",
+   "props": "<rect x='330' y='420' width='130' height='150' rx='8' fill='#BDE7FF' stroke='#141218' stroke-width='7'/><path d='M395 420 L395 570 M330 495 L460 495' stroke='#141218' stroke-width='6'/><circle cx='360' cy='450' r='16' fill='#FFE9A8'/><rect x='60' y='690' width='420' height='18' rx='6' fill='#6B4A3A' stroke='#141218' stroke-width='6'/><rect x='90' y='706' width='16' height='110' fill='#6B4A3A' stroke='#141218' stroke-width='5'/><rect x='434' y='706' width='16' height='110' fill='#6B4A3A' stroke='#141218' stroke-width='5'/><ellipse cx='200' cy='684' rx='40' ry='9' fill='#F4F1FF' stroke='#141218' stroke-width='4'/><ellipse cx='340' cy='684' rx='40' ry='9' fill='#F4F1FF' stroke='#141218' stroke-width='4'/>",
+   "objects": [
+    {
+     "id": "hair5",
+     "x": 0,
+     "y": 0,
+     "svg": "<path d='M-46 4 L-60 -40 L-34 -26 L-36 -76 L-12 -40 L0 -96 L14 -40 L38 -80 L34 -26 L62 -46 L46 6 Q0 -30 -46 4 Z' fill='#C8FF4D' stroke='#141218' stroke-width='5' stroke-linejoin='round'/>",
+     "keys": [
+      {
+       "at": 0,
+       "attach": "mom.head",
+       "dx": 0,
+       "dy": -18
+      }
+     ]
+    },
+    {
+     "id": "ts5",
+     "x": 410,
+     "y": 650,
+     "svg": "<rect x='-60' y='-40' width='120' height='70' rx='18' fill='#B8B4C8' stroke='#141218' stroke-width='6'/><rect x='-40' y='-46' width='26' height='10' rx='3' fill='#141218'/><rect x='14' y='-46' width='26' height='10' rx='3' fill='#141218'/><rect x='62' y='-10' width='14' height='22' rx='4' fill='#141218'/>",
+     "front": true
+    },
+    {
+     "id": "tt5",
+     "x": 410,
+     "y": 640,
+     "svg": "<path d='M-16 30 L-16 -18 Q-16 -34 0 -34 Q16 -34 16 -18 L16 30 Z' fill='#C98A4A' stroke='#141218' stroke-width='5'/>",
+     "keys": [
+      {
+       "at": "about the toast",
+       "y": 560,
+       "dur": 0.3,
+       "ease": "back",
+       "arc": 40,
+       "sfx": "boing"
+      }
+     ]
+    },
+    {
+     "id": "mb5",
+     "x": 330,
+     "y": 470,
+     "svg": "<rect x='-95.0' y='-42.0' width='190' height='84' rx='40' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-55.0' cy='58.0' r='12' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='-73.0' cy='80.0' r='7' fill='#FFFFFF' stroke='#141218' stroke-width='4'/><text x='0' y='9' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='26' fill='#141218'>...TOAST</text>",
+     "opacity": 0.0,
+     "scale": 0.7,
+     "keys": [
+      {
+       "at": "Mom mumbles",
+       "opacity": 0.45,
+       "dur": 0.3
+      }
+     ],
+     "anim": {
+      "flicker": 0.4,
+      "bob": 4,
+      "period": 0.9
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 150,
+     "y": 812,
+     "scale": 1.15,
+     "pose": "facepalm",
+     "face": "worried"
+    },
+    {
+     "id": "mom",
+     "char": "mom",
+     "x": 330,
+     "y": 812,
+     "scale": 1.15,
+     "pose": "think",
+     "face": "sad",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "start": "On the bus",
+   "bg": "city_day",
+   "camera": "pan_right",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    {
+     "type": "speedlines",
+     "dir": "left",
+     "n": 10,
+     "speed": 1.0
+    },
+    {
+     "type": "clouds",
+     "speed": 1.0,
+     "opacity": 0.5
+    }
+   ],
+   "objects": [
+    {
+     "id": "bus6",
+     "x": 120,
+     "y": 740,
+     "svg": "<rect x='-170' y='-80' width='340' height='130' rx='22' fill='#FFB547' stroke='#141218' stroke-width='8'/><rect x='-150' y='-62' width='52' height='46' rx='6' fill='#BDE7FF' stroke='#141218' stroke-width='5'/><rect x='-86' y='-62' width='52' height='46' rx='6' fill='#BDE7FF' stroke='#141218' stroke-width='5'/><rect x='-22' y='-62' width='52' height='46' rx='6' fill='#BDE7FF' stroke='#141218' stroke-width='5'/><rect x='42' y='-62' width='52' height='46' rx='6' fill='#BDE7FF' stroke='#141218' stroke-width='5'/><rect x='108' y='-62' width='44' height='90' rx='6' fill='#BDE7FF' stroke='#141218' stroke-width='5'/><circle cx='-124' cy='-36' r='11' fill='#141218'/><circle cx='-60' cy='-32' r='11' fill='#141218'/><circle cx='4' cy='-38' r='11' fill='#141218'/><circle cx='68' cy='-34' r='11' fill='#141218'/><path d='M-170 10 L170 10' stroke='#141218' stroke-width='5'/><circle cx='-100' cy='52' r='28' fill='#141218'/><circle cx='-100' cy='52' r='11' fill='#B8B4C8'/><circle cx='100' cy='52' r='28' fill='#141218'/><circle cx='100' cy='52' r='11' fill='#B8B4C8'/>",
+     "keys": [
+      {
+       "at": "On the bus",
+       "x": 330,
+       "dur": 4.0,
+       "ease": "linear"
+      }
+     ],
+     "anim": {
+      "bob": 3,
+      "period": 0.4
+     }
+    },
+    {
+     "id": "ar6",
+     "x": 220,
+     "y": 520,
+     "svg": "<rect x='-165.0' y='-42.0' width='330' height='84' rx='40' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-125.0' cy='58.0' r='12' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='-143.0' cy='80.0' r='7' fill='#FFFFFF' stroke='#141218' stroke-width='4'/><text x='0' y='10' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='28' fill='#141218'>AND ANOTHER THING!</text>",
+     "scale": 0.9,
+     "front": true,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "practice an argument",
+       "opacity": 1,
+       "dur": 0.2,
+       "ease": "back"
+      },
+      {
+       "at": "practice an argument",
+       "x": 330,
+       "dur": 3.0
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 0.8
+     }
+    }
+   ]
+  },
+  {
+   "start": "And your brain never",
+   "bg": "void",
+   "camera": "push",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 560,
+     "r": 140,
+     "period": 1.1,
+     "color": "#FF9AD5"
+    },
+    {
+     "type": "stars",
+     "n": 30
+    }
+   ],
+   "objects": [
+    {
+     "id": "br7",
+     "x": 270,
+     "y": 560,
+     "svg": "<path d='M-110 30 Q-140 -40 -90 -80 Q-70 -130 -10 -120 Q30 -150 80 -110 Q140 -100 130 -30 Q160 20 110 60 Q90 100 30 90 Q-20 110 -60 80 Q-120 90 -110 30 Z' fill='#FF9AD5' stroke='#141218' stroke-width='8' stroke-linejoin='round'/><path d='M-70 -60 Q-40 -30 -70 0 M-10 -100 Q10 -60 -20 -30 Q10 0 -10 40 M60 -80 Q40 -40 70 -10 Q50 20 80 50' stroke='#141218' stroke-width='6' fill='none' stroke-linecap='round'/>",
+     "scale": 1.2,
+     "anim": {
+      "pulse": 0.04,
+      "period": 0.6
+     }
+    },
+    {
+     "id": "sw7",
+     "x": 430,
+     "y": 720,
+     "svg": "<rect x='-40' y='-60' width='80' height='120' rx='12' fill='#F4F1FF' stroke='#141218' stroke-width='6'/><rect x='-16' y='-40' width='32' height='40' rx='6' fill='#C8FF4D' stroke='#141218' stroke-width='5'/><text x='0' y='40' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='22' fill='#141218'>ON</text>",
+     "scale": 0.9,
+     "anim": {
+      "sway": 3,
+      "period": 0.7
+     }
+    }
+   ]
+  },
+  {
+   "start": "Your mind wanders",
+   "bg": "sky",
+   "camera": "pan_left",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 1.4,
+     "opacity": 0.7
+    }
+   ],
+   "objects": [
+    {
+     "id": "pie8",
+     "x": 270,
+     "y": 640,
+     "svg": "<circle r='120' fill='#1B1A3A' stroke='#141218' stroke-width='8'/><path d='M0 0 L0 -120 A120 120 0 0 1 -9 119.7 Z' fill='#B98CFF' stroke='#141218' stroke-width='6' transform='scale(-1 1)'/>",
+     "scale": 0.2,
+     "keys": [
+      {
+       "at": "Your mind wanders",
+       "scale": 1.0,
+       "dur": 0.5,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 6,
+      "period": 1.6
+     }
+    },
+    {
+     "id": "cl80",
+     "x": 80,
+     "y": 830,
+     "svg": "<path d='M-70 20 Q-90 -10 -60 -24 Q-50 -56 -14 -46 Q10 -70 40 -46 Q80 -50 76 -14 Q100 10 70 26 Z' fill='#FFFFFF' stroke='#141218' stroke-width='5'/>",
+     "scale": 0.7,
+     "anim": {
+      "drift": [
+       -30,
+       0
+      ],
+      "bob": 6,
+      "period": 1.5
+     }
+    },
+    {
+     "id": "cl81",
+     "x": 220,
+     "y": 800,
+     "svg": "<path d='M-70 20 Q-90 -10 -60 -24 Q-50 -56 -14 -46 Q10 -70 40 -46 Q80 -50 76 -14 Q100 10 70 26 Z' fill='#FFFFFF' stroke='#141218' stroke-width='5'/>",
+     "scale": 0.7,
+     "anim": {
+      "drift": [
+       -30,
+       0
+      ],
+      "bob": 6,
+      "period": 1.8
+     }
+    },
+    {
+     "id": "cl82",
+     "x": 360,
+     "y": 770,
+     "svg": "<path d='M-70 20 Q-90 -10 -60 -24 Q-50 -56 -14 -46 Q10 -70 40 -46 Q80 -50 76 -14 Q100 10 70 26 Z' fill='#FFFFFF' stroke='#141218' stroke-width='5'/>",
+     "scale": 0.7,
+     "anim": {
+      "drift": [
+       -30,
+       0
+      ],
+      "bob": 6,
+      "period": 2.1
+     }
+    }
+   ]
+  },
+  {
+   "start": "so the speaker never stops",
+   "bg": "cool_interior",
+   "camera": "pan_right",
+   "transition": "cut",
+   "props": "<rect x='60' y='430' width='420' height='160' rx='8' fill='#2F5A46' stroke='#141218' stroke-width='8'/><text x='270' y='525' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='40' fill='#F4F1FF' opacity='0.8'>2 + 2 = ?</text><rect x='40' y='700' width='110' height='14' rx='4' fill='#6B4A3A' stroke='#141218' stroke-width='5'/><rect x='88' y='712' width='14' height='100' fill='#6B4A3A' stroke='#141218' stroke-width='4'/><rect x='215' y='700' width='110' height='14' rx='4' fill='#6B4A3A' stroke='#141218' stroke-width='5'/><rect x='263' y='712' width='14' height='100' fill='#6B4A3A' stroke='#141218' stroke-width='4'/><rect x='390' y='700' width='110' height='14' rx='4' fill='#6B4A3A' stroke='#141218' stroke-width='5'/><rect x='438' y='712' width='14' height='100' fill='#6B4A3A' stroke='#141218' stroke-width='4'/>",
+   "objects": [
+    {
+     "id": "sp9",
+     "x": 0,
+     "y": 0,
+     "svg": "<g transform='scale(0.8)'><path d='M-14 -10 L0 -10 L22 -30 L22 30 L0 10 L-14 10 Z' fill='#FFD27A' stroke='#141218' stroke-width='5' stroke-linejoin='round'/><path d='M32 -16 Q42 0 32 16 M42 -26 Q58 0 42 26' fill='none' stroke='#FFD27A' stroke-width='5' stroke-linecap='round'/></g>",
+     "front": true,
+     "keys": [
+      {
+       "at": 0,
+       "attach": "hero.head",
+       "dx": 0,
+       "dy": -80
+      }
+     ],
+     "anim": {
+      "pulse": 0.2,
+      "period": 0.3
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 812,
+     "scale": 1.1,
+     "pose": "sit",
+     "face": "worried"
+    },
+    {
+     "id": "e1",
+     "char": "extra",
+     "x": 95,
+     "y": 812,
+     "scale": 1.0,
+     "pose": "sit",
+     "face": "shocked",
+     "shirt": "#E46F8E",
+     "keys": [
+      {
+       "at": "in the lunch line",
+       "pose": "point",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "e2",
+     "char": "extra",
+     "x": 445,
+     "y": 812,
+     "scale": 1.0,
+     "pose": "sit",
+     "face": "shocked",
+     "flip": true,
+     "shirt": "#C8FF4D",
+     "keys": [
+      {
+       "at": "at school",
+       "look": -1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "even in the bathroom",
+   "bg": "cool_interior",
+   "camera": "static",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 560,
+     "r": 90,
+     "period": 0.6,
+     "color": "#FFD27A"
+    }
+   ],
+   "objects": [
+    {
+     "id": "dr10",
+     "x": 270,
+     "y": 815,
+     "svg": "<rect x='-90' y='-280' width='180' height='280' fill='#7FD1FF' stroke='#141218' stroke-width='8'/><circle cx='60' cy='-140' r='10' fill='#FFD27A' stroke='#141218' stroke-width='4'/><rect x='-50' y='-250' width='100' height='44' rx='6' fill='#F4F1FF' stroke='#141218' stroke-width='5'/><text x='0' y='-218' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='26' fill='#141218'>WC</text>",
+     "scale": 1.15,
+     "anim": {
+      "sway": 1.5,
+      "period": 0.2
+     }
+    },
+    {
+     "id": "sp10",
+     "x": 270,
+     "y": 330,
+     "svg": "<g transform='scale(1.6)'><path d='M-14 -10 L0 -10 L22 -30 L22 30 L0 10 L-14 10 Z' fill='#FFD27A' stroke='#141218' stroke-width='5' stroke-linejoin='round'/><path d='M32 -16 Q42 0 32 16 M42 -26 Q58 0 42 26' fill='none' stroke='#FFD27A' stroke-width='5' stroke-linecap='round'/></g>",
+     "front": true,
+     "anim": {
+      "pulse": 0.2,
+      "period": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "start": "So on the ride home",
+   "bg": "dusk",
+   "camera": "pan_left",
+   "transition": "whip",
+   "whip_dir": "left",
+   "fx": [
+    {
+     "type": "speedlines",
+     "dir": "right",
+     "n": 8,
+     "speed": 0.9
+    }
+   ],
+   "objects": [
+    {
+     "id": "bus11",
+     "x": 420,
+     "y": 760,
+     "svg": "<rect x='-170' y='-80' width='340' height='130' rx='22' fill='#FFB547' stroke='#141218' stroke-width='8'/><rect x='-150' y='-62' width='52' height='46' rx='6' fill='#BDE7FF' stroke='#141218' stroke-width='5'/><rect x='-86' y='-62' width='52' height='46' rx='6' fill='#BDE7FF' stroke='#141218' stroke-width='5'/><rect x='-22' y='-62' width='52' height='46' rx='6' fill='#BDE7FF' stroke='#141218' stroke-width='5'/><rect x='42' y='-62' width='52' height='46' rx='6' fill='#BDE7FF' stroke='#141218' stroke-width='5'/><rect x='108' y='-62' width='44' height='90' rx='6' fill='#BDE7FF' stroke='#141218' stroke-width='5'/><circle cx='-124' cy='-36' r='11' fill='#141218'/><circle cx='-60' cy='-32' r='11' fill='#141218'/><circle cx='4' cy='-38' r='11' fill='#141218'/><circle cx='68' cy='-34' r='11' fill='#141218'/><path d='M-170 10 L170 10' stroke='#141218' stroke-width='5'/><circle cx='-100' cy='52' r='28' fill='#141218'/><circle cx='-100' cy='52' r='11' fill='#B8B4C8'/><circle cx='100' cy='52' r='28' fill='#141218'/><circle cx='100' cy='52' r='11' fill='#B8B4C8'/>",
+     "scale": 0.8,
+     "keys": [
+      {
+       "at": "So on the ride home",
+       "x": 160,
+       "dur": 3.5,
+       "ease": "linear"
+      }
+     ],
+     "anim": {
+      "bob": 3,
+      "period": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "start": "Think about nothing",
+   "bg": "space",
+   "camera": "zoom_in",
+   "cx": 270,
+   "cy": 600,
+   "zoom": 1.25,
+   "transition": "cut",
+   "fx": [
+    "stars",
+    {
+     "type": "rays",
+     "x": 270,
+     "y": 600,
+     "spin": 5,
+     "opacity": 0.12,
+     "color": "#7FD1FF"
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 700,
+     "scale": 1.1,
+     "pose": "sit",
+     "face": "focused",
+     "shadow": false,
+     "keys": [
+      {
+       "at": "Think about nothing",
+       "lift": 30,
+       "dur": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "But scientists found",
+   "bg": "snow",
+   "camera": "reveal",
+   "cx": 270,
+   "cy": 640,
+   "zoom": 2.0,
+   "transition": "flash",
+   "fx": [
+    {
+     "type": "snow",
+     "n": 40
+    }
+   ],
+   "objects": [
+    {
+     "id": "wb13",
+     "x": 270,
+     "y": 680,
+     "svg": "<circle cx='-34' cy='-44' r='16' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='34' cy='-44' r='16' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle r='50' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-18' cy='-8' r='6' fill='#141218'/><circle cx='18' cy='-8' r='6' fill='#141218'/><ellipse cx='0' cy='16' rx='18' ry='13' fill='#E8E4F4' stroke='#141218' stroke-width='4'/><ellipse cx='0' cy='10' rx='7' ry='5' fill='#141218'/>",
+     "scale": 1.3,
+     "anim": {
+      "bob": 6,
+      "period": 1.2
+     }
+    },
+    {
+     "id": "wb130",
+     "x": 110,
+     "y": 560,
+     "svg": "<circle cx='-34' cy='-44' r='16' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='34' cy='-44' r='16' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle r='50' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-18' cy='-8' r='6' fill='#141218'/><circle cx='18' cy='-8' r='6' fill='#141218'/><ellipse cx='0' cy='16' rx='18' ry='13' fill='#E8E4F4' stroke='#141218' stroke-width='4'/><ellipse cx='0' cy='10' rx='7' ry='5' fill='#141218'/>",
+     "scale": 0.01,
+     "keys": [
+      {
+       "at": "keeps coming back+0.00",
+       "scale": 0.7,
+       "dur": 0.3,
+       "ease": "back",
+       "sfx": "pop"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.0
+     }
+    },
+    {
+     "id": "wb131",
+     "x": 430,
+     "y": 560,
+     "svg": "<circle cx='-34' cy='-44' r='16' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='34' cy='-44' r='16' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle r='50' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-18' cy='-8' r='6' fill='#141218'/><circle cx='18' cy='-8' r='6' fill='#141218'/><ellipse cx='0' cy='16' rx='18' ry='13' fill='#E8E4F4' stroke='#141218' stroke-width='4'/><ellipse cx='0' cy='10' rx='7' ry='5' fill='#141218'/>",
+     "scale": 0.01,
+     "keys": [
+      {
+       "at": "keeps coming back+0.25",
+       "scale": 0.7,
+       "dur": 0.3,
+       "ease": "back",
+       "sfx": ""
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.2
+     }
+    },
+    {
+     "id": "wb132",
+     "x": 150,
+     "y": 760,
+     "svg": "<circle cx='-34' cy='-44' r='16' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='34' cy='-44' r='16' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle r='50' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-18' cy='-8' r='6' fill='#141218'/><circle cx='18' cy='-8' r='6' fill='#141218'/><ellipse cx='0' cy='16' rx='18' ry='13' fill='#E8E4F4' stroke='#141218' stroke-width='4'/><ellipse cx='0' cy='10' rx='7' ry='5' fill='#141218'/>",
+     "scale": 0.01,
+     "keys": [
+      {
+       "at": "keeps coming back+0.50",
+       "scale": 0.7,
+       "dur": 0.3,
+       "ease": "back",
+       "sfx": ""
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.4
+     }
+    },
+    {
+     "id": "wb133",
+     "x": 400,
+     "y": 760,
+     "svg": "<circle cx='-34' cy='-44' r='16' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='34' cy='-44' r='16' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle r='50' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-18' cy='-8' r='6' fill='#141218'/><circle cx='18' cy='-8' r='6' fill='#141218'/><ellipse cx='0' cy='16' rx='18' ry='13' fill='#E8E4F4' stroke='#141218' stroke-width='4'/><ellipse cx='0' cy='10' rx='7' ry='5' fill='#141218'/>",
+     "scale": 0.01,
+     "keys": [
+      {
+       "at": "keeps coming back+0.75",
+       "scale": 0.7,
+       "dur": 0.3,
+       "ease": "back",
+       "sfx": ""
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.6
+     }
+    }
+   ]
+  },
+  {
+   "start": "Now the whole bus hears",
+   "bg": "cool_interior",
+   "camera": "push",
+   "transition": "cut",
+   "props": "<rect x='30' y='440' width='110' height='100' rx='10' fill='#BDE7FF' stroke='#141218' stroke-width='6'/><rect x='160' y='440' width='110' height='100' rx='10' fill='#BDE7FF' stroke='#141218' stroke-width='6'/><rect x='290' y='440' width='110' height='100' rx='10' fill='#BDE7FF' stroke='#141218' stroke-width='6'/><rect x='420' y='440' width='110' height='100' rx='10' fill='#BDE7FF' stroke='#141218' stroke-width='6'/><rect x='0' y='560' width='540' height='14' fill='#B8B4C8' stroke='#141218' stroke-width='4'/><rect x='20' y='640' width='120' height='110' rx='14' fill='#5A6BD5' stroke='#141218' stroke-width='6'/><rect x='210' y='640' width='120' height='110' rx='14' fill='#5A6BD5' stroke='#141218' stroke-width='6'/><rect x='400' y='640' width='120' height='110' rx='14' fill='#5A6BD5' stroke='#141218' stroke-width='6'/><path d='M0 420 L540 420' stroke='#FFD27A' stroke-width='8'/>",
+   "objects": [
+    {
+     "id": "bb140",
+     "x": 120,
+     "y": 380,
+     "svg": "<circle r='70' fill='#7FD1FF' opacity='0.35' stroke='#141218' stroke-width='5'/><g transform='scale(0.6)'><circle cx='-34' cy='-44' r='16' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='34' cy='-44' r='16' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle r='50' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-18' cy='-8' r='6' fill='#141218'/><circle cx='18' cy='-8' r='6' fill='#141218'/><ellipse cx='0' cy='16' rx='18' ry='13' fill='#E8E4F4' stroke='#141218' stroke-width='4'/><ellipse cx='0' cy='10' rx='7' ry='5' fill='#141218'/></g>",
+     "scale": 0.01,
+     "front": true,
+     "keys": [
+      {
+       "at": "white bear#3",
+       "scale": 0.75,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 0.9
+     }
+    },
+    {
+     "id": "bb141",
+     "x": 270,
+     "y": 420,
+     "svg": "<circle r='70' fill='#7FD1FF' opacity='0.35' stroke='#141218' stroke-width='5'/><g transform='scale(0.6)'><circle cx='-34' cy='-44' r='16' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='34' cy='-44' r='16' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle r='50' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-18' cy='-8' r='6' fill='#141218'/><circle cx='18' cy='-8' r='6' fill='#141218'/><ellipse cx='0' cy='16' rx='18' ry='13' fill='#E8E4F4' stroke='#141218' stroke-width='4'/><ellipse cx='0' cy='10' rx='7' ry='5' fill='#141218'/></g>",
+     "scale": 0.01,
+     "front": true,
+     "keys": [
+      {
+       "at": "white bear#4",
+       "scale": 0.75,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 0.9
+     }
+    },
+    {
+     "id": "bb142",
+     "x": 420,
+     "y": 380,
+     "svg": "<circle r='70' fill='#7FD1FF' opacity='0.35' stroke='#141218' stroke-width='5'/><g transform='scale(0.6)'><circle cx='-34' cy='-44' r='16' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='34' cy='-44' r='16' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle r='50' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-18' cy='-8' r='6' fill='#141218'/><circle cx='18' cy='-8' r='6' fill='#141218'/><ellipse cx='0' cy='16' rx='18' ry='13' fill='#E8E4F4' stroke='#141218' stroke-width='4'/><ellipse cx='0' cy='10' rx='7' ry='5' fill='#141218'/></g>",
+     "scale": 0.01,
+     "front": true,
+     "keys": [
+      {
+       "at": "white bear#5",
+       "scale": 0.75,
+       "dur": 0.2,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 0.9
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 815,
+     "scale": 1.1,
+     "pose": "facepalm",
+     "face": "worried"
+    },
+    {
+     "id": "e3",
+     "char": "extra",
+     "x": 90,
+     "y": 815,
+     "scale": 1.0,
+     "pose": "idle",
+     "face": "shocked",
+     "shirt": "#F28A3D"
+    },
+    {
+     "id": "e4",
+     "char": "extra",
+     "x": 450,
+     "y": 815,
+     "scale": 1.0,
+     "pose": "idle",
+     "face": "bored",
+     "flip": true,
+     "shirt": "#9B7BF0",
+     "keys": [
+      {
+       "at": "white bear#4",
+       "face": "shocked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Then you notice",
+   "bg": "night_city",
+   "camera": "drift",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "alarm",
+     "period": 0.9
+    },
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 640,
+     "r": 100,
+     "period": 0.5,
+     "color": "#FF6B6B"
+    }
+   ],
+   "objects": [
+    {
+     "id": "bus15",
+     "x": 270,
+     "y": 760,
+     "svg": "<rect x='-170' y='-80' width='340' height='130' rx='22' fill='#FFB547' stroke='#141218' stroke-width='8'/><rect x='-150' y='-62' width='52' height='46' rx='6' fill='#BDE7FF' stroke='#141218' stroke-width='5'/><rect x='-86' y='-62' width='52' height='46' rx='6' fill='#BDE7FF' stroke='#141218' stroke-width='5'/><rect x='-22' y='-62' width='52' height='46' rx='6' fill='#BDE7FF' stroke='#141218' stroke-width='5'/><rect x='42' y='-62' width='52' height='46' rx='6' fill='#BDE7FF' stroke='#141218' stroke-width='5'/><rect x='108' y='-62' width='44' height='90' rx='6' fill='#BDE7FF' stroke='#141218' stroke-width='5'/><circle cx='-124' cy='-36' r='11' fill='#141218'/><circle cx='-60' cy='-32' r='11' fill='#141218'/><circle cx='4' cy='-38' r='11' fill='#141218'/><circle cx='68' cy='-34' r='11' fill='#141218'/><path d='M-170 10 L170 10' stroke='#141218' stroke-width='5'/><circle cx='-100' cy='52' r='28' fill='#141218'/><circle cx='-100' cy='52' r='11' fill='#B8B4C8'/><circle cx='100' cy='52' r='28' fill='#141218'/><circle cx='100' cy='52' r='11' fill='#B8B4C8'/>",
+     "anim": {
+      "sway": 1.5,
+      "period": 0.15
+     }
+    },
+    {
+     "id": "lt0",
+     "x": 270,
+     "y": 680,
+     "svg": "<rect x='-123.0' y='-42.0' width='246' height='84' rx='40' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-83.0' cy='58.0' r='12' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='-101.0' cy='80.0' r='7' fill='#FFFFFF' stroke='#141218' stroke-width='4'/><text x='0' y='9' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='24' fill='#141218'>MY SOCKS!</text>",
+     "scale": 0.6,
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": "Way too loud+0.00",
+       "opacity": 1,
+       "x": 110,
+       "y": 440,
+       "dur": 0.35,
+       "ease": "out"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 0.7
+     }
+    },
+    {
+     "id": "lt1",
+     "x": 270,
+     "y": 680,
+     "svg": "<rect x='-123.0' y='-42.0' width='246' height='84' rx='40' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-83.0' cy='58.0' r='12' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='-101.0' cy='80.0' r='7' fill='#FFFFFF' stroke='#141218' stroke-width='4'/><text x='0' y='9' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='24' fill='#141218'>IS HE OK?</text>",
+     "scale": 0.6,
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": "Way too loud+0.12",
+       "opacity": 1,
+       "x": 420,
+       "y": 460,
+       "dur": 0.35,
+       "ease": "out"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 0.7999999999999999
+     }
+    },
+    {
+     "id": "lt2",
+     "x": 270,
+     "y": 680,
+     "svg": "<rect x='-102.0' y='-42.0' width='204' height='84' rx='40' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-62.0' cy='58.0' r='12' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='-80.0' cy='80.0' r='7' fill='#FFFFFF' stroke='#141218' stroke-width='4'/><text x='0' y='9' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='24' fill='#141218'>PIZZA?</text>",
+     "scale": 0.6,
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": "Way too loud+0.24",
+       "opacity": 1,
+       "x": 160,
+       "y": 560,
+       "dur": 0.35,
+       "ease": "out"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 0.8999999999999999
+     }
+    },
+    {
+     "id": "lt3",
+     "x": 270,
+     "y": 680,
+     "svg": "<rect x='-130.0' y='-42.0' width='260' height='84' rx='40' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-90.0' cy='58.0' r='12' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='-108.0' cy='80.0' r='7' fill='#FFFFFF' stroke='#141218' stroke-width='4'/><text x='0' y='9' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='24' fill='#141218'>DON'T LOOK</text>",
+     "scale": 0.6,
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": "Way too loud+0.36",
+       "opacity": 1,
+       "x": 380,
+       "y": 580,
+       "dur": 0.35,
+       "ease": "out"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.0
+     }
+    },
+    {
+     "id": "lt4",
+     "x": 270,
+     "y": 680,
+     "svg": "<rect x='-88.0' y='-42.0' width='176' height='84' rx='40' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-48.0' cy='58.0' r='12' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='-66.0' cy='80.0' r='7' fill='#FFFFFF' stroke='#141218' stroke-width='4'/><text x='0' y='9' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='24' fill='#141218'>HELP</text>",
+     "scale": 0.6,
+     "opacity": 0,
+     "front": true,
+     "keys": [
+      {
+       "at": "Way too loud+0.48",
+       "opacity": 1,
+       "x": 270,
+       "y": 380,
+       "dur": 0.35,
+       "ease": "out"
+      }
+     ],
+     "anim": {
+      "bob": 5,
+      "period": 1.1
+     }
+    }
+   ]
+  },
+  {
+   "start": "That mumble from Mom",
+   "bg": "warm_interior",
+   "camera": "closeup",
+   "focus": "mom",
+   "zoom": 2.2,
+   "focus_y": 600,
+   "transition": "flash",
+   "props": "<rect x='330' y='420' width='130' height='150' rx='8' fill='#BDE7FF' stroke='#141218' stroke-width='7'/><path d='M395 420 L395 570 M330 495 L460 495' stroke='#141218' stroke-width='6'/><circle cx='360' cy='450' r='16' fill='#FFE9A8'/><rect x='60' y='690' width='420' height='18' rx='6' fill='#6B4A3A' stroke='#141218' stroke-width='6'/><rect x='90' y='706' width='16' height='110' fill='#6B4A3A' stroke='#141218' stroke-width='5'/><rect x='434' y='706' width='16' height='110' fill='#6B4A3A' stroke='#141218' stroke-width='5'/><ellipse cx='200' cy='684' rx='40' ry='9' fill='#F4F1FF' stroke='#141218' stroke-width='4'/><ellipse cx='340' cy='684' rx='40' ry='9' fill='#F4F1FF' stroke='#141218' stroke-width='4'/>",
+   "fx": [
+    {
+     "type": "glitch"
+    }
+   ],
+   "objects": [
+    {
+     "id": "hair16",
+     "x": 0,
+     "y": 0,
+     "svg": "<path d='M-46 4 L-60 -40 L-34 -26 L-36 -76 L-12 -40 L0 -96 L14 -40 L38 -80 L34 -26 L62 -46 L46 6 Q0 -30 -46 4 Z' fill='#C8FF4D' stroke='#141218' stroke-width='5' stroke-linejoin='round'/>",
+     "keys": [
+      {
+       "at": 0,
+       "attach": "mom.head",
+       "dx": 0,
+       "dy": -18
+      }
+     ]
+    },
+    {
+     "id": "mb16",
+     "x": 0,
+     "y": 0,
+     "svg": "<rect x='-95.0' y='-42.0' width='190' height='84' rx='40' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-55.0' cy='58.0' r='12' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='-73.0' cy='80.0' r='7' fill='#FFFFFF' stroke='#141218' stroke-width='4'/><text x='0' y='9' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='26' fill='#141218'>...TOAST</text>",
+     "scale": 0.5,
+     "front": true,
+     "keys": [
+      {
+       "at": 0,
+       "attach": "mom.head",
+       "dx": 60,
+       "dy": -70
+      }
+     ],
+     "anim": {
+      "flicker": 0.3,
+      "bob": 3,
+      "period": 0.8
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "char": "mom",
+     "x": 330,
+     "y": 812,
+     "scale": 1.15,
+     "pose": "think",
+     "face": "neutral",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "start": "It happened to everyone",
+   "bg": "earth_orbit",
+   "camera": "pull",
+   "transition": "zoom",
+   "props": "<circle cx='80' cy='830' r='5' fill='#FFD27A' opacity='0.9'/><circle cx='140' cy='800' r='5' fill='#FFD27A' opacity='0.9'/><circle cx='200' cy='784' r='5' fill='#FFD27A' opacity='0.9'/><circle cx='260' cy='776' r='5' fill='#FFD27A' opacity='0.9'/><circle cx='320' cy='778' r='5' fill='#FFD27A' opacity='0.9'/><circle cx='380' cy='786' r='5' fill='#FFD27A' opacity='0.9'/><circle cx='440' cy='800' r='5' fill='#FFD27A' opacity='0.9'/><circle cx='500' cy='822' r='5' fill='#FFD27A' opacity='0.9'/><circle cx='110' cy='860' r='5' fill='#FFD27A' opacity='0.9'/><circle cx='230' cy='830' r='5' fill='#FFD27A' opacity='0.9'/><circle cx='350' cy='836' r='5' fill='#FFD27A' opacity='0.9'/><circle cx='470' cy='860' r='5' fill='#FFD27A' opacity='0.9'/>",
+   "fx": [
+    "stars",
+    {
+     "type": "pulse",
+     "x": 140,
+     "y": 800,
+     "r": 40,
+     "period": 0.9,
+     "color": "#FFD27A"
+    },
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 776,
+     "r": 40,
+     "period": 1.03,
+     "color": "#FFD27A"
+    },
+    {
+     "type": "pulse",
+     "x": 400,
+     "y": 790,
+     "r": 40,
+     "period": 1.1600000000000001,
+     "color": "#FFD27A"
+    },
+    {
+     "type": "pulse",
+     "x": 480,
+     "y": 830,
+     "r": 40,
+     "period": 1.29,
+     "color": "#FFD27A"
+    }
+   ]
+  },
+  {
+   "start": "and you were too busy",
+   "bg": "city_day",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 2.0,
+   "focus_y": 580,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 0.8,
+     "opacity": 0.5
+    }
+   ],
+   "objects": [
+    {
+     "id": "sp18",
+     "x": 0,
+     "y": 0,
+     "svg": "<g transform='scale(1.0)'><path d='M-14 -10 L0 -10 L22 -30 L22 30 L0 10 L-14 10 Z' fill='#FFD27A' stroke='#141218' stroke-width='5' stroke-linejoin='round'/><path d='M32 -16 Q42 0 32 16 M42 -26 Q58 0 42 26' fill='none' stroke='#FFD27A' stroke-width='5' stroke-linecap='round'/></g>",
+     "front": true,
+     "keys": [
+      {
+       "at": 0,
+       "attach": "hero.head",
+       "dx": 0,
+       "dy": -90
+      }
+     ],
+     "anim": {
+      "pulse": 0.2,
+      "period": 0.3
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 250,
+     "y": 815,
+     "scale": 1.2,
+     "pose": "facepalm",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "to hear theirs",
+       "pose": "shrug",
+       "face": "shocked",
+       "dur": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "void",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 440,
+     "r": 70,
+     "period": 0.9,
+     "color": "#FFD27A"
+    },
+    {
+     "type": "dust",
+     "n": 16,
+     "color": "#FFD27A"
+    }
+   ],
+   "start": "Now the whole bus is panicking",
+   "camera": "zoom_in",
+   "cx": 270,
+   "cy": 560,
+   "zoom": 1.12,
+   "transition": "cut",
+   "objects": [
+    {
+     "id": "zh",
+     "x": 270,
+     "y": 610,
+     "svg": "<circle r='150' fill='#3D7BF0' opacity='0.15'/><circle r='120' fill='#F4F1FF' stroke='#141218' stroke-width='10'/><ellipse cx='-40' cy='-10' rx='14' ry='20' fill='#141218'/><ellipse cx='40' cy='-10' rx='14' ry='20' fill='#141218'/><ellipse cx='0' cy='55' rx='34' ry='22' fill='#141218'/><ellipse cx='0' cy='64' rx='18' ry='8' fill='#FF6B6B'/><g transform='translate(0 -170) rotate(-90)'><g transform='scale(2.0)'><path d='M-14 -10 L0 -10 L22 -30 L22 30 L0 10 L-14 10 Z' fill='#FFD27A' stroke='#141218' stroke-width='5' stroke-linejoin='round'/><path d='M32 -16 Q42 0 32 16 M42 -26 Q58 0 42 26' fill='none' stroke='#FFD27A' stroke-width='5' stroke-linecap='round'/></g></g>",
+     "anim": {
+      "bob": 8,
+      "period": 1.6,
+      "sway": 2
+     }
+    },
+    {
+     "id": "zt0",
+     "x": 130,
+     "y": 820,
+     "svg": "<rect x='-93.0' y='-42.0' width='186' height='84' rx='40' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-53.0' cy='58.0' r='12' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='-71.0' cy='80.0' r='7' fill='#FFFFFF' stroke='#141218' stroke-width='4'/><text x='0' y='10' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='28' fill='#141218'>HMM</text>",
+     "scale": 0.7,
+     "anim": {
+      "drift": [
+       10,
+       -45
+      ],
+      "bob": 6,
+      "period": 1.3
+     }
+    },
+    {
+     "id": "zt1",
+     "x": 410,
+     "y": 800,
+     "svg": "<rect x='-99.0' y='-42.0' width='198' height='84' rx='40' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-59.0' cy='58.0' r='12' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='-77.0' cy='80.0' r='7' fill='#FFFFFF' stroke='#141218' stroke-width='4'/><text x='0' y='10' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='28' fill='#141218'>OOPS</text>",
+     "scale": 0.7,
+     "anim": {
+      "drift": [
+       -10,
+       -45
+      ],
+      "bob": 6,
+      "period": 1.5
+     }
+    },
+    {
+     "id": "zt2",
+     "x": 150,
+     "y": 700,
+     "svg": "<rect x='-117.0' y='-42.0' width='234' height='84' rx='40' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-77.0' cy='58.0' r='12' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='-95.0' cy='80.0' r='7' fill='#FFFFFF' stroke='#141218' stroke-width='4'/><text x='0' y='10' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='28' fill='#141218'>WAIT...</text>",
+     "scale": 0.7,
+     "anim": {
+      "drift": [
+       10,
+       -45
+      ],
+      "bob": 6,
+      "period": 1.7000000000000002
+     }
+    },
+    {
+     "id": "zt3",
+     "x": 400,
+     "y": 690,
+     "svg": "<rect x='-93.0' y='-42.0' width='186' height='84' rx='40' fill='#FFFFFF' stroke='#141218' stroke-width='6'/><circle cx='-53.0' cy='58.0' r='12' fill='#FFFFFF' stroke='#141218' stroke-width='5'/><circle cx='-71.0' cy='80.0' r='7' fill='#FFFFFF' stroke='#141218' stroke-width='4'/><text x='0' y='10' text-anchor='middle' font-family='Chakra Petch' font-weight='700' font-size='28' fill='#141218'>UGH</text>",
+     "scale": 0.7,
+     "anim": {
+      "drift": [
+       -10,
+       -45
+      ],
+      "bob": 6,
+      "period": 1.9000000000000001
+     }
+    }
+   ]
   }
  ],
- "hud": []
+ "hud": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "until": "Out loud, like a speaker",
+   "small": "WHAT IF EVERYONE COULD",
+   "text": "HEAR YOUR THOUGHTS?",
+   "color": "#FFD27A",
+   "size": 54,
+   "top": 150
+  },
+  {
+   "type": "title",
+   "at": "hmm",
+   "until": "Mom mumbles",
+   "small": "THE WHOLE KITCHEN HEARS",
+   "text": "“BRAVE CHOICE.”",
+   "color": "#C8FF4D",
+   "size": 70,
+   "sfx": "ding"
+  },
+  {
+   "type": "title",
+   "at": "almost half",
+   "until": "so the speaker never stops",
+   "small": "YOUR MIND WANDERS",
+   "text": "47%",
+   "sub": "OF EVERY WAKING HOUR",
+   "color": "#B98CFF",
+   "size": 110,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Think about nothing",
+   "until": "But scientists found",
+   "text": "THINK ABOUT NOTHING.",
+   "color": "#7FD1FF",
+   "size": 54
+  },
+  {
+   "type": "title",
+   "at": "1987",
+   "until": "Now the whole bus hears",
+   "small": "1987 EXPERIMENT",
+   "text": "THE WHITE BEAR TRAP",
+   "color": "#F4F1FF",
+   "size": 54,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Her lips never moved",
+   "until": "It happened to everyone",
+   "text": "HER LIPS NEVER MOVED.",
+   "color": "#FF6B6B",
+   "size": 54,
+   "sfx": "thud"
+  },
+  {
+   "type": "title",
+   "at": "It happened to everyone",
+   "until": "and you were too busy",
+   "small": "IT HAPPENED TO",
+   "text": "EVERYONE",
+   "color": "#FFD27A",
+   "size": 84,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "what if everyone could hear",
+   "until": "end:your thoughts#2",
+   "small": "WHAT IF EVERYONE COULD",
+   "text": "HEAR YOUR THOUGHTS?",
+   "color": "#FFD27A",
+   "size": 54,
+   "top": 150
+  }
+ ],
+ "music": [
+  {
+   "track": "music/surreptitious.mp3",
+   "at": 0
+  },
+  {
+   "track": "music/ominosity.mp3",
+   "at": "Then you notice"
+  }
+ ],
+ "music_db_below_voice": 20,
+ "thumbnail": "Way too loud+0.8",
+ "accent": "#FFD27A",
+ "show_ep": false,
+ "highlights": {
+  "everyone around you": "amber",
+  "brave choice": "green",
+  "never switches off": "red",
+  "almost half": "amber",
+  "white bear": "green",
+  "Way too loud": "red",
+  "Her lips never moved": "red",
+  "everyone": "amber"
+ },
+ "shakes": [
+  {
+   "at": "Way too loud",
+   "amp": 14,
+   "dur": 0.5
+  },
+  {
+   "at": "Her lips never moved",
+   "amp": 10,
+   "dur": 0.4,
+   "sfx": ""
+  }
+ ],
+ "flashes": [
+  {
+   "at": "It happened to everyone",
+   "dur": 0.15,
+   "color": "#FFD27A"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "glitch",
+   "at": "Her lips never moved",
+   "gain": 0.6
+  },
+  {
+   "name": "crowd",
+   "at": "Way too loud",
+   "gain": 0.6
+  }
+ ]
 }
