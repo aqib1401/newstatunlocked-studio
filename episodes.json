@@ -2851,13 +2851,17 @@
   "shape": "A epic",
   "ending": "fact",
   "duration_s": 106.4,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep68.mp4",
   "rendered_at": "2026-12-09T23:05:00Z",
   "critic": "REVISE (avg 6.5: premise 6, hook 7, momentum 6, surprise 7, clarity 8, visual 7, ending 6, freshness 6, accuracy 7, length 5) -> revised once",
   "posted": {
    "youtube": null,
-   "facebook": null
+   "facebook": {
+    "at": "2026-12-27T22:47:00Z",
+    "zernio_post": "6b3195473e98ba71ab760bf7",
+    "first_comment": null
+   }
   },
   "drive": {
    "at": "2026-12-09T23:01:25Z",
