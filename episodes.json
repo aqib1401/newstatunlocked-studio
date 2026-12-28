@@ -3283,6 +3283,13 @@
   "posted": {
    "youtube": null,
    "facebook": null
+  },
+  "drive": {
+   "at": "2026-12-28T23:06:30Z",
+   "video_id": "1huZJYf42Bs6S97t1KWPn1ryvnwDulnPc",
+   "video_link": "https://drive.google.com/file/d/1huZJYf42Bs6S97t1KWPn1ryvnwDulnPc/view?usp=drivesdk",
+   "doc_id": "18oZIrh2fMKwAmTmXGwNXTkibMy6cq6ZDpJ79YNw-CnQ",
+   "doc_link": "https://docs.google.com/document/d/18oZIrh2fMKwAmTmXGwNXTkibMy6cq6ZDpJ79YNw-CnQ/edit"
   }
  }
 ]
