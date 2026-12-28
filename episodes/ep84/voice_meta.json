@@ -1,0 +1,20 @@
+{
+ "engine": "qwen3_clone",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+ "ref": "voice/ref_liam.wav",
+ "mode": "passages",
+ "gen_s": 536.3,
+ "full_take_check": {
+  "recall": 0.988,
+  "last_ok": true,
+  "missing": [
+   "you're a"
+  ],
+  "heard": "What if you only woke up for one day? Every 100 years. You fall asleep in an English village in the year 1026, your body pauses, and nothing can wake you early. So you get one day each century and where you wake up depends on who found you. 1126, the village decides your miracle. So you open your eyes in a church surrounded by candles and people praying to you. 1326. You say hello, and nobody understands a word. English changed so much in 300 years that you sound like a foreigner in your own village. So you spend your whole day pointing at bread. A scholar shows you a drawing of a new weapon, a metal pot that shoots a giant arrow. It's one of the oldest pictures of a cannon in Europe. 1426, a castle wall explodes right beside you. The soldiers decide you're a spy. and you spend your only day running. 1526, a sailor says a ship came home after sailing all the way around the world. It took three years, and out of more than 200 men, fewer than 20 made it back. 1626, someone hands you a tube with glass inside, you pointed at Jupiter, and see tiny moons circling it. Nobody on Earth had ever seen them until 16 years ago. 1726, a showman buys you and people pay a coin to watch you snore. So when you finally sit up and say good morning, the whole crowd screams. 1826, he moves you to the next town on something that roars, smokes and has no horse, a steam train, 1926, you wake up behind glass in a museum, and in London, a man is showing off one of the first working televisions. The picture is tiny, blurry and flickering, and it's the most magical thing you've ever seen. 2026. Today, you're over a thousand years old, but you've only been awake for 10 days. Everyone is staring at a glowing rectangle in their hand. Someone films you, and by tonight, a hundred million people have watched you wake up. Finally understand what fame is, and then you yawn, see you in 2126.",
+  "ok": false
+ },
+ "passages_gen_s": 534.1,
+ "audio_s": 110.2,
+ "total_s": 1070.4,
+ "ok": true
+}
