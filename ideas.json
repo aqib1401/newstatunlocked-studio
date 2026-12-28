@@ -1747,12 +1747,14 @@
  {
   "id": 116,
   "v": 2,
-  "status": "planned",
+  "status": "used",
   "title": "What If You Lived One Day Every 100 Years?",
   "lane": "TIME",
   "premise": "You wake for one day each century.",
   "science": "Language, cities and technology change so fast that a century traveler would need a new phone, money and words every visit.",
-  "twist": "On day ten, you're the oldest living history book."
+  "twist": "On day ten, you're the oldest living history book.",
+  "ep": 84,
+  "note": "Reworked as \"What If You Woke Up Once Every 100 Years?\" (history timeline from 1026 to 2026)"
  },
  {
   "id": 117,
@@ -1815,5 +1817,105 @@
   "premise": "All 4.5 billion years of Earth's history play out in one day while you watch; one rule: don't blink at the end.",
   "science": "~52,000 years per second; Moon-forming impact ~10 min; life ~5 am; Snowball Earth ~8 pm; Cambrian ~9 pm; dinosaurs 10:47-11:39 pm; humans last ~6 s; recorded history last ~0.1 s (a blink).",
   "twist": "All of human history lasts one blink, and you sneeze."
+ },
+ {
+  "id": 121,
+  "status": "planned",
+  "v": 2,
+  "title": "What If You Could Smell Emotions?",
+  "lane": "MIND",
+  "premise": "You can smell exactly how everyone around you feels.",
+  "science": "Dogs can be trained to detect stress from human breath and sweat; their noses have up to about three hundred million scent receptors versus our six million.",
+  "twist": "Every room becomes readable, and the first emotion you smell everywhere is your own nerves."
+ },
+ {
+  "id": 122,
+  "status": "planned",
+  "v": 2,
+  "title": "What If You Could Jump 1,000 Meters?",
+  "lane": "BODY",
+  "premise": "Every jump goes a kilometer up.",
+  "science": "At a kilometer up the air is noticeably colder (about six and a half degrees per kilometer), and landing from that height is like falling off a 300-story building.",
+  "twist": "The jump is easy. Landing is the real superpower you never got."
+ },
+ {
+  "id": 123,
+  "status": "planned",
+  "v": 2,
+  "title": "What If Earth's Oceans Were Fizzy?",
+  "lane": "WORLD",
+  "premise": "Every ocean turns into soda water.",
+  "science": "Oceans already absorb about a quarter of the carbon dioxide people release; more of it makes water more acidic.",
+  "twist": "The bubbles are fun for a day; the shells start dissolving by the week."
+ },
+ {
+  "id": 124,
+  "status": "planned",
+  "v": 2,
+  "title": "What If You Aged One Year Every Minute?",
+  "lane": "TIME",
+  "premise": "Each minute you get a year older.",
+  "science": "A human life of eighty years would last about eighty minutes, shorter than a football match.",
+  "twist": "You spend your whole life in one afternoon, and use it better than most people use eighty years."
+ },
+ {
+  "id": 125,
+  "status": "planned",
+  "v": 2,
+  "title": "What If Antarctica Melted Overnight?",
+  "lane": "WORLD",
+  "premise": "All the ice on Antarctica melts at once.",
+  "science": "Antarctica holds enough ice to raise sea level by about fifty-eight meters.",
+  "twist": "The map you learned at school is gone by breakfast."
+ },
+ {
+  "id": 126,
+  "status": "planned",
+  "v": 2,
+  "title": "What If You Were Made of Rubber?",
+  "lane": "BODY",
+  "premise": "Your body stretches like a rubber band.",
+  "science": "Rubber stretches because its long molecules uncoil; cold makes rubber brittle, which is what doomed the Challenger shuttle's O-rings.",
+  "twist": "Winter is now your only enemy."
+ },
+ {
+  "id": 127,
+  "status": "planned",
+  "v": 2,
+  "title": "What If You Could Pause Everyone Else's Thoughts?",
+  "lane": "MIND",
+  "premise": "You press pause and everyone's mind freezes for a minute.",
+  "science": "The brain uses about twenty percent of the body's energy while being about two percent of its weight.",
+  "twist": "The quietest minute on Earth shows you how loud your own thoughts are."
+ },
+ {
+  "id": 128,
+  "status": "planned",
+  "v": 2,
+  "title": "What If You Could Only Move at Night?",
+  "lane": "TIME",
+  "premise": "In daylight you freeze; at night you're free.",
+  "science": "Near the poles, summer has weeks of sun that never sets, and winter has weeks of night.",
+  "twist": "You move to Norway... and spend all summer standing still."
+ },
+ {
+  "id": 129,
+  "status": "planned",
+  "v": 2,
+  "title": "What If Earth Had 10x More Oxygen?",
+  "lane": "WORLD",
+  "premise": "The air goes from twenty-one percent oxygen to far more.",
+  "science": "About three hundred million years ago oxygen reached around thirty-five percent and dragonflies grew wingspans of about seventy centimeters.",
+  "twist": "Giant bugs are back, and every campfire becomes a wildfire."
+ },
+ {
+  "id": 130,
+  "status": "planned",
+  "v": 2,
+  "title": "What If You Never Needed to Eat Again?",
+  "lane": "BODY",
+  "premise": "Your body runs on sunlight like a plant.",
+  "science": "A plant turns only about one to two percent of sunlight into energy; a person would need a body the size of a tennis court of leaves.",
+  "twist": "You become the world's most expensive houseplant."
  }
 ]
