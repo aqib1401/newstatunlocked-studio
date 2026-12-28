@@ -2891,13 +2891,17 @@
   "shape": "C spiral",
   "ending": "punchline",
   "duration_s": 51.7,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep69.mp4",
   "rendered_at": "2026-12-09T23:54:00Z",
   "critic": "REVISE 6.7 (draft) -> one rewrite applied",
   "posted": {
    "youtube": null,
-   "facebook": null
+   "facebook": {
+    "at": "2026-12-28T23:08:07Z",
+    "zernio_post": "6b32ebc718b563ae2f0b8b0a",
+    "first_comment": null
+   }
   },
   "batch": true,
   "drive": {
