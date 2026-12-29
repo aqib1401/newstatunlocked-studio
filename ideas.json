@@ -1830,13 +1830,14 @@
  },
  {
   "id": 122,
-  "status": "planned",
+  "status": "used",
   "v": 2,
   "title": "What If You Could Jump 1,000 Meters?",
   "lane": "BODY",
   "premise": "Every jump goes a kilometer up.",
   "science": "At a kilometer up the air is noticeably colder (about six and a half degrees per kilometer), and landing from that height is like falling off a 300-story building.",
-  "twist": "The jump is easy. Landing is the real superpower you never got."
+  "twist": "The jump is easy. Landing is the real superpower you never got.",
+  "ep": 85
  },
  {
   "id": 123,
