@@ -1,0 +1,11 @@
+{
+ "ep": 85,
+ "script": "What if every jump you took... went one whole kilometer straight up? You bend your knees, push... and boom. To get that high, you'd have to leave the ground faster than the speed of sound, because the air fights you all the way up. So every jump is a sonic boom, and every window on your street rattles. For that split second, your feet push down harder than a jumbo jet parked on your shoes, so the sidewalk cracks into a crater. Seconds later you shoot past the top of the tallest building on Earth, and you're still going. Up here it's six degrees colder than the street, and you can see over a hundred kilometers, your whole city and the next one. At the very top you float for a moment, weightless, just like an astronaut, because you're both falling. Then the city starts rushing back up at you. You spread out flat like a skydiver, so the air holds you at about two hundred kilometers an hour. And here's the good news. Legs strong enough to launch you can easily catch you. You land, knees bent, perfectly safe. The only problem is standing up. Because the moment you straighten your legs... you're one kilometer straight up.",
+ "voiceover": "voiceover.wav",
+ "scenes": [
+  {
+   "bg": "void"
+  }
+ ],
+ "hud": []
+}
