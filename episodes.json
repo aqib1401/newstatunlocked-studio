@@ -3307,5 +3307,22 @@
    "doc_link": "https://docs.google.com/document/d/18oZIrh2fMKwAmTmXGwNXTkibMy6cq6ZDpJ79YNw-CnQ/edit"
   },
   "length_bucket": "100 s+"
+ },
+ {
+  "ep": 85,
+  "v": 2,
+  "title": "What If You Could Jump 1,000 Meters?",
+  "lane": "BODY",
+  "shape": "C spiral",
+  "ending": "twist",
+  "duration_s": 54.7,
+  "status": "rendered",
+  "video": "videos/ep85.mp4",
+  "rendered_at": "2026-12-29T22:42:24Z",
+  "critic": "REVISE 6.9 (revised once)",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  }
  }
 ]

@@ -3,7 +3,7 @@ ALT TITLES: What If Every Jump Went 1 km Up? / What If You Jumped Higher Than Sk
 LANE: BODY
 SHAPE: C (science spiral)
 ENDING: twist
-LENGTH: 207 words, est. 74 s
+LENGTH: 208 words, voiced 54.7 s
 CAST: hero only
 
 SCRIPT:
