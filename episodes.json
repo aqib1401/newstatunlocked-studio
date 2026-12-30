@@ -3347,5 +3347,22 @@
    "doc_link": "https://docs.google.com/document/d/1cVYoZBS9904kAmk4iW-fgN2bA78sGZTHDLOc6NPiDeg/edit"
   },
   "length_bucket": "under 60 s"
+ },
+ {
+  "ep": 86,
+  "v": 2,
+  "title": "What If You Aged One Year Every Minute?",
+  "lane": "TIME",
+  "shape": "B timeline",
+  "ending": "punchline",
+  "duration_s": 71.6,
+  "status": "rendered",
+  "video": "videos/ep86.mp4",
+  "rendered_at": "2026-12-30T22:44:57Z",
+  "critic": "REVISE 6.6 (first draft), all 5 fixes applied",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  }
  }
 ]
