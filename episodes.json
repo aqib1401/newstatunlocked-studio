@@ -2973,13 +2973,17 @@
   "shape": "D twist",
   "ending": "punchline",
   "duration_s": 53.6,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep71.mp4",
   "rendered_at": "2026-12-10T01:49:48+00:00",
   "critic": "REVISE 6.5 (premise 6, hook 8, momentum 6, surprise 6, clarity 8, visual 5, ending 5, freshness 7, accuracy 7, length 7) -> one rewrite applied",
   "posted": {
    "youtube": null,
-   "facebook": null
+   "facebook": {
+    "at": "2026-12-30T22:46:15Z",
+    "zernio_post": "6b35899e24d214d8a0f03a87",
+    "first_comment": null
+   }
   },
   "batch": true,
   "drive": {
