@@ -3014,13 +3014,17 @@
   "shape": "B timeline",
   "ending": "question",
   "duration_s": 105.8,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep72.mp4",
   "rendered_at": "2026-12-10T02:58:02Z",
   "critic": "REVISE (avg 7.2) -> revised once",
   "posted": {
    "youtube": null,
-   "facebook": null
+   "facebook": {
+    "at": "2026-12-31T22:45:00Z",
+    "zernio_post": "6b36d6ec3959b315957c21ee",
+    "first_comment": null
+   }
   },
   "batch": true,
   "drive": {
