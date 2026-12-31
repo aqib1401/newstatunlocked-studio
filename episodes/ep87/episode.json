@@ -4,8 +4,1241 @@
  "voiceover": "voiceover.wav",
  "scenes": [
   {
-   "bg": "void"
+   "bg": "earth_orbit",
+   "fx": [
+    "stars",
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 560,
+     "r": 150,
+     "period": 1.6,
+     "color": "#BFE3FF"
+    }
+   ],
+   "camera": "zoom_in",
+   "cx": 270,
+   "cy": 560,
+   "zoom": 1.25,
+   "objects": [
+    {
+     "id": "rk1",
+     "x": 270,
+     "y": 560,
+     "svg": "<circle r='185' fill='#7FD1FF' opacity='0.18'/><circle r='165' fill='#1F5FB0' stroke='#141218' stroke-width='7'/><path d='M-40 -100 Q20 -120 100 -90 Q140 -50 125 0 Q135 50 90 78 Q40 104 -10 92 Q-30 60 -20 20 Q-40 -30 -40 -100 Z' fill='#8A7A6A' stroke='#141218' stroke-width='6'/><ellipse cx='-70' cy='-60' rx='16' ry='11.2' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-95' cy='-10' rx='12' ry='8.399999999999999' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-75' cy='30' rx='18' ry='12.6' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-105' cy='55' rx='10' ry='7.0' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-50' cy='70' rx='12' ry='8.399999999999999' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-130' cy='-120' rx='9' ry='6.3' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-110' cy='-95' rx='8' ry='5.6' fill='#8A7A6A' stroke='#141218' stroke-width='4'/>",
+     "scale": 1.3
+    },
+    {
+     "id": "an1",
+     "x": 270,
+     "y": 560,
+     "svg": "<path d='M-120 -10 Q-130 -70 -80 -95 Q-30 -125 20 -110 Q60 -130 100 -95 Q140 -60 128 -5 Q140 50 95 80 Q50 110 0 100 Q-30 120 -60 95 Q-110 80 -118 40 Q-150 30 -120 -10 Z' fill='#F4FBFF' stroke='#141218' stroke-width='7'/><path d='M-80 -95 Q-110 -130 -150 -150 Q-140 -128 -112 -100' fill='#F4FBFF' stroke='#141218' stroke-width='6'/><path d='M-40 -40 Q0 -60 50 -30 M-60 30 Q-10 10 40 50' stroke='#BFE3FF' stroke-width='6' fill='none' stroke-linecap='round'/>",
+     "scale": 1.3,
+     "anim": {
+      "spin": 4
+     },
+     "keys": [
+      {
+       "at": "melted overnight",
+       "opacity": 0.35,
+       "scale": 1.15,
+       "dur": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "That ice is almost",
+   "bg": "snow",
+   "camera": "tilt_up",
+   "from_y": 760,
+   "to_y": 450,
+   "zoom": 1.3,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "snow",
+     "n": 30
+    }
+   ],
+   "objects": [
+    {
+     "id": "wall",
+     "x": 270,
+     "y": 830,
+     "svg": "<path d='M-300 0 L-300 -420 L-220 -440 L-140 -415 L-40 -450 L60 -420 L160 -455 L300 -425 L300 0 Z' fill='#DDF3FF' stroke='#141218' stroke-width='8' stroke-linejoin='round'/><path d='M-200 -380 L-180 -60 M-60 -400 L-80 -150 M90 -390 L110 -40 M220 -400 L200 -200' stroke='#9FD4F5' stroke-width='8' stroke-linecap='round'/><path d='M-300 -300 L300 -300 M-300 -150 L300 -150' stroke='#BFE3FF' stroke-width='4' opacity='0.8'/>",
+     "scale": 1.0
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 120,
+     "y": 815,
+     "scale": 0.35,
+     "pose": "walk_a",
+     "face": "shocked",
+     "look": 0.8,
+     "keys": [
+      {
+       "at": "That ice is almost",
+       "x": 200,
+       "dur": 3.0,
+       "cycle": "walk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "and it holds about",
+   "bg": "void",
+   "camera": "push",
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "bubbles",
+     "n": 16,
+     "speed": 0.6
+    }
+   ],
+   "objects": [
+    {
+     "id": "drop",
+     "x": 270,
+     "y": 580,
+     "svg": "<defs><clipPath id='dropc'><path d='M0 -150 Q90 -30 90 40 Q90 130 0 130 Q-90 130 -90 40 Q-90 -30 0 -150 Z'/></clipPath></defs><path d='M0 -150 Q90 -30 90 40 Q90 130 0 130 Q-90 130 -90 40 Q-90 -30 0 -150 Z' fill='#E8F6FF'/><rect x='-100' y='-62' width='200' height='200' fill='#2F7FE0' clip-path='url(#dropc)'/><path d='M0 -150 Q90 -30 90 40 Q90 130 0 130 Q-90 130 -90 40 Q-90 -30 0 -150 Z' fill='none' stroke='#141218' stroke-width='8'/><path d='M-50 20 Q-50 -10 -30 -40' stroke='#FFFFFF' stroke-width='9' fill='none' stroke-linecap='round' opacity='0.8'/>",
+     "scale": 1.3,
+     "anim": {
+      "bob": 8,
+      "period": 1.6
+     }
+    }
+   ]
+  },
+  {
+   "start": "So when you wake up",
+   "bg": "warm_interior",
+   "camera": "static",
+   "transition": "cut",
+   "props": "<rect x='40' y='700' width='300' height='70' rx='14' fill='#7A5BD5' stroke='#141218' stroke-width='6'/><rect x='30' y='640' width='26' height='150' rx='8' fill='#6B4A3A' stroke='#141218' stroke-width='5'/><rect x='60' y='676' width='80' height='34' rx='14' fill='#F4F1FF' stroke='#141218' stroke-width='5'/>",
+   "fx": [
+    {
+     "type": "bubbles",
+     "n": 10,
+     "speed": 0.5
+    }
+   ],
+   "objects": [
+    {
+     "id": "w4",
+     "x": 270,
+     "y": 980,
+     "svg": "<rect x='-350.0' y='0' width='700' height='900' fill='#2F7FE0' opacity='0.75'/><path d='M-350.0 0 Q-320.0 -14 -290.0 0 Q-260.0 -14 -230.0 0 Q-200.0 -14 -170.0 0 Q-140.0 -14 -110.0 0 Q-80.0 -14 -50.0 0 Q-20.0 -14 10.0 0 Q40.0 -14 70.0 0 Q100.0 -14 130.0 0 Q160.0 -14 190.0 0 Q220.0 -14 250.0 0 Q280.0 -14 310.0 0 Q340.0 -14 370.0 0' fill='none' stroke='#BFE9FF' stroke-width='6'/>",
+     "front": true,
+     "anim": {
+      "bob": 6,
+      "period": 1.2
+     },
+     "keys": [
+      {
+       "at": "the sea is fifty-eight",
+       "y": 740,
+       "dur": 1.6,
+       "ease": "out",
+       "sfx": "whoosh"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 190,
+     "y": 700,
+     "scale": 1.0,
+     "pose": "idle",
+     "face": "neutral",
+     "rot": -90,
+     "shadow": false,
+     "keys": [
+      {
+       "at": "So when you wake up+0.3",
+       "rot": 0,
+       "pose": "sit",
+       "dur": 0.4
+      },
+      {
+       "at": "the sea is fifty-eight",
+       "pose": "stand",
+       "face": "shocked",
+       "dur": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "That's a twenty-story",
+   "bg": "city_day",
+   "camera": "tilt_up",
+   "from_y": 700,
+   "to_y": 470,
+   "zoom": 1.3,
+   "transition": "whip",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 0.6,
+     "opacity": 0.5
+    }
+   ],
+   "objects": [
+    {
+     "id": "tw5",
+     "x": 270,
+     "y": 815,
+     "svg": "<rect x='-55.0' y='-400' width='110' height='400' fill='#B8C2D8' stroke='#141218' stroke-width='6'/><rect x='-43' y='-395' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-395' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-395' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-395' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-375' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-375' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-375' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-375' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-355' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-355' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-355' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-355' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-335' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-335' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-335' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-335' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-315' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-315' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-315' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-315' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-295' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-295' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-295' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-295' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-275' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-275' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-275' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-275' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-255' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-255' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-255' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-255' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-235' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-235' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-235' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-235' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-215' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-215' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-215' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-215' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-195' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-195' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-195' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-195' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-175' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-175' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-175' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-175' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-155' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-155' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-155' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-155' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-135' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-135' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-135' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-135' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-115' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-115' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-115' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-115' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-95' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-95' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-95' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-95' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-75' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-75' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-75' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-75' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-55' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-55' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-55' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-55' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-35' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-35' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-35' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-35' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-15' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-15' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-15' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-15' width='16' height='10' fill='#FFE9A8'/>",
+     "scale": 1.0
+    },
+    {
+     "id": "w5",
+     "x": 270,
+     "y": 980,
+     "svg": "<rect x='-350.0' y='0' width='700' height='900' fill='#2F7FE0' opacity='0.75'/><path d='M-350.0 0 Q-320.0 -14 -290.0 0 Q-260.0 -14 -230.0 0 Q-200.0 -14 -170.0 0 Q-140.0 -14 -110.0 0 Q-80.0 -14 -50.0 0 Q-20.0 -14 10.0 0 Q40.0 -14 70.0 0 Q100.0 -14 130.0 0 Q160.0 -14 190.0 0 Q220.0 -14 250.0 0 Q280.0 -14 310.0 0 Q340.0 -14 370.0 0' fill='none' stroke='#BFE9FF' stroke-width='6'/>",
+     "front": true,
+     "anim": {
+      "bob": 5,
+      "period": 1.0
+     },
+     "keys": [
+      {
+       "at": "That's a twenty-story",
+       "y": 400,
+       "dur": 3.2,
+       "ease": "inout"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Amsterdam, Venice",
+   "bg": "underwater",
+   "camera": "pan_right",
+   "transition": "cut",
+   "props": "<rect x='20' y='560' width='80' height='260' fill='#2E5F70' stroke='#141218' stroke-width='5' opacity='0.95'/><rect x='300' y='620' width='70' height='200' fill='#2E5F70' stroke='#141218' stroke-width='5' opacity='0.95'/><rect x='380' y='490' width='110' height='330' fill='#2E5F70' stroke='#141218' stroke-width='5' opacity='0.95'/>",
+   "fx": [
+    {
+     "type": "bubbles",
+     "n": 24,
+     "speed": 0.8
+    }
+   ],
+   "objects": [
+    {
+     "id": "wm",
+     "x": 170,
+     "y": 820,
+     "svg": "<path d='M-30 0 L-20 -170 L20 -170 L30 0 Z' fill='#3F6F80' stroke='#141218' stroke-width='5'/><g transform='translate(0 -170)'><rect x='-8' y='-110' width='16' height='110' fill='#5F8F9F' stroke='#141218' stroke-width='4' transform='rotate(20)'/><rect x='-8' y='-110' width='16' height='110' fill='#5F8F9F' stroke='#141218' stroke-width='4' transform='rotate(110)'/><rect x='-8' y='-110' width='16' height='110' fill='#5F8F9F' stroke='#141218' stroke-width='4' transform='rotate(200)'/><rect x='-8' y='-110' width='16' height='110' fill='#5F8F9F' stroke='#141218' stroke-width='4' transform='rotate(290)'/></g>",
+     "scale": 0.9,
+     "anim": {
+      "sway": 2,
+      "period": 2.5
+     }
+    },
+    {
+     "id": "pt",
+     "x": 330,
+     "y": 820,
+     "svg": "<path d='M-6 0 L-6 -300 L6 -300 L6 0 Z' fill='#3F6F80' stroke='#141218' stroke-width='4'/><circle cy='-90' r='34' fill='#5F8F9F' stroke='#141218' stroke-width='5'/><circle cy='-220' r='24' fill='#5F8F9F' stroke='#141218' stroke-width='5'/><path d='M0 -300 L0 -350' stroke='#141218' stroke-width='5'/>",
+     "scale": 0.9
+    },
+    {
+     "id": "f1",
+     "x": -40,
+     "y": 520,
+     "svg": "<path d='M-26 0 Q0 -18 22 0 Q0 18 -26 0 Z M22 0 L36 -12 L36 12 Z' fill='#FFB547' stroke='#141218' stroke-width='4'/><circle cx='-12' cy='-3' r='3' fill='#141218'/>",
+     "keys": [
+      {
+       "at": "Amsterdam, Venice",
+       "x": 600,
+       "dur": 5.0,
+       "ease": "linear"
+      }
+     ],
+     "anim": {
+      "bob": 6,
+      "period": 0.7
+     }
+    },
+    {
+     "id": "f2",
+     "x": 600,
+     "y": 640,
+     "svg": "<path d='M-26 0 Q0 -18 22 0 Q0 18 -26 0 Z M22 0 L36 -12 L36 12 Z' fill='#FFB547' stroke='#141218' stroke-width='4'/><circle cx='-12' cy='-3' r='3' fill='#141218'/>",
+     "scale": 0.8,
+     "flip": true,
+     "rot": 180,
+     "keys": [
+      {
+       "at": "Amsterdam, Venice+0.5",
+       "x": -60,
+       "dur": 5.0,
+       "ease": "linear"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "and most of Florida",
+   "bg": "void",
+   "camera": "zoom_in",
+   "cx": 270,
+   "cy": 590,
+   "zoom": 1.2,
+   "transition": "cut",
+   "props": "<rect x='40' y='380' width='460' height='420' rx='18' fill='#2F7FE0' stroke='#141218' stroke-width='7'/>",
+   "fx": [
+    {
+     "type": "pulse",
+     "x": 300,
+     "y": 600,
+     "r": 110,
+     "period": 1.2,
+     "color": "#BFE9FF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "fl",
+     "x": 300,
+     "y": 590,
+     "svg": "<path d='M-200 -150 L120 -150 L120 -120 Q60 -110 40 -60 Q60 20 90 80 Q110 140 70 170 Q30 150 10 100 Q-20 40 -30 -40 Q-60 -100 -200 -100 Z' fill='#E8D29A' stroke='#141218' stroke-width='7' stroke-linejoin='round'/><circle cx='60' cy='110' r='6' fill='#FF6B6B'/><circle cx='-20' cy='-20' r='6' fill='#FF6B6B'/>",
+     "scale": 1.0,
+     "keys": [
+      {
+       "at": "most of Florida is gone",
+       "opacity": 0.12,
+       "scale": 0.85,
+       "dur": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Hundreds of millions",
+   "bg": "day_park",
+   "camera": "pull",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 0.8,
+     "opacity": 0.5
+    }
+   ],
+   "objects": [
+    {
+     "id": "hs8",
+     "x": 300,
+     "y": 790,
+     "svg": "<rect x='-90' y='-120' width='180' height='120' fill='#F4E3C8' stroke='#141218' stroke-width='6'/><path d='M-110 -116 L0 -200 L110 -116 Z' fill='#C9503A' stroke='#141218' stroke-width='6' stroke-linejoin='round'/><rect x='-22' y='-74' width='44' height='74' fill='#6B4A3A' stroke='#141218' stroke-width='5'/><circle cx='12' cy='-36' r='4' fill='#FFD27A'/><rect x='-72' y='-96' width='36' height='32' fill='#FFE9A8' stroke='#141218' stroke-width='4'/><rect x='38' y='-96' width='36' height='32' fill='#FFE9A8' stroke='#141218' stroke-width='4'/>",
+     "scale": 1.1
+    },
+    {
+     "id": "w8",
+     "x": 270,
+     "y": 770,
+     "svg": "<rect x='-350.0' y='0' width='700' height='900' fill='#2F7FE0' opacity='0.8'/><path d='M-350.0 0 Q-320.0 -14 -290.0 0 Q-260.0 -14 -230.0 0 Q-200.0 -14 -170.0 0 Q-140.0 -14 -110.0 0 Q-80.0 -14 -50.0 0 Q-20.0 -14 10.0 0 Q40.0 -14 70.0 0 Q100.0 -14 130.0 0 Q160.0 -14 190.0 0 Q220.0 -14 250.0 0 Q280.0 -14 310.0 0 Q340.0 -14 370.0 0' fill='none' stroke='#BFE9FF' stroke-width='6'/>",
+     "front": true,
+     "anim": {
+      "bob": 7,
+      "period": 1.1
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 300,
+     "y": 790,
+     "scale": 1.0,
+     "pose": "idle",
+     "face": "shocked",
+     "look": -0.4,
+     "keys": [
+      {
+       "at": "at their front door",
+       "pose": "facepalm",
+       "face": "worried",
+       "dur": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "But here's the part",
+   "bg": "space",
+   "camera": "reveal",
+   "cx": 270,
+   "cy": 650,
+   "zoom": 2.2,
+   "transition": "flash",
+   "fx": [
+    "stars",
+    {
+     "type": "glitch"
+    }
+   ],
+   "objects": [
+    {
+     "id": "e9",
+     "x": 270,
+     "y": 560,
+     "svg": "<circle r='175.0' fill='#7FD1FF' opacity='0.15'/><circle r='140' fill='#4F9BFF' stroke='#141218' stroke-width='7'/><path d='M-84.0 -56.0 Q-28.0 -105.0 21.0 -63.0 Q7.0 -14.0 -42.0 -7.0 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/><path d='M28.0 7.0 Q98.0 -7.0 84.0 63.0 Q35.0 84.0 14.0 49.0 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/><path d='M-86.8 109.2 Q0 84.0 86.8 109.2 Q0 147.0 -86.8 109.2 Z' fill='#F4FBFF' stroke='#141218' stroke-width='5'/>",
+     "anim": {
+      "spin": 8
+     }
+    }
+   ]
+  },
+  {
+   "start": "The sea doesn't rise",
+   "bg": "space",
+   "camera": "zoom_in",
+   "cx": 270,
+   "cy": 600,
+   "zoom": 1.15,
+   "transition": "cut",
+   "fx": [
+    "stars",
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 700,
+     "r": 70,
+     "period": 1.0,
+     "color": "#F4FBFF"
+    }
+   ],
+   "objects": [
+    {
+     "id": "bg10",
+     "x": 270,
+     "y": 610,
+     "svg": "<ellipse rx='150' ry='175' fill='#7FD1FF' opacity='0.35' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "pulse": 0.03,
+      "period": 1.2
+     }
+    },
+    {
+     "id": "e10",
+     "x": 270,
+     "y": 560,
+     "svg": "<circle r='150.0' fill='#7FD1FF' opacity='0.15'/><circle r='120' fill='#4F9BFF' stroke='#141218' stroke-width='7'/><path d='M-72.0 -48.0 Q-24.0 -90.0 18.0 -54.0 Q6.0 -12.0 -36.0 -6.0 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/><path d='M24.0 6.0 Q84.0 -6.0 72.0 54.0 Q30.0 72.0 12.0 42.0 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/>"
+    },
+    {
+     "id": "ic10",
+     "x": 270,
+     "y": 680,
+     "svg": "<path d='M-80 0 Q0 -36 80 0 Q0 40 -80 0 Z' fill='#F4FBFF' stroke='#141218' stroke-width='6'/>",
+     "scale": 1.1,
+     "anim": {
+      "pulse": 0.06,
+      "period": 0.8
+     }
+    },
+    {
+     "id": "a1",
+     "x": 120,
+     "y": 520,
+     "svg": "<path d='M-60 -14 L30 -14 L30 -40 L80 0 L30 40 L30 14 L-60 14 Z' fill='#C8FF4D' stroke='#141218' stroke-width='6' stroke-linejoin='round'/>",
+     "scale": 0.6,
+     "rot": 60,
+     "anim": {
+      "bob": 5,
+      "period": 0.6
+     }
+    },
+    {
+     "id": "a2",
+     "x": 420,
+     "y": 520,
+     "svg": "<path d='M-60 -14 L30 -14 L30 -40 L80 0 L30 40 L30 14 L-60 14 Z' fill='#C8FF4D' stroke='#141218' stroke-width='6' stroke-linejoin='round'/>",
+     "scale": 0.6,
+     "rot": 120,
+     "anim": {
+      "bob": 5,
+      "period": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "start": "Now that pull is gone",
+   "bg": "void",
+   "camera": "drift",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "stars",
+     "n": 30
+    }
+   ],
+   "objects": [
+    {
+     "id": "bg11",
+     "x": 270,
+     "y": 610,
+     "svg": "<ellipse rx='150' ry='175' fill='#7FD1FF' opacity='0.35' stroke='#141218' stroke-width='3'/>",
+     "keys": [
+      {
+       "at": "the water sloshes away",
+       "y": 520,
+       "dur": 1.4,
+       "ease": "out"
+      }
+     ],
+     "anim": {
+      "pulse": 0.03,
+      "period": 1.0
+     }
+    },
+    {
+     "id": "e11",
+     "x": 270,
+     "y": 560,
+     "svg": "<circle r='150.0' fill='#7FD1FF' opacity='0.15'/><circle r='120' fill='#4F9BFF' stroke='#141218' stroke-width='7'/><path d='M-72.0 -48.0 Q-24.0 -90.0 18.0 -54.0 Q6.0 -12.0 -36.0 -6.0 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/><path d='M24.0 6.0 Q84.0 -6.0 72.0 54.0 Q30.0 72.0 12.0 42.0 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/>"
+    },
+    {
+     "id": "ic11",
+     "x": 270,
+     "y": 680,
+     "svg": "<path d='M-80 0 Q0 -36 80 0 Q0 40 -80 0 Z' fill='#F4FBFF' stroke='#141218' stroke-width='6'/>",
+     "scale": 1.1,
+     "keys": [
+      {
+       "at": "Now that pull is gone",
+       "opacity": 0,
+       "scale": 0.3,
+       "dur": 0.6,
+       "sfx": "pop"
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "x": 270,
+     "y": 420,
+     "svg": "<path d='M-60 -14 L30 -14 L30 -40 L80 0 L30 40 L30 14 L-60 14 Z' fill='#C8FF4D' stroke='#141218' stroke-width='6' stroke-linejoin='round'/>",
+     "scale": 0.7,
+     "rot": -90,
+     "opacity": 0,
+     "keys": [
+      {
+       "at": "the water sloshes away",
+       "opacity": 1,
+       "dur": 0.3,
+       "ease": "back"
+      }
+     ],
+     "anim": {
+      "bob": 6,
+      "period": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "start": "and places far away",
+   "bg": "night_city",
+   "camera": "push",
+   "transition": "whip",
+   "whip_dir": "right",
+   "fx": [
+    "stars",
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 560,
+     "r": 80,
+     "period": 1.2,
+     "color": "#FF6B6B"
+    }
+   ],
+   "objects": [
+    {
+     "id": "tw12",
+     "x": 270,
+     "y": 815,
+     "svg": "<rect x='-60.0' y='-360' width='120' height='360' fill='#3A3F66' stroke='#141218' stroke-width='6'/><rect x='-48' y='-355' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-355' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-355' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-355' width='16' height='10' fill='#FFE9A8'/><rect x='-48' y='-335' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-335' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-335' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-335' width='16' height='10' fill='#FFE9A8'/><rect x='-48' y='-315' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-315' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-315' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-315' width='16' height='10' fill='#FFE9A8'/><rect x='-48' y='-295' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-295' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-295' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-295' width='16' height='10' fill='#FFE9A8'/><rect x='-48' y='-275' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-275' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-275' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-275' width='16' height='10' fill='#FFE9A8'/><rect x='-48' y='-255' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-255' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-255' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-255' width='16' height='10' fill='#FFE9A8'/><rect x='-48' y='-235' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-235' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-235' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-235' width='16' height='10' fill='#FFE9A8'/><rect x='-48' y='-215' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-215' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-215' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-215' width='16' height='10' fill='#FFE9A8'/><rect x='-48' y='-195' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-195' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-195' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-195' width='16' height='10' fill='#FFE9A8'/><rect x='-48' y='-175' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-175' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-175' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-175' width='16' height='10' fill='#FFE9A8'/><rect x='-48' y='-155' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-155' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-155' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-155' width='16' height='10' fill='#FFE9A8'/><rect x='-48' y='-135' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-135' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-135' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-135' width='16' height='10' fill='#FFE9A8'/><rect x='-48' y='-115' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-115' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-115' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-115' width='16' height='10' fill='#FFE9A8'/><rect x='-48' y='-95' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-95' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-95' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-95' width='16' height='10' fill='#FFE9A8'/><rect x='-48' y='-75' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-75' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-75' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-75' width='16' height='10' fill='#FFE9A8'/><rect x='-48' y='-55' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-55' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-55' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-55' width='16' height='10' fill='#FFE9A8'/><rect x='-48' y='-35' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-35' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-35' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-35' width='16' height='10' fill='#FFE9A8'/><rect x='-48' y='-15' width='16' height='10' fill='#FFE9A8'/><rect x='-22' y='-15' width='16' height='10' fill='#FFE9A8'/><rect x='4' y='-15' width='16' height='10' fill='#FFE9A8'/><rect x='30' y='-15' width='16' height='10' fill='#FFE9A8'/>"
+    },
+    {
+     "id": "w12",
+     "x": 270,
+     "y": 760,
+     "svg": "<rect x='-350.0' y='0' width='700' height='900' fill='#2F7FE0' opacity='0.75'/><path d='M-350.0 0 Q-320.0 -14 -290.0 0 Q-260.0 -14 -230.0 0 Q-200.0 -14 -170.0 0 Q-140.0 -14 -110.0 0 Q-80.0 -14 -50.0 0 Q-20.0 -14 10.0 0 Q40.0 -14 70.0 0 Q100.0 -14 130.0 0 Q160.0 -14 190.0 0 Q220.0 -14 250.0 0 Q280.0 -14 310.0 0 Q340.0 -14 370.0 0' fill='none' stroke='#BFE9FF' stroke-width='6'/>",
+     "front": true,
+     "anim": {
+      "bob": 6,
+      "period": 1.0
+     },
+     "keys": [
+      {
+       "at": "get even more",
+       "y": 520,
+       "dur": 2.0,
+       "ease": "inout"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Next, every day",
+   "bg": "lab",
+   "camera": "zoom_in",
+   "cx": 270,
+   "cy": 590,
+   "zoom": 1.25,
+   "transition": "zoom",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 20,
+     "speed": 0.4
+    }
+   ],
+   "objects": [
+    {
+     "id": "clk",
+     "x": 270,
+     "y": 590,
+     "svg": "<circle r='130' fill='#F4F1FF' stroke='#141218' stroke-width='9'/><circle r='118' fill='none' stroke='#BFB8D8' stroke-width='3'/><rect x='-4' y='-112' width='8' height='22' fill='#141218' transform='rotate(0)'/><rect x='-4' y='-112' width='8' height='22' fill='#141218' transform='rotate(30)'/><rect x='-4' y='-112' width='8' height='22' fill='#141218' transform='rotate(60)'/><rect x='-4' y='-112' width='8' height='22' fill='#141218' transform='rotate(90)'/><rect x='-4' y='-112' width='8' height='22' fill='#141218' transform='rotate(120)'/><rect x='-4' y='-112' width='8' height='22' fill='#141218' transform='rotate(150)'/><rect x='-4' y='-112' width='8' height='22' fill='#141218' transform='rotate(180)'/><rect x='-4' y='-112' width='8' height='22' fill='#141218' transform='rotate(210)'/><rect x='-4' y='-112' width='8' height='22' fill='#141218' transform='rotate(240)'/><rect x='-4' y='-112' width='8' height='22' fill='#141218' transform='rotate(270)'/><rect x='-4' y='-112' width='8' height='22' fill='#141218' transform='rotate(300)'/><rect x='-4' y='-112' width='8' height='22' fill='#141218' transform='rotate(330)'/>"
+    },
+    {
+     "id": "h1",
+     "x": 270,
+     "y": 590,
+     "svg": "<rect x='-7' y='-62' width='14' height='62' rx='6' fill='#141218'/>",
+     "anim": {
+      "spin": 12
+     }
+    },
+    {
+     "id": "h2",
+     "x": 270,
+     "y": 590,
+     "svg": "<rect x='-5' y='-100' width='10' height='100' rx='5' fill='#FF6B6B' stroke='#141218' stroke-width='3'/>",
+     "anim": {
+      "spin": 90
+     }
+    }
+   ]
+  },
+  {
+   "start": "The water spreads",
+   "bg": "space",
+   "camera": "pan_left",
+   "transition": "cut",
+   "fx": [
+    "stars"
+   ],
+   "objects": [
+    {
+     "id": "e14",
+     "x": 270,
+     "y": 590,
+     "svg": "<circle r='162.5' fill='#7FD1FF' opacity='0.15'/><circle r='130' fill='#4F9BFF' stroke='#141218' stroke-width='7'/><path d='M-78.0 -52.0 Q-26.0 -97.5 19.5 -58.5 Q6.5 -13.0 -39.0 -6.5 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/><path d='M26.0 6.5 Q91.0 -6.5 78.0 58.5 Q32.5 78.0 13.0 45.5 Z' fill='#5BBF6A' stroke='#141218' stroke-width='5'/>",
+     "anim": {
+      "spin": 30
+     },
+     "keys": [
+      {
+       "at": "so Earth spins slower",
+       "stop_anim": true
+      }
+     ]
+    },
+    {
+     "id": "u1",
+     "x": 200,
+     "y": 700,
+     "svg": "<path d='M-14 40 L14 40 L14 0 L32 0 L0 -36 L-32 0 L-14 0 Z' fill='#C8FF4D' stroke='#141218' stroke-width='5'/>",
+     "scale": 1.0,
+     "anim": {
+      "bob": 8,
+      "period": 0.6
+     }
+    },
+    {
+     "id": "u2",
+     "x": 340,
+     "y": 700,
+     "svg": "<path d='M-14 40 L14 40 L14 0 L32 0 L0 -36 L-32 0 L-14 0 Z' fill='#C8FF4D' stroke='#141218' stroke-width='5'/>",
+     "scale": 1.0,
+     "anim": {
+      "bob": 8,
+      "period": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "start": "the same way a spinning",
+   "bg": "snow",
+   "camera": "closeup",
+   "focus": "hero",
+   "zoom": 1.7,
+   "transition": "cut",
+   "props": "<ellipse cx='270' cy='815' rx='330' ry='70' fill='#DDF3FF' stroke='#9FD4F5' stroke-width='6'/>",
+   "fx": [
+    {
+     "type": "snow",
+     "n": 20
+    },
+    {
+     "type": "speedlines",
+     "dir": "left",
+     "n": 6,
+     "speed": 1.0
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 270,
+     "y": 812,
+     "scale": 1.2,
+     "pose": "hug",
+     "face": "focused",
+     "keys": [
+      {
+       "at": "the same way a spinning+0.00",
+       "flip": false,
+       "dur": 0.05
+      },
+      {
+       "at": "the same way a spinning+0.16",
+       "flip": true,
+       "dur": 0.05
+      },
+      {
+       "at": "the same way a spinning+0.32",
+       "flip": false,
+       "dur": 0.05
+      },
+      {
+       "at": "the same way a spinning+0.48",
+       "flip": true,
+       "dur": 0.05
+      },
+      {
+       "at": "the same way a spinning+0.64",
+       "flip": false,
+       "dur": 0.05
+      },
+      {
+       "at": "the same way a spinning+0.80",
+       "flip": true,
+       "dur": 0.05
+      },
+      {
+       "at": "the same way a spinning+0.96",
+       "flip": false,
+       "dur": 0.05
+      },
+      {
+       "at": "the same way a spinning+1.12",
+       "flip": true,
+       "dur": 0.05
+      },
+      {
+       "at": "the same way a spinning+1.28",
+       "flip": false,
+       "dur": 0.05
+      },
+      {
+       "at": "the same way a spinning+1.44",
+       "flip": true,
+       "dur": 0.05
+      },
+      {
+       "at": "the same way a spinning+1.60",
+       "flip": false,
+       "dur": 0.05
+      },
+      {
+       "at": "the same way a spinning+1.76",
+       "flip": true,
+       "dur": 0.05
+      },
+      {
+       "at": "stretches out her arms+0.00",
+       "flip": false,
+       "dur": 0.1
+      },
+      {
+       "at": "stretches out her arms+0.55",
+       "flip": true,
+       "dur": 0.1
+      },
+      {
+       "at": "stretches out her arms+1.10",
+       "flip": false,
+       "dur": 0.1
+      },
+      {
+       "at": "stretches out her arms+1.65",
+       "flip": true,
+       "dur": 0.1
+      },
+      {
+       "at": "stretches out her arms+2.20",
+       "flip": false,
+       "dur": 0.1
+      },
+      {
+       "at": "stretches out her arms",
+       "pose": "cheer",
+       "face": "happy",
+       "dur": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "Then you look at",
+   "bg": "earth_orbit",
+   "camera": "reveal",
+   "cx": 230,
+   "cy": 560,
+   "zoom": 1.9,
+   "transition": "whip",
+   "fx": [
+    "stars"
+   ],
+   "objects": [
+    {
+     "id": "rk16",
+     "x": 270,
+     "y": 560,
+     "svg": "<circle r='185' fill='#7FD1FF' opacity='0.18'/><circle r='165' fill='#1F5FB0' stroke='#141218' stroke-width='7'/><path d='M-40 -100 Q20 -120 100 -90 Q140 -50 125 0 Q135 50 90 78 Q40 104 -10 92 Q-30 60 -20 20 Q-40 -30 -40 -100 Z' fill='#8A7A6A' stroke='#141218' stroke-width='6'/><ellipse cx='-70' cy='-60' rx='16' ry='11.2' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-95' cy='-10' rx='12' ry='8.399999999999999' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-75' cy='30' rx='18' ry='12.6' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-105' cy='55' rx='10' ry='7.0' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-50' cy='70' rx='12' ry='8.399999999999999' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-130' cy='-120' rx='9' ry='6.3' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-110' cy='-95' rx='8' ry='5.6' fill='#8A7A6A' stroke='#141218' stroke-width='4'/>",
+     "scale": 1.4
+    },
+    {
+     "id": "an16",
+     "x": 270,
+     "y": 560,
+     "svg": "<path d='M-120 -10 Q-130 -70 -80 -95 Q-30 -125 20 -110 Q60 -130 100 -95 Q140 -60 128 -5 Q140 50 95 80 Q50 110 0 100 Q-30 120 -60 95 Q-110 80 -118 40 Q-150 30 -120 -10 Z' fill='#F4FBFF' stroke='#141218' stroke-width='7'/><path d='M-80 -95 Q-110 -130 -150 -150 Q-140 -128 -112 -100' fill='#F4FBFF' stroke='#141218' stroke-width='6'/><path d='M-40 -40 Q0 -60 50 -30 M-60 30 Q-10 10 40 50' stroke='#BFE3FF' stroke-width='6' fill='none' stroke-linecap='round'/>",
+     "scale": 1.4,
+     "keys": [
+      {
+       "at": "hiding under the ice",
+       "opacity": 0,
+       "dur": 1.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "the whole western part",
+   "bg": "dusk",
+   "camera": "pan_right",
+   "transition": "flash",
+   "props": "<rect x='-60' y='640' width='660' height='400' fill='#2F7FE0'/>",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 0.6,
+     "opacity": 0.4
+    }
+   ],
+   "front_props": "",
+   "objects": [
+    {
+     "id": "is0",
+     "x": 60,
+     "y": 660,
+     "svg": "<path d='M-50 0 Q-30.0 -60 0 -60 Q30.0 -60 50 0 Z' fill='#8A7A6A' stroke='#141218' stroke-width='5'/><path d='M-25.0 -45.0 Q0 -69.0 25.0 -45.0' fill='#F4FBFF' stroke='#141218' stroke-width='4'/>",
+     "anim": {
+      "bob": 3,
+      "period": 1.4
+     }
+    },
+    {
+     "id": "is1",
+     "x": 170,
+     "y": 660,
+     "svg": "<path d='M-70 0 Q-42.0 -90 0 -90 Q42.0 -90 70 0 Z' fill='#8A7A6A' stroke='#141218' stroke-width='5'/><path d='M-35.0 -67.5 Q0 -103.49999999999999 35.0 -67.5' fill='#F4FBFF' stroke='#141218' stroke-width='4'/>",
+     "anim": {
+      "bob": 3,
+      "period": 1.5999999999999999
+     }
+    },
+    {
+     "id": "is2",
+     "x": 290,
+     "y": 660,
+     "svg": "<path d='M-40 0 Q-24.0 -50 0 -50 Q24.0 -50 40 0 Z' fill='#8A7A6A' stroke='#141218' stroke-width='5'/><path d='M-20.0 -37.5 Q0 -57.49999999999999 20.0 -37.5' fill='#F4FBFF' stroke='#141218' stroke-width='4'/>",
+     "anim": {
+      "bob": 3,
+      "period": 1.7999999999999998
+     }
+    },
+    {
+     "id": "is3",
+     "x": 390,
+     "y": 660,
+     "svg": "<path d='M-80 0 Q-48.0 -110 0 -110 Q48.0 -110 80 0 Z' fill='#8A7A6A' stroke='#141218' stroke-width='5'/><path d='M-40.0 -82.5 Q0 -126.49999999999999 40.0 -82.5' fill='#F4FBFF' stroke='#141218' stroke-width='4'/>",
+     "anim": {
+      "bob": 3,
+      "period": 2.0
+     }
+    },
+    {
+     "id": "is4",
+     "x": 500,
+     "y": 660,
+     "svg": "<path d='M-45 0 Q-27.0 -55 0 -55 Q27.0 -55 45 0 Z' fill='#8A7A6A' stroke='#141218' stroke-width='5'/><path d='M-22.5 -41.25 Q0 -63.24999999999999 22.5 -41.25' fill='#F4FBFF' stroke='#141218' stroke-width='4'/>",
+     "anim": {
+      "bob": 3,
+      "period": 2.2
+     }
+    },
+    {
+     "id": "w17",
+     "x": 270,
+     "y": 662,
+     "svg": "<rect x='-400.0' y='0' width='800' height='400' fill='#2F7FE0' opacity='0.55'/><path d='M-400.0 0 Q-370.0 -14 -340.0 0 Q-310.0 -14 -280.0 0 Q-250.0 -14 -220.0 0 Q-190.0 -14 -160.0 0 Q-130.0 -14 -100.0 0 Q-70.0 -14 -40.0 0 Q-10.0 -14 20.0 0 Q50.0 -14 80.0 0 Q110.0 -14 140.0 0 Q170.0 -14 200.0 0 Q230.0 -14 260.0 0 Q290.0 -14 320.0 0 Q350.0 -14 380.0 0 Q410.0 -14 440.0 0' fill='none' stroke='#BFE9FF' stroke-width='6'/>",
+     "front": true,
+     "anim": {
+      "bob": 4,
+      "period": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "start": "And the ice was so heavy",
+   "bg": "desert",
+   "camera": "push",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "dust",
+     "n": 14,
+     "speed": 0.5
+    }
+   ],
+   "objects": [
+    {
+     "id": "rs18",
+     "x": 270,
+     "y": 700,
+     "svg": "<path d='M-320 0 L-320 -40 Q-160 -40 -120 -40 Q0 40 120 -40 L320 -40 L320 260 L-320 260 Z' fill='#8A6A52' stroke='#141218' stroke-width='7'/><path d='M-320 60 Q0 120 320 60' stroke='#6B4E3A' stroke-width='6' fill='none'/>"
+    },
+    {
+     "id": "ib18",
+     "x": 270,
+     "y": 690,
+     "svg": "<path d='M-140 -220 L140 -220 L150 -40 Q0 40 -150 -40 Z' fill='#DDF3FF' stroke='#141218' stroke-width='7' stroke-linejoin='round'/><path d='M-60 -180 L-70 -60 M40 -200 L50 -80' stroke='#9FD4F5' stroke-width='6'/>",
+     "anim": {
+      "pulse": 0.02,
+      "period": 0.9
+     }
+    },
+    {
+     "id": "dn18",
+     "x": 430,
+     "y": 560,
+     "svg": "<path d='M-14 -40 L14 -40 L14 0 L32 0 L0 36 L-32 0 L-14 0 Z' fill='#FF6B6B' stroke='#141218' stroke-width='5'/>",
+     "scale": 1.2,
+     "anim": {
+      "bob": 8,
+      "period": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "start": "Now the land slowly",
+   "bg": "snow",
+   "camera": "tilt_up",
+   "from_y": 720,
+   "to_y": 560,
+   "zoom": 1.2,
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "snow",
+     "n": 16
+    }
+   ],
+   "objects": [
+    {
+     "id": "ld19",
+     "x": 270,
+     "y": 860,
+     "svg": "<path d='M-200 0 Q-120 -120 -20 -110 Q60 -170 140 -90 Q190 -50 210 0 Z' fill='#8A7A6A' stroke='#141218' stroke-width='7'/><path d='M-100 -90 Q-40 -130 0 -112 Q60 -160 120 -100' fill='none' stroke='#F4FBFF' stroke-width='10' stroke-linecap='round'/>",
+     "scale": 1.3,
+     "keys": [
+      {
+       "at": "bounces back up",
+       "y": 760,
+       "dur": 4.0,
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "id": "w19",
+     "x": 270,
+     "y": 790,
+     "svg": "<rect x='-400.0' y='0' width='800' height='400' fill='#2F7FE0' opacity='0.85'/><path d='M-400.0 0 Q-370.0 -14 -340.0 0 Q-310.0 -14 -280.0 0 Q-250.0 -14 -220.0 0 Q-190.0 -14 -160.0 0 Q-130.0 -14 -100.0 0 Q-70.0 -14 -40.0 0 Q-10.0 -14 20.0 0 Q50.0 -14 80.0 0 Q110.0 -14 140.0 0 Q170.0 -14 200.0 0 Q230.0 -14 260.0 0 Q290.0 -14 320.0 0 Q350.0 -14 380.0 0 Q410.0 -14 440.0 0' fill='none' stroke='#BFE9FF' stroke-width='6'/>",
+     "front": true,
+     "anim": {
+      "bob": 5,
+      "period": 1.1
+     }
+    },
+    {
+     "id": "up19",
+     "x": 440,
+     "y": 600,
+     "svg": "<path d='M-14 40 L14 40 L14 0 L32 0 L0 -36 L-32 0 L-14 0 Z' fill='#C8FF4D' stroke='#141218' stroke-width='5'/>",
+     "scale": 1.2,
+     "anim": {
+      "bob": 8,
+      "period": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "start": "Fifty-eight meters#3",
+   "bg": "city_day",
+   "camera": "pull",
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "clouds",
+     "speed": 0.6,
+     "opacity": 0.5
+    }
+   ],
+   "objects": [
+    {
+     "id": "tw20",
+     "x": 270,
+     "y": 815,
+     "svg": "<rect x='-55.0' y='-400' width='110' height='400' fill='#B8C2D8' stroke='#141218' stroke-width='6'/><rect x='-43' y='-395' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-395' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-395' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-395' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-375' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-375' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-375' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-375' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-355' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-355' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-355' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-355' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-335' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-335' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-335' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-335' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-315' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-315' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-315' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-315' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-295' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-295' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-295' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-295' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-275' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-275' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-275' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-275' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-255' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-255' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-255' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-255' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-235' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-235' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-235' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-235' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-215' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-215' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-215' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-215' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-195' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-195' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-195' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-195' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-175' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-175' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-175' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-175' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-155' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-155' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-155' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-155' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-135' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-135' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-135' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-135' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-115' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-115' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-115' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-115' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-95' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-95' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-95' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-95' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-75' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-75' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-75' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-75' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-55' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-55' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-55' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-55' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-35' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-35' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-35' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-35' width='16' height='10' fill='#FFE9A8'/><rect x='-43' y='-15' width='16' height='10' fill='#FFE9A8'/><rect x='-17' y='-15' width='16' height='10' fill='#FFE9A8'/><rect x='9' y='-15' width='16' height='10' fill='#FFE9A8'/><rect x='35' y='-15' width='16' height='10' fill='#FFE9A8'/>",
+     "scale": 1.0
+    },
+    {
+     "id": "w20",
+     "x": 270,
+     "y": 420,
+     "svg": "<rect x='-350.0' y='0' width='700' height='900' fill='#2F7FE0' opacity='0.75'/><path d='M-350.0 0 Q-320.0 -14 -290.0 0 Q-260.0 -14 -230.0 0 Q-200.0 -14 -170.0 0 Q-140.0 -14 -110.0 0 Q-80.0 -14 -50.0 0 Q-20.0 -14 10.0 0 Q40.0 -14 70.0 0 Q100.0 -14 130.0 0 Q160.0 -14 190.0 0 Q220.0 -14 250.0 0 Q280.0 -14 310.0 0 Q340.0 -14 370.0 0' fill='none' stroke='#BFE9FF' stroke-width='6'/>",
+     "front": true,
+     "anim": {
+      "bob": 5,
+      "period": 1.0
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "char": "hero",
+     "x": 240,
+     "y": 415,
+     "scale": 0.45,
+     "pose": "wave",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "bg": "earth_orbit",
+   "fx": [
+    "stars",
+    {
+     "type": "pulse",
+     "x": 270,
+     "y": 560,
+     "r": 150,
+     "period": 1.6,
+     "color": "#BFE3FF"
+    }
+   ],
+   "start": "So if all the ice",
+   "camera": "pull",
+   "transition": "cut",
+   "objects": [
+    {
+     "id": "rk21",
+     "x": 270,
+     "y": 560,
+     "svg": "<circle r='185' fill='#7FD1FF' opacity='0.18'/><circle r='165' fill='#1F5FB0' stroke='#141218' stroke-width='7'/><path d='M-40 -100 Q20 -120 100 -90 Q140 -50 125 0 Q135 50 90 78 Q40 104 -10 92 Q-30 60 -20 20 Q-40 -30 -40 -100 Z' fill='#8A7A6A' stroke='#141218' stroke-width='6'/><ellipse cx='-70' cy='-60' rx='16' ry='11.2' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-95' cy='-10' rx='12' ry='8.399999999999999' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-75' cy='30' rx='18' ry='12.6' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-105' cy='55' rx='10' ry='7.0' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-50' cy='70' rx='12' ry='8.399999999999999' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-130' cy='-120' rx='9' ry='6.3' fill='#8A7A6A' stroke='#141218' stroke-width='4'/><ellipse cx='-110' cy='-95' rx='8' ry='5.6' fill='#8A7A6A' stroke='#141218' stroke-width='4'/>",
+     "scale": 1.3
+    },
+    {
+     "id": "an21",
+     "x": 270,
+     "y": 560,
+     "svg": "<path d='M-120 -10 Q-130 -70 -80 -95 Q-30 -125 20 -110 Q60 -130 100 -95 Q140 -60 128 -5 Q140 50 95 80 Q50 110 0 100 Q-30 120 -60 95 Q-110 80 -118 40 Q-150 30 -120 -10 Z' fill='#F4FBFF' stroke='#141218' stroke-width='7'/><path d='M-80 -95 Q-110 -130 -150 -150 Q-140 -128 -112 -100' fill='#F4FBFF' stroke='#141218' stroke-width='6'/><path d='M-40 -40 Q0 -60 50 -30 M-60 30 Q-10 10 40 50' stroke='#BFE3FF' stroke-width='6' fill='none' stroke-linecap='round'/>",
+     "scale": 1.3,
+     "anim": {
+      "spin": 4
+     }
+    }
+   ]
   }
  ],
- "hud": []
+ "hud": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "until": "That ice is almost",
+   "small": "WHAT IF ANTARCTICA",
+   "text": "MELTED OVERNIGHT?",
+   "color": "#BFE3FF",
+   "size": 54,
+   "top": 150
+  },
+  {
+   "type": "title",
+   "at": "five kilometers",
+   "until": "and it holds",
+   "small": "ICE THICKNESS",
+   "text": "~5 KM",
+   "color": "#FFD27A",
+   "size": 96,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "seventy percent",
+   "until": "So when you wake",
+   "small": "OF EARTH'S FRESH WATER",
+   "text": "70%",
+   "color": "#C8FF4D",
+   "size": 100,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "fifty-eight meters",
+   "until": "That's a twenty-story",
+   "small": "SEA LEVEL",
+   "text": "+58 M",
+   "color": "#FF6B6B",
+   "size": 110,
+   "captions": true,
+   "sfx": "thud"
+  },
+  {
+   "type": "title",
+   "at": "get even more",
+   "until": "Next, every day",
+   "small": "NORTH AMERICA",
+   "text": "MORE THAN 58 M",
+   "color": "#FF6B6B",
+   "size": 58,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "Next, every day",
+   "until": "The water spreads",
+   "small": "EVERY DAY GETS",
+   "text": "LONGER",
+   "color": "#FFD27A",
+   "size": 84,
+   "captions": true
+  },
+  {
+   "type": "title",
+   "at": "chain of islands",
+   "until": "And the ice was so",
+   "small": "UNDER THE ICE",
+   "text": "ISLANDS",
+   "color": "#C8FF4D",
+   "size": 90,
+   "captions": true
+  },
+  {
+   "type": "endcard",
+   "at": "would your home",
+   "text": "Would your home stay dry?",
+   "a": "DRY",
+   "b": "UNDERWATER"
+  }
+ ],
+ "music": [
+  {
+   "track": "music/syntheticity.mp3",
+   "at": 0
+  },
+  {
+   "track": "music/deeper.mp3",
+   "at": "But here's the part"
+  },
+  {
+   "track": "music/fate.mp3",
+   "at": "Then you look at"
+  }
+ ],
+ "music_db_below_voice": 20,
+ "thumbnail": "That's a twenty-story+2.6",
+ "accent": "#7FD1FF",
+ "show_ep": false,
+ "highlights": {
+  "five kilometers": "amber",
+  "seventy percent": "green",
+  "fifty-eight meters": "red",
+  "gravity": "amber",
+  "North America": "red",
+  "slower": "amber",
+  "chain of islands": "green",
+  "hundreds of meters": "amber",
+  "dry": "green"
+ },
+ "shakes": [
+  {
+   "at": "the sea is fifty-eight",
+   "amp": 14,
+   "dur": 0.6
+  },
+  {
+   "at": "Now that pull is gone",
+   "amp": 10,
+   "dur": 0.4
+  },
+  {
+   "at": "pushed the rock down",
+   "amp": 10,
+   "dur": 0.5
+  }
+ ],
+ "flashes": [
+  {
+   "at": "chain of islands",
+   "dur": 0.15,
+   "color": "#fff"
+  }
+ ]
 }

@@ -3391,5 +3391,22 @@
    "doc_link": "https://docs.google.com/document/d/1VZyniKcv3dAMKLgRIS0jZGk4hmXqXhhd83JyLQ3CmL0/edit"
   },
   "length_bucket": "60-99 s"
+ },
+ {
+  "ep": 87,
+  "v": 2,
+  "title": "What If Antarctica Melted Overnight?",
+  "lane": "WORLD",
+  "shape": "C spiral",
+  "ending": "question",
+  "duration_s": 70.6,
+  "status": "rendered",
+  "video": "videos/ep87.mp4",
+  "rendered_at": "2026-12-31T22:41:05Z",
+  "critic": "REVISE 7.1 (revised once)",
+  "posted": {
+   "youtube": null,
+   "facebook": null
+  }
  }
 ]
