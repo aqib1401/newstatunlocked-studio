@@ -3021,9 +3021,9 @@
   "posted": {
    "youtube": null,
    "facebook": {
-    "at": "2026-12-31T22:45:00Z",
+    "at": "2026-12-31T22:30:00Z",
     "zernio_post": "6b36d6ec3959b315957c21ee",
-    "first_comment": null
+    "first_comment": "122125065039534040_1719102669855246"
    }
   },
   "batch": true,
@@ -3407,6 +3407,13 @@
   "posted": {
    "youtube": null,
    "facebook": null
+  },
+  "drive": {
+   "at": "2026-12-31T22:41:49Z",
+   "video_id": "15-WBlv-R2G9jMehXi8YYKeruSQ3jzm5b",
+   "video_link": "https://drive.google.com/file/d/15-WBlv-R2G9jMehXi8YYKeruSQ3jzm5b/view?usp=drivesdk",
+   "doc_id": "1Ss1yAh1tH5OHk2LONCbJrIXWs_TohHp7_qTOBnMcjOU",
+   "doc_link": "https://docs.google.com/document/d/1Ss1yAh1tH5OHk2LONCbJrIXWs_TohHp7_qTOBnMcjOU/edit"
   }
  }
 ]
