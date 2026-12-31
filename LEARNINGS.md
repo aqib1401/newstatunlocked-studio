@@ -31,6 +31,8 @@ Every v2 episode records `v`, `lane`, `shape`, `ending` and `duration_s` in epis
 
 ## Log (newest first)
 
+- 2026-12-31: The big Facebook push came back for EP 71 (BODY, D twist, 54 s): 5,758 FB views in 24 h, while EP 68-70 stayed at 3-304. Since the pause it has hit 3 of 6 posts (EP 66, 67, 71), all with 12-17 s avg watch, so reach still looks like a coin flip and not watch-driven.
+
 - 2026-12-28: The post-pause Facebook push did not repeat for EP 68 (Time Froze Every Night, TIME, D twist): 295 FB views at 24 h against about 5,600 for EP 66 and 67, though its 25.3 s avg watch beats both. Reach on FB still looks like a coin flip per post.
 
 - 2026-12-27: EP 67 (Never Needed to Breathe, BODY, B timeline, 75 s) reached 5,562 FB views in 24 h with 16.9 s avg watch, matching EP 66 (5,596 at 48 h), so both post-pause Facebook posts got the big push; watch time, not reach, is still what separates EP 56 (45 s avg) from the rest.
@@ -64,7 +66,7 @@ Every v2 episode records `v`, `lane`, `shape`, `ending` and `duration_s` in epis
 ## Data (auto-generated, don't edit by hand)
 
 <!-- AUTO:START -->
-_Updated 2026-12-30 22:25 UTC_
+_Updated 2026-12-31 22:25 UTC_
 
 **By version** (YouTube views, posts at least 48 h old)
 
@@ -77,7 +79,7 @@ _Updated 2026-12-30 22:25 UTC_
 
 | lane | videos | median views | best |
 |---|---|---|---|
-| TIME | 7 | 1347 | 3404 |
+| TIME | 7 | 1348 | 3404 |
 | MIND | 7 | 1214 | 1736 |
 | BODY | 7 | 1163 | 1519 |
 | WORLD | 9 | 1144 | 1564 |
@@ -88,7 +90,7 @@ _Updated 2026-12-30 22:25 UTC_
 |---|---|---|---|
 | D twist | 8 | 1338 | 3404 |
 | A epic | 4 | 1291 | 1330 |
-| B timeline | 8 | 1274 | 1736 |
+| B timeline | 8 | 1278 | 1736 |
 | F dilemma | 1 | 1214 | 1214 |
 | C spiral | 8 | 1201 | 1564 |
 | E survival | 1 | 1078 | 1078 |
@@ -98,7 +100,7 @@ _Updated 2026-12-30 22:25 UTC_
 | ending | videos | median views | best |
 |---|---|---|---|
 | twist | 10 | 1319 | 1545 |
-| punchline | 10 | 1266 | 3404 |
+| punchline | 10 | 1269 | 3404 |
 | question | 4 | 1261 | 1564 |
 | dilemma | 1 | 1214 | 1214 |
 | fact | 5 | 1078 | 1396 |
@@ -115,20 +117,20 @@ _Updated 2026-12-30 22:25 UTC_
 
 | EP | title | v | lane | shape | length | YT views | likes | comments | FB views | FB avg watch | age h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 61 | What If the Ocean Disappeared? | 2 | WORLD | C spiral | 67 s | 1053 | 19 | 1 | 311 | 17.0 s | 528.0 |
-| 60 | What If You Lived Your Life Backwards? | 2 | TIME | B timeline | 110 s | 828 | 3 | 1 | 685 | 30.4 s | 532.3 |
-| 59 | What If You Used 100% of Your Brain? | 2 | MIND | D twist | 45 s | 1049 | 17 | 1 | 3371 | 11.1 s | 552.0 |
-| 58 | What If You Shrank to the Size of an Atom? | 2 | BODY | C spiral | 58 s | 1163 | 23 | 1 | 6067 | 14.5 s | 556.4 |
-| 57 | What If Earth Had Rings Like Saturn? | 2 | WORLD | D twist | 49 s | 1144 | 15 | 1 | 5961 | 11.8 s | 575.8 |
-| 56 | What If You Slept for 1,000 Years? | 2 | TIME | B timeline | 111 s | 1347 | 24 | 2 | 71942 | 44.9 s | 580.6 |
-| 55 | What If You Could Never Land? | 2 | BODY | D twist | 50 s | 1027 | 14 | 1 | 6106 | 16.4 s | 599.6 |
-| 54 | What If Gravity Switched Off for 5 Seconds? | 2 | WORLD | C spiral | 66 s | 1564 | 27 | 1 | 5364 | 13.2 s | 604.5 |
-| 53 | What If One Second Lasted a Year? | 2 | TIME | D twist | 50 s | 3404 | 21 | 3 | 1345 | 21.7 s | 647.7 |
-| 52 | What If You Could Delete Any Memory? | 2 | MIND | B timeline | 104 s | 1008 | 20 | 1 | 203 | 10.2 s | 652.6 |
-| 51 | What If You Ran at the Speed of Sound? | 2 | BODY | C spiral | 50 s | 1068 | 12 | 1 | 501 | 18.8 s | 671.7 |
-| 50 | What If You Visited Every Planet in One Day? | 2 | WORLD | A epic | 100 s | 1104 | 14 | 3 | 6 | 54.4 s | 676.6 |
-| 49 | What If You Could Talk to Animals? | 2 | MIND | B timeline | 60 s | 1202 | 26 | 1 | 283 | 14.8 s | 696.0 |
-| 48 | What If You Could Turn Invisible? | 2 | BODY | C spiral | 66 s | 1396 | 23 | 1 | 263 | 11.8 s | 700.6 |
+| 61 | What If the Ocean Disappeared? | 2 | WORLD | C spiral | 67 s | 1053 | 19 | 1 | 311 | 17.0 s | 552.0 |
+| 60 | What If You Lived Your Life Backwards? | 2 | TIME | B timeline | 110 s | 830 | 3 | 1 | 685 | 30.4 s | 556.3 |
+| 59 | What If You Used 100% of Your Brain? | 2 | MIND | D twist | 45 s | 1049 | 17 | 1 | 3371 | 11.1 s | 576.0 |
+| 58 | What If You Shrank to the Size of an Atom? | 2 | BODY | C spiral | 58 s | 1163 | 23 | 1 | 6067 | 14.5 s | 580.4 |
+| 57 | What If Earth Had Rings Like Saturn? | 2 | WORLD | D twist | 49 s | 1144 | 15 | 1 | 5961 | 11.8 s | 599.8 |
+| 56 | What If You Slept for 1,000 Years? | 2 | TIME | B timeline | 111 s | 1348 | 24 | 2 | 71942 | 44.9 s | 604.6 |
+| 55 | What If You Could Never Land? | 2 | BODY | D twist | 50 s | 1027 | 14 | 1 | 6106 | 16.4 s | 623.6 |
+| 54 | What If Gravity Switched Off for 5 Seconds? | 2 | WORLD | C spiral | 66 s | 1564 | 27 | 1 | 5364 | 13.2 s | 628.5 |
+| 53 | What If One Second Lasted a Year? | 2 | TIME | D twist | 50 s | 3404 | 21 | 3 | 1345 | 21.7 s | 671.7 |
+| 52 | What If You Could Delete Any Memory? | 2 | MIND | B timeline | 104 s | 1008 | 20 | 1 | 203 | 10.2 s | 676.6 |
+| 51 | What If You Ran at the Speed of Sound? | 2 | BODY | C spiral | 50 s | 1068 | 12 | 1 | 501 | 18.8 s | 695.7 |
+| 50 | What If You Visited Every Planet in One Day? | 2 | WORLD | A epic | 100 s | 1104 | 14 | 3 | 6 | 54.4 s | 700.6 |
+| 49 | What If You Could Talk to Animals? | 2 | MIND | B timeline | 60 s | 1208 | 26 | 1 | 283 | 14.8 s | 720.0 |
+| 48 | What If You Could Turn Invisible? | 2 | BODY | C spiral | 66 s | 1396 | 23 | 1 | 263 | 11.8 s | 724.6 |
 | 47 | What If You Knew Everything? | 2 | MIND | D twist | 47 s | 1369 | 27 | 1 | 362 | 13.9 s | 719.7 |
 | 46 | What If You Relived the Same Day Forever? | 2 | TIME | B timeline | 106 s | 1468 | 44 | 3 | 217 | 11.2 s | 724.6 |
 | 45 | What If You Could See 10 Seconds Ahead? | 2 | MIND | A epic | 78 s | 1330 | 38 | 3 | 2008 | 30.0 s | 719.9 |

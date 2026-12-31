@@ -1862,13 +1862,14 @@
  },
  {
   "id": 125,
-  "status": "planned",
+  "status": "used",
   "v": 2,
   "title": "What If Antarctica Melted Overnight?",
   "lane": "WORLD",
   "premise": "All the ice on Antarctica melts at once.",
   "science": "Antarctica holds enough ice to raise sea level by about fifty-eight meters.",
-  "twist": "The map you learned at school is gone by breakfast."
+  "twist": "The map you learned at school is gone by breakfast.",
+  "ep": 87
  },
  {
   "id": 126,
