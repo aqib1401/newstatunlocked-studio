@@ -3576,13 +3576,23 @@
   "shape": "C spiral",
   "ending": "fact",
   "duration_s": 59.9,
-  "status": "rendered",
+  "status": "posted",
   "video": "videos/ep89.mp4",
   "rendered_at": "2027-01-01T22:41:44Z",
   "critic": "REVISE 6.9 (revised once)",
   "posted": {
-   "youtube": null,
-   "facebook": null
+   "youtube": {
+    "at": "2027-01-01T22:42:04Z",
+    "zernio_post": "6b382bb814e3cf3169821513",
+    "url": "https://www.youtube.com/shorts/on8AR1vbPsk",
+    "first_comment": "UgzCwNqwYdKQtG2KNMJ4AaABAg"
+   },
+   "facebook": {
+    "at": "2027-01-01T22:42:11Z",
+    "zernio_post": "6b382bbd5830252103e91b4d",
+    "url": "https://www.facebook.com/reel/3052068415158479",
+    "first_comment": null
+   }
   }
  }
 ]

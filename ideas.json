@@ -1931,5 +1931,16 @@
   "premise": "Everyone vanishes overnight except you.",
   "science": "Blackouts, flooding subways, stale gasoline, Chernobyl wolves, radio waves that bounce off the sky at night.",
   "twist": "Someone else has been calling for ten years, but your night was always their day."
+ },
+ {
+  "id": 132,
+  "v": 2,
+  "status": "used",
+  "ep": 89,
+  "title": "What If Every Blink Skipped 1,000 Years?",
+  "lane": "TIME",
+  "premise": "Every blink skips a thousand years.",
+  "science": "People blink about 15 times a minute, so a day awake is 14 million years.",
+  "twist": "A whole night asleep is one blink, and you blinked through this video."
  }
 ]
