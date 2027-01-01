@@ -1,13 +1,13 @@
 name: Engine preview
 # Renders one episode with the engine on main (before) and on engine-v3 (after) for comparison.
-# Runs only on the engine-v3 branch. Output is a workflow artifact; nothing is committed or posted.
+# Runs only on the engine-v3 branch. Output is committed to engine_preview/ on engine-v3 only (never main). Nothing is posted.
 on:
   push:
     branches: [engine-v3]
     paths: ["engine/**", "tools/engine_preview.py", ".github/workflows/engine-preview.yml"]
   workflow_dispatch: {}
 permissions:
-  contents: read
+  contents: write
 concurrency: { group: engine-preview, cancel-in-progress: true }
 jobs:
   render:
@@ -30,8 +30,11 @@ jobs:
           git show origin/main:engine/nsu_engine.html > engine_main/nsu_engine.html
       - name: Render before and after
         run: python tools/engine_preview.py ep87
-      - uses: actions/upload-artifact@v4
-        with:
-          name: engine-preview
-          path: engine_preview/
-          retention-days: 14
+      - name: Save the preview on engine-v3
+        run: |
+          git config user.name "nsu-engine-bot"
+          git config user.email "engine-bot@users.noreply.github.com"
+          git add engine_preview
+          git diff --cached --quiet && exit 0
+          git commit -m "Engine preview renders [skip ci]"
+          git push origin HEAD:engine-v3
