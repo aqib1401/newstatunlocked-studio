@@ -1920,5 +1920,16 @@
   "premise": "Your body runs on sunlight like a plant.",
   "science": "A plant turns only about one to two percent of sunlight into energy; a person would need a body the size of a tennis court of leaves.",
   "twist": "You become the world's most expensive houseplant."
+ },
+ {
+  "id": 131,
+  "v": 2,
+  "status": "used",
+  "ep": 88,
+  "title": "What If You Were the Last Person on Earth?",
+  "lane": "WORLD",
+  "premise": "Everyone vanishes overnight except you.",
+  "science": "Blackouts, flooding subways, stale gasoline, Chernobyl wolves, radio waves that bounce off the sky at night.",
+  "twist": "Someone else has been calling for ten years, but your night was always their day."
  }
 ]
