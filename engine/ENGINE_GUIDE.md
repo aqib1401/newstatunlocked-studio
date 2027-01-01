@@ -226,11 +226,26 @@ Extra sounds go on actor or object keys (`"sfx": "thud"`) or in the top-level `s
         {"at": "the whole city", "zoom": 0.85, "dur": 1.2}]
 ```
 
-**Transitions (`transition`, per scene):** `cut` (default punch-in), `whip` (slides in with motion blur; `whip_dir` left/right), `zoom` (rushes in), `flash` (white flash), `none`.
+**Transitions (`transition`, per scene):** `cut` (default punch-in), `whip` (slides in with motion blur and speed streaks; `whip_dir` left/right), `zoom` (rushes in), `flash` (white flash), `none`, plus v3:
+- `swipe`: an accent-coloured band wipes across and covers the cut (`swipe_color` to change it). Good between two big ideas.
+- `iris`: the new scene opens out of a circle (`iris_x`, `iris_y`, default the centre). Good for "and then you see…".
+- `punch`: a hard zoom-and-tilt slam into the new scene. Good right on an impact word.
+- `slide_up`: the new scene slides up from below. Good for "meanwhile" and time jumps.
+Mix them: no transition type more than 4 times per video, and keep most cuts plain.
 
 **Impacts (top level):** `"shakes": [{"at": "slams", "amp": 16, "dur": 0.5}]` (adds a soft boom; set `"sfx": "thud"` or `""` to change it, `"gain"` to adjust) and `"flashes": [{"at": "All at once", "dur": 0.15, "color": "#fff"}]`.
 
 **Actors:** `"shadow": false` for anyone floating, flying or in space.
+
+**Object entrances (v3, per object or per scene):** `"enter": "pop" | "drop" | "rise" | "spin" | "slide_left" | "slide_right" | "fade"`. On an object it plays when the scene starts, or at `"enter_at": "anchor phrase"`, or after `"enter_delay": 0.3` seconds; `"enter_dur"` changes its length. Put `"enter": "pop"` on a scene to bring all its objects in one after another (`"enter_stagger": 0.08`). Use entrances on the reveal scenes (the planet, the wave, the number appears), 3–6 times per video. **Never on the first scene**: the first frame must already show the premise.
+
+**What v3 does automatically (no JSON needed):**
+- Characters move with follow-through (arms and head settle a beat after the body), idle life (weight shift, arm drift, head tilt), squash and stretch on jumps and landings, and a head "pop" whenever the face changes. So put face changes exactly on the word.
+- Every shot has a tiny handheld float, and the opening shot settles into place during the first second. `push` and `pull` move a little more.
+- The opening `title` (starting before 0.35 s) is fully visible on frame 0, and captions wait for it.
+- Title words pop in one by one with a glow burst. A title or `marker` whose text starts with a number (`~5 KM`, `+58 M`, `1,670 KM/H`, `70%`) counts up to it; set `"count": false` to stop that.
+- Captions highlight word by word: the spoken word pops, the coming words are dimmer.
+- Switches at the top level if ever needed: `"life": false`, `"follow": false`, `"squash": false`, `"float": false` (or per scene), `"intro": false`, `"karaoke": false`, `"instant_open": false`.
 
 **`show_ep`** (top level, default false): the EP chip is off now. Episodes must not look like parts of a series.
 

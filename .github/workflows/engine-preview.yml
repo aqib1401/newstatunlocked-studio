@@ -1,0 +1,37 @@
+name: Engine preview
+# Renders one episode with the engine on main (before) and on engine-v3 (after) for comparison.
+# Runs only on the engine-v3 branch. Output is a workflow artifact; nothing is committed or posted.
+on:
+  push:
+    branches: [engine-v3]
+    paths: ["engine/**", "tools/engine_preview.py", ".github/workflows/engine-preview.yml"]
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency: { group: engine-preview, cancel-in-progress: true }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null || true
+          pip install -q numpy playwright
+          ls -l /usr/bin/google-chrome || true
+      - name: Engine from main
+        run: |
+          mkdir engine_main
+          git show origin/main:engine/nsu_render.py > engine_main/nsu_render.py
+          git show origin/main:engine/nsu_engine.html > engine_main/nsu_engine.html
+      - name: Render before and after
+        run: python tools/engine_preview.py ep87
+      - uses: actions/upload-artifact@v4
+        with:
+          name: engine-preview
+          path: engine_preview/
+          retention-days: 14

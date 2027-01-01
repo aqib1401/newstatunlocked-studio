@@ -295,7 +295,7 @@ def build_captions(words, highlights):
         toks = []
         for i in ch:
             txt = words[i]["raw"]
-            toks.append({"t": txt, "c": colors[i]})
+            toks.append({"t": txt, "c": colors[i], "s": round(words[i]["start"], 3), "e": round(words[i]["end"], 3)})
         out.append({"s": s, "e": e, "w": toks})
     return out
 
@@ -573,6 +573,8 @@ def build_plan(ep, words, dur):
             a["keys"] = resolve_keys(a.get("keys"), sc["t0"])
         for o in sc.get("objects", []):
             o["keys"] = resolve_keys(o.get("keys"), sc["t0"])
+            if o.get("enter_at") is not None:
+                o["te"] = R(o["enter_at"], sc["t0"])
         if sc.get("cam"):
             sc["cam"] = resolve_keys(sc.get("cam"), sc["t0"])
     huds = []
