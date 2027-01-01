@@ -492,8 +492,8 @@ window.NSU={
       const kar=PLAN.karaoke!==false;
       const txt=c.w.map(w=>{const col=w.c?(w.c==='green'?acc:w.c==='amber'?'#FFB547':w.c):null;
         if(!kar||w.s===undefined)return col?`<span style="color:${col}">${w.t}</span>`:w.t;
-        const on=t>=w.s-0.03, aw=t-w.s+0.03, pop=on?1+0.09*Math.sin(Math.PI*clamp(aw/0.22,0,1)):1;
-        return `<span style="display:inline-block;margin:0 .13em;${col?`color:${col};`:''}opacity:${on?1:0.5};transform:translateY(${on?-3*Math.sin(Math.PI*clamp(aw/0.22,0,1)):0}px) scale(${pop})">${w.t}</span>`;}).join(kar&&c.w[0]&&c.w[0].s!==undefined?'':' ');
+        const on=t>=w.s-0.03, aw=t-w.s+0.03, pop=on?1+0.05*Math.sin(Math.PI*clamp(aw/0.22,0,1)):1;
+        return `<span style="display:inline-block;margin:0 .17em;${col?`color:${col};`:''}opacity:${on?1:0.5};transform:translateY(${on?-3*Math.sin(Math.PI*clamp(aw/0.22,0,1)):0}px) scale(${pop})">${w.t}</span>`;}).join(kar&&c.w[0]&&c.w[0].s!==undefined?'':' ');
       cap=`<div class="cap" style="top:${top}px;transform:translateY(${(1-EASE.out(clamp(a3/0.14,0,1)))*12}px) scale(${0.9+0.1*k});opacity:${clamp(a3/0.06,0,1)}">${txt}</div>`;}}
     document.getElementById('caps').innerHTML=cap;
     // chips
