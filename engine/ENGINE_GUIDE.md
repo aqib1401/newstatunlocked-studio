@@ -230,7 +230,7 @@ Extra sounds go on actor or object keys (`"sfx": "thud"`) or in the top-level `s
 
 **Impacts (top level):** `"shakes": [{"at": "slams", "amp": 16, "dur": 0.5}]` (adds a soft boom; set `"sfx": "thud"` or `""` to change it, `"gain"` to adjust) and `"flashes": [{"at": "All at once", "dur": 0.15, "color": "#fff"}]`.
 
-**Actors:** `"shadow": false` for anyone floating, flying or in space.
+**Actors:** `"shadow": false` for anyone floating, flying or in space. `"noblink": true` stops the automatic blinking for that actor (EP 89).
 
 **`show_ep`** (top level, default false): the EP chip is off now. Episodes must not look like parts of a series.
 

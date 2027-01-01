@@ -68,7 +68,7 @@ Every v2 episode records `v`, `lane`, `shape`, `ending` and `duration_s` in epis
 ## Data (auto-generated, don't edit by hand)
 
 <!-- AUTO:START -->
-_Updated 2027-01-01 18:15 UTC_
+_Updated 2027-01-01 22:24 UTC_
 
 **By version** (YouTube views, posts at least 48 h old)
 
@@ -119,24 +119,26 @@ _Updated 2027-01-01 18:15 UTC_
 
 | EP | title | v | lane | shape | length | YT views | likes | comments | FB views | FB avg watch | age h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 67 | What If You Never Needed to Breathe? | 2 | BODY | B timeline | 75 s | 40 | 0 | 0 | 5594 | 16.9 s | 24.2 |
-| 66 | What If Every Day Was 100 Hours Long? | 2 | TIME | C spiral | 54 s | 801 | 10 | 0 | 5614 | 11.7 s | 48.2 |
-| 65 | What If the Moon Disappeared? | 2 | WORLD | D twist | 62 s | 78 | 1 | 0 | 253 | 14.3 s | 72.3 |
-| 64 | What If You Could Copy Anyone's Skills? | 2 | MIND | A epic | 104 s | 149 | 2 | 0 | 1054 | 26.2 s | 96.2 |
-| 63 | What If You Lived 1,000,000 Years? | 2 | TIME | B timeline | 83 s | 1431 | 20 | 0 | 858 | 38.7 s | 120.2 |
-| 62 | What If You Could Survive in Space? | 2 | BODY | D twist | 59 s | 1249 | 12 | 0 | 244 | 7.7 s | 144.2 |
-| 61 | What If the Ocean Disappeared? | 2 | WORLD | C spiral | 67 s | 1053 | 19 | 1 | 311 | 17.0 s | 571.8 |
-| 60 | What If You Lived Your Life Backwards? | 2 | TIME | B timeline | 110 s | 836 | 3 | 1 | 685 | 30.4 s | 576.1 |
-| 59 | What If You Used 100% of Your Brain? | 2 | MIND | D twist | 45 s | 1049 | 17 | 1 | 3371 | 11.1 s | 595.8 |
-| 58 | What If You Shrank to the Size of an Atom? | 2 | BODY | C spiral | 58 s | 1163 | 23 | 1 | 6067 | 14.5 s | 600.2 |
-| 57 | What If Earth Had Rings Like Saturn? | 2 | WORLD | D twist | 49 s | 1144 | 15 | 1 | 5962 | 11.8 s | 619.6 |
-| 56 | What If You Slept for 1,000 Years? | 2 | TIME | B timeline | 111 s | 1352 | 24 | 2 | 71979 | 44.9 s | 624.4 |
-| 55 | What If You Could Never Land? | 2 | BODY | D twist | 50 s | 1027 | 14 | 1 | 6106 | 16.4 s | 643.4 |
-| 54 | What If Gravity Switched Off for 5 Seconds? | 2 | WORLD | C spiral | 66 s | 1565 | 27 | 1 | 5364 | 13.2 s | 648.3 |
-| 53 | What If One Second Lasted a Year? | 2 | TIME | D twist | 50 s | 3404 | 21 | 3 | 1345 | 21.7 s | 691.5 |
-| 52 | What If You Could Delete Any Memory? | 2 | MIND | B timeline | 104 s | 1008 | 20 | 1 | 203 | 10.2 s | 696.4 |
-| 51 | What If You Ran at the Speed of Sound? | 2 | BODY | C spiral | 50 s | 1068 | 12 | 1 | 501 | 18.8 s | 715.5 |
-| 50 | What If You Visited Every Planet in One Day? | 2 | WORLD | A epic | 100 s | 1104 | 14 | 3 | 6 | 54.4 s | 720.4 |
+| 88 | What If You Were the Last Person on Earth? | 2 | WORLD | B timeline | 101 s | 0 | 0 | 1 | 259 | 12.1 s | 4.1 |
+| 69 | What If You Could Speak Every Language? | 2 | MIND | C spiral | 52 s | 2 | 0 | 0 | 304 | 13.4 s | 4.4 |
+| 67 | What If You Never Needed to Breathe? | 2 | BODY | B timeline | 75 s | 56 | 1 | 0 | 5594 | 16.9 s | 28.4 |
+| 66 | What If Every Day Was 100 Hours Long? | 2 | TIME | C spiral | 54 s | 846 | 12 | 0 | 5614 | 11.7 s | 52.4 |
+| 65 | What If the Moon Disappeared? | 2 | WORLD | D twist | 62 s | 78 | 1 | 0 | 253 | 14.3 s | 76.4 |
+| 64 | What If You Could Copy Anyone's Skills? | 2 | MIND | A epic | 104 s | 149 | 2 | 0 | 1054 | 26.2 s | 100.4 |
+| 63 | What If You Lived 1,000,000 Years? | 2 | TIME | B timeline | 83 s | 1431 | 20 | 0 | 858 | 38.7 s | 124.4 |
+| 62 | What If You Could Survive in Space? | 2 | BODY | D twist | 59 s | 1249 | 12 | 0 | 244 | 7.7 s | 148.4 |
+| 61 | What If the Ocean Disappeared? | 2 | WORLD | C spiral | 67 s | 1053 | 19 | 1 | 311 | 17.0 s | 576.0 |
+| 60 | What If You Lived Your Life Backwards? | 2 | TIME | B timeline | 110 s | 836 | 3 | 1 | 685 | 30.4 s | 580.3 |
+| 59 | What If You Used 100% of Your Brain? | 2 | MIND | D twist | 45 s | 1049 | 17 | 1 | 3371 | 11.1 s | 599.9 |
+| 58 | What If You Shrank to the Size of an Atom? | 2 | BODY | C spiral | 58 s | 1163 | 23 | 1 | 6067 | 14.5 s | 604.4 |
+| 57 | What If Earth Had Rings Like Saturn? | 2 | WORLD | D twist | 49 s | 1144 | 15 | 1 | 5962 | 11.8 s | 623.8 |
+| 56 | What If You Slept for 1,000 Years? | 2 | TIME | B timeline | 111 s | 1352 | 24 | 2 | 71979 | 44.9 s | 628.6 |
+| 55 | What If You Could Never Land? | 2 | BODY | D twist | 50 s | 1027 | 14 | 1 | 6106 | 16.4 s | 647.5 |
+| 54 | What If Gravity Switched Off for 5 Seconds? | 2 | WORLD | C spiral | 66 s | 1565 | 27 | 1 | 5364 | 13.2 s | 652.5 |
+| 53 | What If One Second Lasted a Year? | 2 | TIME | D twist | 50 s | 3404 | 21 | 3 | 1345 | 21.7 s | 695.7 |
+| 52 | What If You Could Delete Any Memory? | 2 | MIND | B timeline | 104 s | 1008 | 20 | 1 | 203 | 10.2 s | 700.6 |
+| 51 | What If You Ran at the Speed of Sound? | 2 | BODY | C spiral | 50 s | 1068 | 12 | 1 | 501 | 18.8 s | 719.7 |
+| 50 | What If You Visited Every Planet in One Day? | 2 | WORLD | A epic | 100 s | 1104 | 14 | 3 | 6 | 54.4 s | 724.5 |
 | 49 | What If You Could Talk to Animals? | 2 | MIND | B timeline | 60 s | 1208 | 26 | 1 | 283 | 14.8 s | 720.0 |
 | 48 | What If You Could Turn Invisible? | 2 | BODY | C spiral | 66 s | 1396 | 23 | 1 | 263 | 11.8 s | 724.6 |
 | 47 | What If You Knew Everything? | 2 | MIND | D twist | 47 s | 1369 | 27 | 1 | 362 | 13.9 s | 719.7 |
