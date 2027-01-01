@@ -21,7 +21,7 @@ jobs:
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null || true
-          pip install -q numpy playwright
+          pip install -q numpy scipy playwright
           ls -l /usr/bin/google-chrome || true
       - name: Engine from main
         run: |
