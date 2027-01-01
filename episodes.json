@@ -2974,7 +2974,12 @@
   "rendered_at": "2026-12-09T23:54:00Z",
   "critic": "REVISE 6.7 (draft) -> one rewrite applied",
   "posted": {
-   "youtube": null,
+   "youtube": {
+    "at": "2027-01-01T18:00:09Z",
+    "manual": true,
+    "zernio_post": "6b37edf72b31ce748ef730cc",
+    "url": "https://www.youtube.com/shorts/cJ2eqMjEqYY"
+   },
    "facebook": {
     "at": "2026-12-28T23:08:07Z",
     "zernio_post": "6b32ebc718b563ae2f0b8b0a",
@@ -3529,7 +3534,7 @@
     "at": "2027-01-01T18:15:55Z",
     "zernio_post": "6b37ed557aa3f7e7c8695ea0",
     "url": "https://www.facebook.com/reel/1328129152850451",
-    "first_comment": null
+    "first_comment": "122125305741534040_1860958144847282"
    }
   },
   "length_bucket": "100 s+"
